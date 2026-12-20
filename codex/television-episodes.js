@@ -126,9 +126,10 @@
       status.textContent = effect.supported
         ? ""
         : "CRT unavailable on this device · Original media shown";
-      document.querySelector("footer small").textContent = nativeMuse ? "Independent fan archive / Original AI-generated Muse montage" : nativeGemini
-        ? "Independent fan archive · Gemini AI-generated montage candidate"
-        : "Independent fan archive · Original test animation · MIT Serenity Shader";
+      if (nativeMuse) document.querySelector("footer small")?.remove();
+      else document.querySelector("footer small").textContent = nativeGemini
+        ? "Gemini montage candidate"
+        : "Original test animation / MIT Serenity Shader";
     } catch (error) {
       console.warn("CRT preview unavailable", error);
       status.textContent =
