@@ -43,19 +43,10 @@ document.title = isEntrance
 document
   .querySelector(`nav a[href="?concept=${choice}"]`)
   ?.setAttribute("aria-current", "page");
-const motion = document.querySelector("#motion"),
-  reduce = matchMedia("(prefers-reduced-motion: reduce)");
-let paused = reduce.matches;
-const update = () => {
-  document.body.classList.toggle("paused", paused);
-  motion.textContent = paused ? "Resume atmosphere" : "Pause atmosphere";
-  motion.setAttribute("aria-pressed", String(paused));
-};
-update();
-motion.onclick = () => {
-  paused = !paused;
-  update();
-};
+const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+const syncMotionPreference = () => document.body.classList.toggle("paused", reduce.matches);
+syncMotionPreference();
+reduce.addEventListener("change", syncMotionPreference);
 const music = document.querySelector("#music"),
   sound = document.querySelector("#sound");
 let muted = false;
