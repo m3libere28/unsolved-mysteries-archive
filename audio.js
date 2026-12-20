@@ -30,7 +30,7 @@
   audio.id = "archive-ambience";
   audio.src = config.nativeSource;
   audio.loop = true;
-  audio.preload = "metadata";
+  audio.preload = "auto";
   audio.muted = muted;
   const savedVolume = Number(
     read("archive-sound-volume", String(config.defaultVolume ?? 0.18)),
@@ -38,10 +38,12 @@
   audio.volume = Number.isFinite(savedVolume)
     ? Math.max(0, Math.min(1, savedVolume))
     : 0.18;
+  audio.autoplay = !muted;
   const controls = document.createElement("div");
   controls.className = "music-native-controls";
   controls.setAttribute("aria-label", "Site audio controls");
   const stop = document.createElement("button");
+  stop.id = "archive-stop-sound";
   stop.type = "button";
   stop.textContent = "■ Stop sound";
   const label = document.createElement("label");
@@ -64,17 +66,20 @@
   button.removeAttribute("aria-pressed");
   const reflect = () => {
     const playing = !audio.paused && !muted;
-    button.textContent = playing ? "◉ Mute sound" : "◉ Enable sound";
+    button.textContent = muted ? "Unmute sound" : "Mute sound";
+    button.hidden = audio.paused && !muted;
+    stop.hidden = audio.paused;
     button.setAttribute(
       "aria-label",
-      playing ? "Mute site soundtrack" : "Enable site soundtrack",
+      muted ? "Unmute site soundtrack" : "Mute site soundtrack",
     );
     const readerSound = document.querySelector("#reader-sound");
     if (readerSound) {
-      readerSound.textContent = playing ? "Mute sound" : "Enable sound";
+      readerSound.textContent = muted ? "Unmute sound" : "Mute sound";
+      readerSound.hidden = button.hidden;
       readerSound.setAttribute(
         "aria-label",
-        playing ? "Mute site soundtrack" : "Enable site soundtrack",
+        muted ? "Unmute site soundtrack" : "Mute site soundtrack",
       );
     }
   };
@@ -95,7 +100,7 @@
     } catch (error) {
       awaitingGesture = error.name === "NotAllowedError";
       state.textContent = awaitingGesture
-        ? "Sound starts when you enter the archive, or select Enable sound."
+        ? "Sound starts with your first interaction."
         : "Soundtrack could not play.";
       reflect();
     }
@@ -135,6 +140,7 @@
     toggle.id = "reader-sound";
     toggle.onclick = () => button.click();
     const halt = document.createElement("button");
+    halt.id = "reader-stop-sound";
     halt.type = "button";
     halt.textContent = "Stop sound";
     halt.onclick = () => stop.click();
@@ -162,28 +168,14 @@
     { childList: true },
   );
   mountReaderControls();
-  document.addEventListener(
-    "click",
-    (event) => {
-      if (
-        !muted &&
-        awaitingGesture &&
-        event.target.closest(
-          '.primary[href="#archive"], .folder, .dossier-tabs button, #chapter-next, #chapter-previous',
-        )
-      )
-        play();
-    },
-    { capture: true },
-  );
-  document.addEventListener(
-    "submit",
-    (event) => {
-      if (!muted && awaitingGesture && event.target.id === "hero-search-form")
-        play();
-    },
-    { capture: true },
-  );
+  const naturalStart = (event) => {
+    if (muted || !awaitingGesture || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (event.target.closest("#sound, #reader-sound, #archive-stop-sound, #reader-stop-sound")) return;
+    if (event.type === "keydown" && ["Shift", "Control", "Alt", "Meta", "Escape"].includes(event.key)) return;
+    play();
+  };
+  document.addEventListener("pointerdown", naturalStart);
+  document.addEventListener("keydown", naturalStart);
   audio.addEventListener("playing", () => {
     awaitingGesture = false;
     hasPlayed = true;

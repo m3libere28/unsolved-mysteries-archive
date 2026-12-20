@@ -59,46 +59,66 @@ motion.onclick = () => {
 const music = document.querySelector("#music"),
   sound = document.querySelector("#sound");
 let muted = false;
-try {
-  muted = localStorage.getItem("archive-sound-muted") === "true";
-} catch {}
+try { muted = localStorage.getItem("archive-sound-muted") === "true"; } catch {}
+const audioStatus = document.createElement("span");
+audioStatus.className = "audio-status";
+audioStatus.setAttribute("role", "status");
+sound.after(audioStatus);
+let autoplayBlocked = false;
 function label() {
-  sound.textContent = music.paused
-    ? "Enable sound"
-    : music.muted
-      ? "Unmute sound"
-      : "Mute sound";
-  sound.setAttribute("aria-pressed", String(!music.paused && !music.muted));
+  sound.textContent = muted ? "Unmute sound" : "Mute sound";
+  sound.hidden = !music.src || (music.paused && !muted);
+  sound.setAttribute("aria-pressed", String(muted));
+  audioStatus.textContent = autoplayBlocked && !muted && music.paused
+    ? "Sound starts with your first interaction." : "";
+  const stopButton = document.querySelector("#stop-sound");
+  if (stopButton) stopButton.hidden = music.paused;
 }
+function saveSoundPreference() {
+  try { localStorage.setItem("archive-sound-muted", String(muted)); } catch {}
+}
+async function startSound() {
+  if (muted || !music.src || document.hidden) return;
+  music.muted = false;
+  try {
+    await music.play(); autoplayBlocked = false;
+    document.removeEventListener("pointerdown", naturalSoundStart);
+    document.removeEventListener("keydown", naturalSoundStart);
+  } catch { autoplayBlocked = true; }
+  label();
+}
+function naturalSoundStart(event) {
+  if (event.target.closest("#sound, #stop-sound") || event.ctrlKey || event.metaKey || event.altKey) return;
+  if (event.type === "keydown" && ["Shift", "Control", "Alt", "Meta", "Escape"].includes(event.key)) return;
+  if (music.paused && !muted) startSound();
+}
+document.addEventListener("pointerdown", naturalSoundStart);
+document.addEventListener("keydown", naturalSoundStart);
 fetch("audio-config.json", { cache: "no-cache" })
-  .then((r) => r.json())
+  .then((r) => { if (!r.ok) throw Error("Audio unavailable"); return r.json(); })
   .then((c) => {
-    music.src = c.nativeSource;
     music.volume = c.defaultVolume ?? 0.18;
     music.muted = muted;
-    if (!muted) music.play().then(label).catch(label);
-    else label();
+    music.autoplay = !muted;
+    music.preload = "auto";
+    music.src = c.nativeSource;
+    if (!muted) startSound(); else label();
   })
-  .catch(() => {
-    sound.hidden = true;
-  });
-sound.onclick = async () => {
-  if (music.paused) {
-    music.muted = false;
-    try {
-      await music.play();
-    } catch {}
-  } else music.muted = !music.muted;
-  try {
-    localStorage.setItem("archive-sound-muted", String(music.muted));
-  } catch {}
+  .catch(() => { sound.hidden = true; audioStatus.textContent = ""; });
+sound.onclick = () => {
+  muted = !muted;
+  music.muted = muted;
+  music.autoplay = !muted;
+  saveSoundPreference();
+  if (!muted) startSound();
   label();
 };
+for (const event of ["playing", "pause", "volumechange"]) music.addEventListener(event, label);
 document.querySelectorAll(".actions a").forEach((a) =>
   a.addEventListener("click", () => {
     try {
       localStorage.setItem("archive-entry-seen", "true");
-      localStorage.setItem("archive-sound-muted", String(music.muted));
+      localStorage.setItem("archive-sound-muted", String(muted));
     } catch {}
   }),
 );
@@ -133,39 +153,34 @@ document.querySelector(".enter").addEventListener("click", (event) => {
 window.addEventListener("pageshow", () =>
   document.documentElement.classList.remove("entrance-leaving"),
 );
+let resumeSoundOnVisible = false;
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) {
+    resumeSoundOnVisible = !music.paused && !muted;
     music.pause();
-    label();
+  } else if (resumeSoundOnVisible && !muted) {
+    resumeSoundOnVisible = false;
+    startSound();
   }
+  label();
 });
 const detail = document.createElement("div");
 detail.className = "scene-detail";
 detail.setAttribute("aria-hidden", "true");
 document.querySelector("#scene").append(detail);
 const stop = document.createElement("button");
+stop.id = "stop-sound";
 stop.type = "button";
 stop.textContent = "Stop sound";
+stop.hidden = true;
 sound.after(stop);
 stop.onclick = () => {
+  muted = true;
+  resumeSoundOnVisible = false;
+  music.autoplay = false;
   music.pause();
   music.currentTime = 0;
   music.muted = true;
-  try {
-    localStorage.setItem("archive-sound-muted", "true");
-  } catch {}
+  saveSoundPreference();
   label();
 };
-// A natural first interaction can satisfy browser autoplay policy without a second player.
-let firstInteraction = true;
-document.addEventListener(
-  "pointerdown",
-  (event) => {
-    if (!firstInteraction) return;
-    firstInteraction = false;
-    if (event.target.closest("button")) return;
-    if (!muted && music.src && music.paused)
-      music.play().then(label).catch(label);
-  },
-  { once: true },
-);
