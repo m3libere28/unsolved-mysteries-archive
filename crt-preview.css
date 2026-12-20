@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  background: #0a1013;
+  color: #eadfc9;
+  font:
+    17px/1.6 Georgia,
+    serif;
+}
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 32px;
+}
+.comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+canvas {
+  width: 100%;
+  aspect-ratio: 4/3;
+  background: #000;
+}
+button,
+a {
+  color: inherit;
+}
+button {
+  background: #263535;
+  border: 1px solid #978568;
+  padding: 12px 20px;
+  font-size: 16px;
+  margin-top: 24px;
+}
+@media (max-width: 700px) {
+  .comparison {
+    grid-template-columns: 1fr;
+  }
+}

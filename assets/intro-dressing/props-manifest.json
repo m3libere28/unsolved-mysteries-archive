@@ -1,0 +1,127 @@
+{
+  "materials": {
+    "book_encyclopedia_set_01_cover": [
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\book_encyclopedia_set_01\\textures\\book_encyclopedia_set_01_cover_diff_2k.png",
+        "name": "book_encyclopedia_set_01_cover_diff.png",
+        "colorspace": "sRGB"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\book_encyclopedia_set_01\\textures\\book_encyclopedia_set_01_cover_metallic_2k.png",
+        "name": "book_encyclopedia_set_01_cover_metallic.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\book_encyclopedia_set_01\\textures\\book_encyclopedia_set_01_cover_roughness_2k.png",
+        "name": "book_encyclopedia_set_01_cover_roughness.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\book_encyclopedia_set_01\\textures\\book_encyclopedia_set_01_cover_nor_gl_2k.png",
+        "name": "book_encyclopedia_set_01_cover_nor_gl.png",
+        "colorspace": "Non-Color"
+      }
+    ],
+    "book_encyclopedia_set_01_paper": [
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\book_encyclopedia_set_01\\textures\\book_encyclopedia_set_01_paper_diff_2k.png",
+        "name": "book_encyclopedia_set_01_paper_diff.png",
+        "colorspace": "sRGB"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\book_encyclopedia_set_01\\textures\\book_encyclopedia_set_01_paper_roughness_2k.png",
+        "name": "book_encyclopedia_set_01_paper_roughness.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\book_encyclopedia_set_01\\textures\\book_encyclopedia_set_01_paper_nor_gl_2k.png",
+        "name": "book_encyclopedia_set_01_paper_nor_gl.png",
+        "colorspace": "Non-Color"
+      }
+    ],
+    "alarm_clock_01": [
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\alarm_clock_01\\textures\\alarm_clock_01_diff_2k.jpg",
+        "name": "alarm_clock_01_diff.png",
+        "colorspace": "sRGB"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\alarm_clock_01\\textures\\alarm_clock_01_metal_2k.exr",
+        "name": "alarm_clock_01_metal.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\alarm_clock_01\\textures\\alarm_clock_01_rough_2k.exr",
+        "name": "alarm_clock_01_rough.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\alarm_clock_01\\textures\\alarm_clock_01_nor_gl_2k.exr",
+        "name": "alarm_clock_01_nor_gl.png",
+        "colorspace": "Non-Color"
+      }
+    ],
+    "alarm_clock_01_glass": [
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\alarm_clock_01\\textures\\alarm_clock_01_nor_gl_2k.exr",
+        "name": "alarm_clock_01_nor_gl.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\alarm_clock_01\\textures\\alarm_clock_01_rough_2k.exr",
+        "name": "alarm_clock_01_rough.png",
+        "colorspace": "Non-Color"
+      }
+    ],
+    "binder_notebook": [
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\binder_notebook\\textures\\binder_notebook_diff_2k.jpg",
+        "name": "binder_notebook_diff.png",
+        "colorspace": "sRGB"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\binder_notebook\\textures\\binder_notebook_metal_2k.exr",
+        "name": "binder_notebook_metal.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\binder_notebook\\textures\\binder_notebook_rough_2k.exr",
+        "name": "binder_notebook_rough.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\binder_notebook\\textures\\binder_notebook_nor_gl_2k.exr",
+        "name": "binder_notebook_nor_gl.png",
+        "colorspace": "Non-Color"
+      }
+    ],
+    "wooden_bookshelf_worn": [
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\wooden_bookshelf_worn\\textures\\wooden_bookshelf_worn_diff_2k.jpg",
+        "name": "wooden_bookshelf_worn_diff.png",
+        "colorspace": "sRGB"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\wooden_bookshelf_worn\\textures\\wooden_bookshelf_worn_metal_2k.exr",
+        "name": "wooden_bookshelf_worn_metal.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\wooden_bookshelf_worn\\textures\\wooden_bookshelf_worn_rough_2k.exr",
+        "name": "wooden_bookshelf_worn_rough.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\wooden_bookshelf_worn\\textures\\wooden_bookshelf_worn_nor_gl_2k.exr",
+        "name": "wooden_bookshelf_worn_nor_gl.png",
+        "colorspace": "Non-Color"
+      }
+    ]
+  },
+  "sources": [
+    "https://polyhaven.com/a/alarm_clock_01",
+    "https://polyhaven.com/a/book_encyclopedia_set_01",
+    "https://polyhaven.com/a/binder_notebook"
+  ],
+  "license": "CC0"
+}

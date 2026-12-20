@@ -1,6 +1,7 @@
 /* Supported official embeds projected into the Blender / Unreal room screen. */
 (async () => {
   if (!document.querySelector("#scene.transmission")) return;
+  const nativeDemo = new URLSearchParams(location.search).get("crt") === "demo";
   const clips = ["NGXBJIMqU7g", "9OxpKTCAXCM", "-VkFEKiCCQY"];
   // Begin after the distributor slate/disclaimer; these are show previews,
   // not claimed timestamps for an individual archive case.
@@ -18,7 +19,10 @@
   status.setAttribute("role", "status");
   document.querySelector("footer").append(status);
   try {
-    await window.registerArchiveScene("assets/intro-scene/scene.json");
+    await window.registerArchiveScene(
+      "assets/intro-scene/scene.json?v=dressed-2",
+      { curved: nativeDemo },
+    );
   } catch (error) {
     console.warn("Room projection unavailable", error);
     status.textContent =
@@ -37,12 +41,52 @@
       ? "Resume effects"
       : "Pause effects";
   }
+  if (nativeDemo) {
+    box.setAttribute(
+      "aria-label",
+      "Television showing original CRT calibration animation",
+    );
+    const glass = box.querySelector(".crt-glass");
+    glass.replaceChildren();
+    try {
+      const { createCRT, createOriginalDemoSource } =
+        await import("./crt-native.js?v=1");
+      const source = createOriginalDemoSource();
+      const effect = createCRT(source.canvas, {
+        mount: glass,
+        drawSource: source.draw,
+        label: "CRT-curved original calibration animation",
+      });
+      effect.canvas.setAttribute("role", "img");
+      effect.setPaused?.(document.body.classList.contains("paused"));
+      new MutationObserver(() =>
+        effect.setPaused?.(document.body.classList.contains("paused")),
+      ).observe(document.body, {
+        attributes: true,
+        attributeFilter: ["class"],
+      });
+      window.archiveCRTPreview = {
+        supported: effect.supported,
+        canvas: effect.canvas,
+      };
+      status.textContent = effect.supported
+        ? ""
+        : "CRT unavailable on this device · Original calibration image";
+      document.querySelector("footer small").textContent =
+        "Independent fan archive · Original test animation · MIT Serenity Shader";
+    } catch (error) {
+      console.warn("CRT preview unavailable", error);
+      status.textContent =
+        "CRT preview unavailable. The archive is ready to enter.";
+    }
+    return;
+  }
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-  const shouldRun = () => !document.hidden && !reduced.matches;
+  let visible = false;
+  const shouldRun = () => !document.hidden && !reduced.matches && visible;
   let player,
     ready = false,
-    index = 0,
-    resumeTimer;
+    index = 0;
   const load = () => {
     if (!ready || !shouldRun()) return;
     box.classList.remove("is-unavailable");
@@ -55,12 +99,18 @@
   };
   const sync = () => {
     if (!ready) return;
-    clearTimeout(resumeTimer);
     if (shouldRun()) player.playVideo();
     else player.pauseVideo();
   };
   document.addEventListener("visibilitychange", sync);
   reduced.addEventListener("change", sync);
+  new IntersectionObserver(
+    ([entry]) => {
+      visible = entry.intersectionRatio > 0.5;
+      sync();
+    },
+    { threshold: [0, 0.5, 1] },
+  ).observe(box);
   // A normal page interaction can satisfy browser autoplay restrictions; no extra player step.
   document.addEventListener(
     "pointerdown",
@@ -116,12 +166,6 @@
           } else if (data === 0 && shouldRun()) {
             index = (index + 1) % clips.length;
             load();
-          } else if (data === 2 && shouldRun()) {
-            // The chosen entrance is a continuous ambient preview, with no site pause/play control.
-            clearTimeout(resumeTimer);
-            resumeTimer = setTimeout(() => {
-              if (shouldRun()) player.playVideo();
-            }, 120);
           }
         },
         onError: ({ data }) => {

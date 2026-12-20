@@ -31,3 +31,6 @@ source-image-audit.json
 /assets/intro-3d/*.blend1
 /assets/intro-3d/*.log
 /assets/intro-resources/
+/assets/intro-dressing/*.png
+/assets/intro-dressing/*.blend1
+/assets/intro-dressing/*.log

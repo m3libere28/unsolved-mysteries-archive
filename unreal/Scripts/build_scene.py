@@ -5,7 +5,7 @@ if unreal.EditorAssetLibrary.does_asset_exist('/Game/IntroRoom'):unreal.EditorLe
 else:unreal.EditorLevelLibrary.new_level('/Game/IntroRoom')
 unreal.SystemLibrary.execute_console_command(unreal.EditorLevelLibrary.get_editor_world(),'r.RayTracing.Shadows.SamplesPerPixel 16')
 for old in unreal.EditorLevelLibrary.get_all_level_actors():unreal.EditorLevelLibrary.destroy_actor(old)
-t=unreal.AssetImportTask();t.filename=os.path.join(source,'intro-room.fbx');t.destination_path='/Game/Geometry';t.automated=True;t.replace_existing=True;t.save=True
+t=unreal.AssetImportTask();t.filename=os.path.join(ROOT,'Geometry','intro-room-proportioned.fbx');t.destination_path='/Game/Geometry';t.automated=True;t.replace_existing=True;t.save=True
 opts=unreal.FbxImportUI();opts.import_mesh=True;opts.import_materials=True;opts.import_textures=True;opts.import_as_skeletal=False;opts.static_mesh_import_data.combine_meshes=True;t.options=opts
 unreal.AssetToolsHelpers.get_asset_tools().import_asset_tasks([t])
 for path in t.imported_object_paths:
@@ -69,18 +69,21 @@ for mat in m['materials']:
    elif prop!=unreal.MaterialProperty.MP_BASE_COLOR:expr.set_editor_property('sampler_type',unreal.MaterialSamplerType.SAMPLERTYPE_LINEAR_COLOR)
    unreal.MaterialEditingLibrary.connect_material_property(expr,'RGB' if normal or prop==unreal.MaterialProperty.MP_BASE_COLOR else 'R',prop)
  unreal.MaterialEditingLibrary.recompile_material(asset);unreal.EditorAssetLibrary.save_loaded_asset(asset);materials[norm(mat['name'])]=asset
+exec(open(os.path.join(ROOT,'Scripts','import_dressing.py')).read())
 for actor in unreal.EditorLevelLibrary.get_all_level_actors():
  if isinstance(actor,unreal.StaticMeshActor):
   comp=actor.static_mesh_component
   open(os.path.join(P,'material-slots.json'),'w').write(json.dumps([{'slot':str(x.material_slot_name),'material':str(x.material_interface)} for x in comp.static_mesh.static_materials],indent=2))
   for n in range(comp.get_num_materials()):
    old=comp.get_material(n);key=norm(comp.static_mesh.static_materials[n].material_slot_name)
-   match=next((v for k,v in materials.items() if k in key),None)
+   match=next((materials[k] for k in sorted(materials,key=len,reverse=True) if k in key),None)
    if match:comp.set_material(n,match)
-for pos,power,color,size in [((-120,200,230),65,(1,.8,.58),180),((180,120,190),20,(.4,.62,1),200),((20,-100,230),20,(1,.68,.38),180)]:
+for pos,power,color,size in [((-120,200,230),32,(1,.72,.44),110),((180,120,190),11,(.28,.45,.72),130),((20,-100,230),9,(.38,.52,.7),100)]:
  a=unreal.EditorLevelLibrary.spawn_actor_from_class(unreal.RectLight,unreal.Vector(*pos));a.set_actor_rotation(unreal.MathLibrary.find_look_at_rotation(a.get_actor_location(),unreal.Vector(0,50,100)),False);c=a.light_component;c.set_mobility(unreal.ComponentMobility.MOVABLE);c.set_cast_raytraced_shadows(unreal.CastRayTracedShadow.ENABLED);c.set_editor_property('intensity',power);c.set_light_color(unreal.LinearColor(*color));c.set_editor_property('source_width',size);c.set_editor_property('source_height',size)
+shaft=unreal.EditorLevelLibrary.spawn_actor_from_class(unreal.SpotLight,unreal.Vector(-110,30,260),unreal.MathLibrary.find_look_at_rotation(unreal.Vector(-110,30,260),unreal.Vector(-75,-100,95)))
+c=shaft.light_component;c.set_mobility(unreal.ComponentMobility.MOVABLE);c.set_editor_property('intensity',260);c.set_light_color(unreal.LinearColor(.32,.43,.58));c.set_editor_property('inner_cone_angle',12);c.set_editor_property('outer_cone_angle',25);c.set_editor_property('volumetric_scattering_intensity',5.0)
 fog=unreal.EditorLevelLibrary.spawn_actor_from_class(unreal.ExponentialHeightFog,unreal.Vector(0,0,0))
-fogcomp=fog.get_component_by_class(unreal.ExponentialHeightFogComponent);fogcomp.set_editor_property('fog_density',.012);fogcomp.set_editor_property('fog_max_opacity',.25);fogcomp.set_editor_property('enable_volumetric_fog',True)
+fogcomp=fog.get_component_by_class(unreal.ExponentialHeightFogComponent);fogcomp.set_editor_property('fog_density',.028);fogcomp.set_editor_property('fog_max_opacity',.25);fogcomp.set_editor_property('enable_volumetric_fog',True)
 pp=unreal.EditorLevelLibrary.spawn_actor_from_class(unreal.PostProcessVolume,unreal.Vector());pp.set_editor_property('unbound',True)
 settings=pp.get_editor_property('settings');settings.set_editor_property('override_auto_exposure_bias',True);settings.set_editor_property('auto_exposure_bias',-1);pp.set_editor_property('settings',settings)
 unreal.EditorLevelLibrary.save_current_level()
