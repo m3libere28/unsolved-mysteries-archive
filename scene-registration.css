@@ -19,6 +19,7 @@
 }
 .has-rendered-room footer {
   flex-wrap: wrap;
+  background:linear-gradient(transparent,#080b0ce8 35%);
 }
 .has-rendered-room .transmission .shade {
   background: linear-gradient(
