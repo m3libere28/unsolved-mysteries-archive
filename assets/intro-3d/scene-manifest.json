@@ -1,0 +1,289 @@
+{
+  "units": "meters",
+  "screenWorldCorners": [
+    [
+      -0.17599999999999993,
+      -0.55756,
+      2.136185
+    ],
+    [
+      1.0106,
+      -0.55756,
+      2.136185
+    ],
+    [
+      1.0106,
+      -0.55756,
+      1.246235
+    ],
+    [
+      -0.17599999999999993,
+      -0.55756,
+      1.246235
+    ]
+  ],
+  "screenPixelCorners": [
+    [
+      1064.8377990722656,
+      278.7953281402588
+    ],
+    [
+      1994.3170166015625,
+      288.35841178894043
+    ],
+    [
+      1974.1012573242188,
+      972.3994731903076
+    ],
+    [
+      1071.2318420410156,
+      997.3568058013916
+    ]
+  ],
+  "resolution": [
+    2560,
+    1440
+  ],
+  "camera": {
+    "location": [
+      -0.30000001192092896,
+      -3.549999952316284,
+      1.899999976158142
+    ],
+    "rotationEuler": [
+      1.4692970514297485,
+      5.83634651718512e-09,
+      -0.12900923192501068
+    ],
+    "lens": 34.0
+  },
+  "materials": [
+    {
+      "name": "Brushed dark steel",
+      "color": [
+        0.07500000298023224,
+        0.08500000089406967,
+        0.09000000357627869,
+        1.0
+      ],
+      "roughness": 0.30000001192092896,
+      "metallic": 0.800000011920929
+    },
+    {
+      "name": "Charcoal plaster",
+      "color": [
+        0.027000000700354576,
+        0.032999999821186066,
+        0.035999998450279236,
+        1.0
+      ],
+      "roughness": 0.949999988079071,
+      "metallic": 0.0
+    },
+    {
+      "name": "Dark walnut",
+      "color": [
+        0.06499999761581421,
+        0.027000000700354576,
+        0.012000000104308128,
+        1.0
+      ],
+      "roughness": 0.4000000059604645,
+      "metallic": 0.0
+    },
+    {
+      "name": "Dots Stroke",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0.0
+    },
+    {
+      "name": "Lamp linen",
+      "color": [
+        0.1599999964237213,
+        0.12999999523162842,
+        0.07500000298023224,
+        1.0
+      ],
+      "roughness": 0.9399999976158142,
+      "metallic": 0.0
+    },
+    {
+      "name": "Material",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.5,
+      "metallic": 0.0
+    },
+    {
+      "name": "Patinated brass",
+      "color": [
+        0.12999999523162842,
+        0.11999999731779099,
+        0.09000000357627869,
+        1.0
+      ],
+      "roughness": 0.3400000035762787,
+      "metallic": 0.800000011920929
+    },
+    {
+      "name": "Satin silver reel alloy",
+      "color": [
+        0.3799999952316284,
+        0.4000000059604645,
+        0.4300000071525574,
+        1.0
+      ],
+      "roughness": 0.47999998927116394,
+      "metallic": 0.6499999761581421
+    },
+    {
+      "name": "Screen matte",
+      "color": [
+        0.0003000000142492354,
+        0.0005000000237487257,
+        0.0006000000284984708,
+        1.0
+      ],
+      "roughness": 0.699999988079071,
+      "metallic": 0.0
+    },
+    {
+      "name": "Television_01",
+      "color": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929,
+        1.0
+      ],
+      "roughness": 0.5527864098548889,
+      "metallic": 1.0
+    },
+    {
+      "name": "Worn charcoal enamel",
+      "color": [
+        0.02500000037252903,
+        0.02800000086426735,
+        0.026000000536441803,
+        1.0
+      ],
+      "roughness": 0.3400000035762787,
+      "metallic": 0.44999998807907104
+    }
+  ],
+  "professionalTV": {
+    "source": "https://polyhaven.com/a/Television_01",
+    "license": "CC0",
+    "author": "Gabriel Radic",
+    "convertedTextures": {},
+    "material": "Television_01"
+  },
+  "materialTextures": {
+    "Brushed dark steel": [],
+    "Charcoal plaster": [],
+    "Dark walnut": [
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-3d\\..\\intro-resources\\wood_table\\wood_table_diff_2k.jpg",
+        "name": "wood_table_diff_2k.jpg",
+        "colorspace": "sRGB"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-3d\\..\\intro-resources\\wood_table\\wood_table_rough_2k.jpg",
+        "name": "wood_table_rough_2k.jpg",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-3d\\..\\intro-resources\\wood_table\\wood_table_nor_gl_1k.png",
+        "name": "wood_table_nor_gl_1k.png",
+        "colorspace": "Non-Color"
+      }
+    ],
+    "Dots Stroke": [],
+    "Lamp linen": [],
+    "Material": [],
+    "Patinated brass": [],
+    "Satin silver reel alloy": [],
+    "Screen matte": [],
+    "Television_01": [
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\Television_01\\textures\\Television_01_diff_4k.jpg",
+        "name": "Television_01_diff.png",
+        "colorspace": "sRGB"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\Television_01\\textures\\Television_01_metallic_4k.exr",
+        "name": "Television_01_metallic.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\Television_01\\textures\\Television_01_roughness_4k.jpg",
+        "name": "Television_01_roughness.png",
+        "colorspace": "Non-Color"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-resources\\Television_01\\textures\\Television_01_nor_gl_4k.exr",
+        "name": "Television_01_nor_gl.png",
+        "colorspace": "Non-Color"
+      }
+    ],
+    "Worn charcoal enamel": [
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-3d\\..\\intro-resources\\rusty_metal_02\\rusty_metal_02_diff_2k.jpg",
+        "name": "rusty_metal_02_diff_2k.jpg",
+        "colorspace": "sRGB"
+      },
+      {
+        "file": "C:\\Users\\m3lib\\Documents\\ChatGPT\\Unsolved Mysteries - Codex Archive\\assets\\intro-3d\\..\\intro-resources\\rusty_metal_02\\rusty_metal_02_rough_2k.jpg",
+        "name": "rusty_metal_02_rough_2k.jpg",
+        "colorspace": "Non-Color"
+      }
+    ]
+  },
+  "mobile": {
+    "resolution": [
+      1080,
+      1600
+    ],
+    "screenPixelCorners": [
+      [
+        40.37897229194641,
+        425.59814453125
+      ],
+      [
+        1039.6210598945618,
+        425.59814453125
+      ],
+      [
+        1039.6210598945618,
+        1174.4023323059082
+      ],
+      [
+        40.37897229194641,
+        1174.4023323059082
+      ]
+    ],
+    "camera": {
+      "location": [
+        0.4172999858856201,
+        -3.0,
+        1.7912100553512573
+      ],
+      "rotationEuler": [
+        1.5298765897750854,
+        -0.0,
+        0.0
+      ],
+      "type": "ORTHO",
+      "orthoScale": 1.9
+    }
+  }
+}

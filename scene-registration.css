@@ -1,0 +1,114 @@
+.rendered-room {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  background-size: 100% 100%;
+  pointer-events: none;
+  z-index: -1;
+  mask-image: linear-gradient(transparent, #000 3%, #000 97%, transparent);
+}
+.has-rendered-room .scene-art {
+  display: none;
+}
+.has-rendered-room .television-episodes {
+  left: 0;
+  top: 0;
+  right: auto;
+  bottom: auto;
+  width: 640px;
+  height: 480px;
+  border: 0;
+  filter: none;
+  animation: none;
+  transform-origin: 0 0;
+}
+.has-rendered-room .crt-glass {
+  width: 640px;
+  height: 480px;
+  aspect-ratio: 4/3;
+  min-height: 0;
+}
+.has-rendered-room .invitation {
+  max-width: 43%;
+  padding-right: 0;
+}
+.has-rendered-room h1 {
+  font-size: clamp(64px, 5.6vw, 114px);
+}
+.has-rendered-room .brand,
+.has-rendered-room .eyebrow,
+.has-rendered-room .case-tease,
+.has-rendered-room footer {
+  font-size: 12px;
+}
+.has-rendered-room nav a,
+.has-rendered-room footer button,
+.has-rendered-room .search {
+  font-size: 13px;
+  min-height: 44px;
+}
+.has-rendered-room footer small {
+  font-size: 12px;
+  line-height: 1.6;
+}
+.has-rendered-room .description {
+  font-size: 16px;
+  line-height: 1.75;
+}
+@media (max-width: 1100px), (max-aspect-ratio: 6/5) {
+  .has-rendered-room .rendered-room {
+    mask-image: linear-gradient(transparent, #000 10%, #000 92%, transparent);
+  }
+  .has-rendered-room header {
+    padding: 20px 20px 8px;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .has-rendered-room .brand {
+    max-width: 180px;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+  }
+  .has-rendered-room nav a {
+    white-space: nowrap;
+    padding: 10px 0;
+  }
+  .has-rendered-room nav {
+    width: auto;
+    flex: 0 0 auto;
+  }
+  .has-rendered-room .invitation {
+    max-width: none;
+    padding: 8px 24px 0;
+  }
+  .has-rendered-room footer {
+    position: relative;
+    bottom: auto;
+    margin-top: 24px;
+    flex-wrap: wrap;
+  }
+  .has-rendered-room footer small {
+    width: 100%;
+  }
+  .has-rendered-room .enter {
+    font-size: 12px;
+  }
+  .has-rendered-room .invitation .eyebrow,
+  .has-rendered-room .description,
+  .has-rendered-room .case-tease {
+    display: none;
+  }
+  .has-rendered-room h1 {
+    font-size: clamp(46px, 12vw, 76px);
+    margin: 10px 0;
+  }
+  .has-rendered-room .hook {
+    margin: 12px 0 0;
+    font-size: clamp(20px, 5.6vw, 23px);
+  }
+  .has-rendered-room .actions {
+    margin-top: var(--room-reading-gap, 440px);
+  }
+}

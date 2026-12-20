@@ -1,113 +1,74 @@
-/* Official YouTube episode openings; no downloaded media or case-offset claims. */
-(() => {
+/* Supported official embeds projected into the Blender / Unreal room screen. */
+(async () => {
   if (!document.querySelector("#scene.transmission")) return;
-  const clips = [
-    { id: "NGXBJIMqU7g", start: 0, end: 85 },
-    { id: "9OxpKTCAXCM", start: 0, end: 85 },
-    { id: "-VkFEKiCCQY", start: 0, end: 85 },
-  ];
-  const box = document.createElement("section");
-  box.className = "television-episodes";
-  box.innerHTML =
-    '<div class="crt-glass"><div id="official-episode-player"></div></div><button type="button">Play TV</button><p role="status">Official series previews | YouTube</p>';
-  const mask = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  mask.setAttribute("width", "0");
-  mask.setAttribute("height", "0");
-  mask.setAttribute("aria-hidden", "true");
-  mask.style.position = "absolute";
-  mask.innerHTML =
-    '<defs><clipPath id="crt-actual-glass" clipPathUnits="objectBoundingBox"><path d="M .025 .06 Q .5 -.06 .975 .06 C .992 .063 1 .08 1 .11 L 1 .90 C 1 .927 .99 .94 .975 .94 Q .5 1.06 .025 .94 C .01 .94 0 .927 0 .90 L 0 .11 C 0 .08 .008 .063 .025 .06 Z"/></clipPath></defs>';
-  document.body.append(mask);
+  const clips = ["NGXBJIMqU7g", "9OxpKTCAXCM", "-VkFEKiCCQY"];
+  // Begin after the distributor slate/disclaimer; these are show previews,
+  // not claimed timestamps for an individual archive case.
+  const previewStart = 35;
+  const previewEnd = 85;
   const plane = document.createElement("div");
   plane.className = "tv-episode-plane";
-  plane.append(box);
-  document.querySelector(".scene-art").append(plane);
+  plane.innerHTML =
+    '<section class="television-episodes" aria-label="Television showing official episode previews"><div class="crt-glass"><div id="official-episode-player"></div></div></section>';
+  document.querySelector("#scene").append(plane);
   document.body.classList.add("has-episode-player");
-  const position = () => {
-    // Measure layout dimensions, not the animated entrance's transformed bounds.
-    const art = document.querySelector(".scene-art");
-    const r = { width: art.clientWidth, height: art.clientHeight };
-    const scale = Math.max(r.width / 1672, r.height / 941),
-      mobile = matchMedia("(max-width:700px)").matches;
-    const x = (r.width - 1672 * scale) * (mobile ? 0.66 : 0.5),
-      y = (r.height - 941 * scale) * 0.5;
-    plane.style.transform = `translate(${x}px,${y}px) scale(${scale})`;
-  };
-  new ResizeObserver(position).observe(document.querySelector(".scene-art"));
-  position();
-  let player,
-    index = 0,
-    pausedByAtmosphere = false;
-  const quad = [
-    { x: 841, y: 210 },
-    { x: 1438, y: 171 },
-    { x: 1450, y: 686 },
-    { x: 825, y: 660 },
-  ];
-  const [a, b, c, d] = quad,
-    dx1 = b.x - c.x,
-    dx2 = d.x - c.x,
-    dx3 = a.x - b.x + c.x - d.x,
-    dy1 = b.y - c.y,
-    dy2 = d.y - c.y,
-    dy3 = a.y - b.y + c.y - d.y,
-    det = dx1 * dy2 - dx2 * dy1,
-    g = (dx3 * dy2 - dx2 * dy3) / det,
-    h = (dx1 * dy3 - dx3 * dy1) / det;
-  const matrix = [
-    (b.x - a.x + g * b.x) / 640,
-    (b.y - a.y + g * b.y) / 640,
-    0,
-    g / 640,
-    (d.x - a.x + h * d.x) / 480,
-    (d.y - a.y + h * d.y) / 480,
-    0,
-    h / 480,
-    0,
-    0,
-    1,
-    0,
-    a.x,
-    a.y,
-    0,
-    1,
-  ];
-  box.style.transform = "matrix3d(" + matrix.join(",") + ")";
-  const button = box.querySelector("button"),
-    status = box.querySelector("p");
-  button.className = "episode-play-action";
+  const box = plane.querySelector(".television-episodes");
+  const status = document.createElement("span");
   status.className = "episode-status";
-  document.querySelector("footer > div").prepend(button);
+  status.setAttribute("role", "status");
   document.querySelector("footer").append(status);
+  try {
+    await window.registerArchiveScene("assets/intro-scene/scene.json");
+  } catch (error) {
+    console.warn("Room projection unavailable", error);
+    status.textContent =
+      "Television preview unavailable. The archive is ready to enter.";
+    return;
+  }
+  const effects = document.querySelector("#motion");
+  if (effects) {
+    new MutationObserver(() => {
+      const desired = document.body.classList.contains("paused")
+        ? "Resume effects"
+        : "Pause effects";
+      if (effects.textContent !== desired) effects.textContent = desired;
+    }).observe(effects, { childList: true });
+    effects.textContent = document.body.classList.contains("paused")
+      ? "Resume effects"
+      : "Pause effects";
+  }
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-  const paused = () =>
-    document.hidden ||
-    document.body.classList.contains("paused") ||
-    reduced.matches;
-  const pause = () => {
-    if (paused()) {
-      pausedByAtmosphere = player?.getPlayerState?.() === 1;
-      player?.pauseVideo?.();
-    } else if (pausedByAtmosphere) {
-      pausedByAtmosphere = false;
-      player?.playVideo?.();
-    }
-  };
-  new MutationObserver(pause).observe(document.body, {
-    attributes: true,
-    attributeFilter: ["class"],
-  });
-  document.addEventListener("visibilitychange", pause);
-  reduced.addEventListener("change", pause);
+  const shouldRun = () => !document.hidden && !reduced.matches;
+  let player,
+    ready = false,
+    index = 0,
+    resumeTimer;
   const load = () => {
+    if (!ready || !shouldRun()) return;
     box.classList.remove("is-unavailable");
-    const clip = clips[index];
+    player.mute();
     player.loadVideoById({
-      videoId: clip.id,
-      startSeconds: 0,
-      endSeconds: clip.end,
+      videoId: clips[index],
+      startSeconds: previewStart,
+      endSeconds: previewEnd,
     });
   };
+  const sync = () => {
+    if (!ready) return;
+    clearTimeout(resumeTimer);
+    if (shouldRun()) player.playVideo();
+    else player.pauseVideo();
+  };
+  document.addEventListener("visibilitychange", sync);
+  reduced.addEventListener("change", sync);
+  // A normal page interaction can satisfy browser autoplay restrictions; no extra player step.
+  document.addEventListener(
+    "pointerdown",
+    () => {
+      if (ready && shouldRun()) player.playVideo();
+    },
+    { once: true },
+  );
   window.archiveEpisodePreview = {
     next: () => {
       index = (index + 1) % clips.length;
@@ -116,70 +77,69 @@
     state: () => player?.getPlayerState?.(),
     time: () => player?.getCurrentTime?.(),
   };
-  button.onclick = () => {
-    if (player?.playVideo) {
-      player.mute();
-      player.playVideo();
-    }
-  };
   const prior = window.onYouTubeIframeAPIReady;
   window.onYouTubeIframeAPIReady = () => {
     prior?.();
     player = new YT.Player("official-episode-player", {
       width: "100%",
       height: "100%",
-      videoId: clips[0].id,
+      videoId: clips[0],
       playerVars: {
-        controls: 1,
+        controls: 0,
+        disablekb: 1,
+        fs: 0,
         playsinline: 1,
         origin: location.origin,
-        autoplay: paused() ? 0 : 1,
+        autoplay: shouldRun() ? 1 : 0,
         mute: 1,
-        start: 0,
-        end: clips[0].end,
+        start: previewStart,
+        end: previewEnd,
+        hl: "en",
       },
       events: {
         onReady: () => {
+          ready = true;
           player.getIframe().title =
             "Official Unsolved Mysteries episode previews";
           player.mute();
-          if (!paused()) player.playVideo();
+          sync();
         },
         onAutoplayBlocked: () => {
-          button.hidden = false;
           status.textContent =
-            "Select Play to start official YouTube previews.";
+            "Preview waiting for browser playback permission.";
         },
-        onStateChange: (e) => {
-          if (e.data === 1) {
+        onStateChange: ({ data }) => {
+          if (data === 1) {
             document.body.classList.add("episode-playing");
-            button.hidden = true;
-            pause();
-          }
-          if (e.data === 0 && !paused()) {
+            status.textContent = "";
+            if (!shouldRun()) player.pauseVideo();
+          } else if (data === 0 && shouldRun()) {
             index = (index + 1) % clips.length;
             load();
+          } else if (data === 2 && shouldRun()) {
+            // The chosen entrance is a continuous ambient preview, with no site pause/play control.
+            clearTimeout(resumeTimer);
+            resumeTimer = setTimeout(() => {
+              if (shouldRun()) player.playVideo();
+            }, 120);
           }
         },
-        onError: (e) => {
-          document.body.classList.remove("episode-playing");
+        onError: ({ data }) => {
           box.classList.add("is-unavailable");
-          status.textContent =
-            "YouTube preview unavailable (code " +
-            e.data +
-            "). Illustrated transmission remains available.";
-          button.hidden = false;
+          document.body.classList.remove("episode-playing");
+          status.textContent = `YouTube preview unavailable (${data}). The archive remains available.`;
         },
       },
     });
   };
   if (window.YT?.Player) window.onYouTubeIframeAPIReady();
   else {
-    const s = document.createElement("script");
-    s.src = "https://www.youtube.com/iframe_api";
-    s.onerror = () =>
-      (status.textContent =
-        "YouTube unavailable; illustrated transmission remains available.");
-    document.head.append(s);
+    const script = document.createElement("script");
+    script.src = "https://www.youtube.com/iframe_api";
+    script.onerror = () => {
+      status.textContent =
+        "Episode preview unavailable. Enter the archive to continue.";
+    };
+    document.head.append(script);
   }
 })();

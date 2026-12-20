@@ -1,0 +1,47 @@
+{
+  "engine": "Unreal Engine 5.8.3-58210709",
+  "renderer": "DirectX12 Shader Model 6; hardware ray tracing; Lumen; actual automation screenshot captures",
+  "source": "Blender-authored room with CC0 Poly Haven Television_01 asset and original UVs; resource provenance in assets/intro-resources",
+  "files": [
+    {
+      "path": "unreal/render-desktop.png",
+      "bytes": 3509183,
+      "sha256": "8D1C6D1CA6E97679B7BCA8E8AB3FA35B3C1AAA1CF8AF05784CF374A9F0B0B958",
+      "modifiedUtc": "2026-12-20T16:12:41.7764750Z"
+    },
+    {
+      "path": "unreal/render-mobile.png",
+      "bytes": 926664,
+      "sha256": "69B471457711EEDF3F35F2FD982426D941ECA5F3B2943A73DE54989208DEF5E1",
+      "modifiedUtc": "2026-12-20T16:13:32.4249962Z"
+    },
+    {
+      "path": "unreal/screen-projection.json",
+      "bytes": 586,
+      "sha256": "0535D5C0DBCD93EF73B54A0ABCA8DCE5FE02105753F61ECEF1A88508E79FDECC",
+      "modifiedUtc": "2026-12-20T16:12:38.5107024Z"
+    },
+    {
+      "path": "unreal/screen-projection-mobile.json",
+      "bytes": 574,
+      "sha256": "85D93C8203670C8C397C1313CFCDD8CDD9A07E4BB3E357A3C59080673A1800B9",
+      "modifiedUtc": "2026-12-20T16:13:29.4193262Z"
+    },
+    {
+      "path": "assets/intro-3d/intro-room.fbx",
+      "bytes": 176844,
+      "sha256": "D5814FBC169BC74C693BE274B5C764EB6E83DF1020EDFD9CE223BA95FC57336F",
+      "modifiedUtc": "2026-12-20T16:12:02.6293240Z"
+    },
+    {
+      "path": "assets/intro-3d/scene-manifest.json",
+      "bytes": 7310,
+      "sha256": "E655E498319F68538DF2337FB5CC496C1609A4422F654BA38A8B33663F96663D",
+      "modifiedUtc": "2026-12-20T16:12:10.3601511Z"
+    }
+  ],
+  "desktopLog": "unreal/render-professional-final-desktop.log",
+  "mobileLog": "unreal/render-professional-final-mobile.log",
+  "review": "Rendered and visually inspected by implementation agent; final independent review and web embedding validation remain parent responsibilities",
+  "publication": "No web files changed; no commit, push or deployment by Unreal specialist"
+}

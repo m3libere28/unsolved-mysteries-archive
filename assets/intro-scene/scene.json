@@ -1,0 +1,54 @@
+{
+  "pipeline": "Blender scene assembly, Unreal Engine offline rendering, browser-projected official player",
+  "resources": "docs/INTRO_SCENE_RESOURCES.md",
+  "desktop": {
+    "image": "assets/intro-scene/room-desktop.webp",
+    "resolution": [
+      2560,
+      1440
+    ],
+    "screenPixelCorners": [
+      [
+        1064.8377658609386,
+        278.79505750501625
+      ],
+      [
+        1994.3170910413564,
+        288.35816460918795
+      ],
+      [
+        1974.101380441593,
+        972.3993714431988
+      ],
+      [
+        1071.2317849620438,
+        997.356723923407
+      ]
+    ]
+  },
+  "mobile": {
+    "image": "assets/intro-scene/room-phone.webp",
+    "resolution": [
+      1080,
+      1600
+    ],
+    "screenPixelCorners": [
+      [
+        40.37893441361484,
+        425.5980798058565
+      ],
+      [
+        1039.6210396767722,
+        425.5980798058563
+      ],
+      [
+        1039.6210393040394,
+        1174.4023128672482
+      ],
+      [
+        40.37893404088197,
+        1174.4023128672484
+      ]
+    ]
+  }
+}

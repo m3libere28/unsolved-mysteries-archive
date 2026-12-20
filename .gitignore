@@ -22,3 +22,12 @@ source-image-audit.json
 /assets/3d/folder-cover-geometry.json
 /review-motion/
 /artifacts/
+/unreal/**/DerivedDataCache/
+/unreal/**/Intermediate/
+/unreal/**/Saved/
+/unreal/**/Content/
+/unreal/*.log
+/assets/intro-3d/*.png
+/assets/intro-3d/*.blend1
+/assets/intro-3d/*.log
+/assets/intro-resources/

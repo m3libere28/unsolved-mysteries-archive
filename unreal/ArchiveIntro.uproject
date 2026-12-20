@@ -1,0 +1,1 @@
+{"FileVersion":3,"EngineAssociation":"5.8","Category":"Film","Description":"Original mystery archive entrance","Plugins":[{"Name":"PythonScriptPlugin","Enabled":true},{"Name":"EditorScriptingUtilities","Enabled":true},{"Name":"MovieRenderPipeline","Enabled":true}]}

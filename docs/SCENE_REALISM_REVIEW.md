@@ -1,0 +1,46 @@
+# Independent scene realism review
+
+Inspected actual Blender `assets/intro-3d/intro-room-proof.png` and Unreal `unreal/render-desktop.png`, 20 December 2026. These are development preflights, not final scene acceptance. Review used the design-critique framework. No live mobile interaction or playback was assessed here.
+
+## First impression
+
+The dominant television at right and open left region support the intended entrance composition. The image currently reads as a modeled prop set rather than a photographed room. Merely adding higher-resolution textures will not resolve physical construction and light motivation.
+
+## Priority fixes
+
+1. **Unreal material mapping:** large checker patches on wall and table immediately expose an unfinished material graph. Correct connections, world-scale texture mapping and normal color space before judging the renderer. Blender tabletop grain also appears oversized and aggressively orange.
+2. **Physical support:** reel-to-reel deck appears suspended on the wall without bracket, shelf, feet or cabling. Place on a believable shelf/table and establish contact shadows. Reels need dark tape packs, satin metal faces and a plausible tape path; current gold discs look like tokens.
+3. **TV construction:** thick top/base rails and a uniform enamel shader suggest a welded crate. Introduce credible molded shell/veneer construction, restrained seams, thin trim and differentiated hardware. Dirt cannot substitute for plausible manufacture.
+4. **Light motivation:** Unreal lamp throws a severe shadow while its shade is not convincingly lit. Use a larger warm source associated with the shade, fabric transmission and softer penumbra; retain localized contact darkness. Very restrained cooler screen spill can integrate playing footage with surrounding trim/table.
+5. **Surface scale:** enamel should have fine microtexture rather than visible stone-like mottling. Wood grain, roughness and normal detail must use physical dimensions. Avoid identical damage patterns on separate cabinet pieces.
+6. **Finishing:** smooth visible lamp cone facets, add subtle real construction details and limited cable traces. Keep the left region quiet for text rather than filling it with random props.
+
+## Acceptance evidence still required
+
+Render the corrected desktop and phone cameras, composite actual video into the exported screen quad, and inspect both while playing. Confirm readable HTML, player visibility without cabinet cropping, plausible reflected screen light, no floating props, no repeated giant texture tiles. No final photoreal score is assigned to these unfinished preflights.
+
+Concrete feedback was sent directly to both Blender and Unreal specialists. No website files or publication settings were modified by this review.
+
+## Professional television replacement follow-up
+
+Inspected newly replaced Blender desktop and phone plates. The professionally textured television is a substantial advance: plausible numbered tuning dials, perforated speaker grille, trim joints, localized scratches and material variation resolve the earlier toy/crate appearance. Removing the unsupported reel deck and mixer also makes the room physically more credible. Desktop cabinet sits on the table with believable contact shadow, and left negative space remains available.
+
+Remaining before final acceptance: tabletop grain remains unusually coarse/orange for this scale and competes with the TV. Desaturate and reduce coarse relief. Lamp shade silhouette still angular/simple; subtle fabric texture/transmission and softer motivated illumination would improve it. Phone plate is an extreme close crop: full screen appears inside frame, but knobs and most room context disappear, so verify final composition still reads as a television rather than a floating video frame. Do not equate this isolated plate with a tested final mobile splash. Screen is blank in this proof; actual embedded playback and registration remain unreviewed. Final Unreal conversion/material fidelity must be judged separately, not inherited from the Blender proof.
+
+## Integrated Unreal web review
+
+Independently inspected localhost:8081/intro.html in Chromium at1440x1000 and390x844 with actual official video playing. Both returned player state1 at approximately7seconds, registered-room class present, no horizontal document overflow. Enter archive navigated successfully to index.html with main hero h1 present at both sizes. No extra Play TV control appears. Reduced-motion phone check returned cued player state5/time0 (not autoplaying), as intended.
+
+Screenshots: artifacts/independent-unreal-desktop.png and artifacts/independent-unreal-phone.png. These include real footage, not a static placeholder.
+
+Screen/video alignment is convincing in the inspected frames: straight player edges meet the rendered inset aperture without the former floating frame mismatch. Hardware texture, trim, tuning dials and contact-lit table improve plausibility substantially. Dark scene and readable cream typography coexist successfully. This is an offline Unreal rendered plate with web video compositing; not an Unreal runtime running in the browser.
+
+Remaining limitations: desktop cover composition at1440x1000 crops the right cabinet and part of tuning controls; phone intentionally loses almost all room context/knobs and reads more as a close screen shot. Main Enter action falls near/below the390x844 fold, although Skip to cases remains immediately visible. First7seconds show the episode disclaimer; a verified engaging official preview segment would improve first impression, without inventing timestamps. Strongly weathered surface still looks game-asset-like in places, and static lighting does not respond dynamically to footage. These are honest art-direction limits, not grounds for claiming photographic perfection. No full-browser matrix, screen-reader audit or universal final9/10 claim was performed.
+
+### Final local recheck after composition corrections
+
+Refreshed independent desktop1440x1000, phone390x844 and320x844 screenshots. At all three widths the actual player was running around40seconds with no document overflow. Desktop now shows the complete TV cabinet and tuning controls, title fits its left column without overlap, and video remains aligned to the inset. Phone Enter archive bottom is811.8px at390x844 and708.1px at320x844, fully inside the viewport. The opening now shows episode footage rather than the disclaimer. These changes resolve the specific cabinet-crop, above-fold action and opening-content issues identified above.
+
+Remaining disclosed tradeoffs: phone intentionally shows an extreme TV crop with little room context; lighting is baked rather than reacting to footage; heavily aged textures still have a recognizable game-asset character in places. This is a credible substantial advance over the floating shell, not a claim of indistinguishability from filmed reality. Current screenshots overwrite independent-unreal-desktop.png and independent-unreal-phone.png; extra320proof is independent-unreal-phone320.png. Appropriate for user review/publication with those limitations, without asserting a universal9/10 or completing unrelated archive research.
+
+Implementation follow-up: the remaining mobile footer overlap was fixed by placing the footer in normal document flow. Root browser checks at320/390px measured a24px gap after the actions, no horizontal overflow, and Enter bottom711/815px within844px viewport. These last measurements are implementation verification, not a new independent photographic score. Desktop whole-cabinet framing, earlier selected footage and phone CTA placement were independently rechecked above.
