@@ -2,9 +2,9 @@
 
 Title: Signals After Midnight
 Created December 20, 2026 in the user's existing Suno account. No purchase or audio download.
-Official song: https://suno.com/song/fde25843-2 f29-417 c-8093-b700 cae62 a8 c
-Alternate: https://suno.com/song/c2651951-9 fce-493 e-8 f4 f-a4198 f3 e9777
-Official embed verified in Share > Embed: https://suno.com/embed/fde25843-2 f29-417 c-8093-b700 cae62 a8 c
+Official song: https://suno.com/song/fde25843-2f29-417c-8093-b700cae62a8c
+Alternate: https://suno.com/song/c2651951-9fce-493e-8f4f-a4198f3e9777
+Official embed verified in Share > Embed: https://suno.com/embed/fde25843-2f29-417c-8093-b700cae62a8c
 
 Original brief: Instrumental only. Eerie late-1980 s/early-1990 s documentary mystery mood. Dark cinematic synth motifs, a restrained suspense pulse, atmospheric pads, sparse percussion and space between notes. A distinct original composition; do not reproduce the Unsolved Mysteries theme, recognizable melody, recording, host voice or arrangement.
 

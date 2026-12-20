@@ -430,7 +430,7 @@ function latestUpdate(c) {
 const failedImages = new Set();
 function indexArtwork(c) {
   return {
-    url: "assets/case-index/" + c.id + ".svg",
+    url: "assets/case-index/" + encodeURIComponent(c.id) + ".svg",
     alt: "Original typographic case index for " + c.title,
     caption:
       "Original case-specific index artwork · Not a case photograph or evidence",

@@ -6,11 +6,11 @@ This design is isolated on `codex/folder-atlas` in `C:/Users/m3 lib/Documents/Ch
 Run `python -m http.server 8081`. No build dependencies. Run `python scripts/verify_data.py` for catalog/review/location/image integrity. JavaScript syntax can be checked with `node --check app.js`, `node --check map.js`, and `node --check audio.js`.
 
 ## Content coverage
-- 411 official public-gallery records, matching the gallery sitemap/listing at retrieval on December20, 2026. This is not a verified list of every broadcast segment, podcast or season.
+- 411 official public-gallery records, matching the gallery sitemap/listing at retrieval on December 20, 2026. This is not a verified list of every broadcast segment, podcast or season.
 - 46 independently source-reviewed files;365 await review. Seven reviewed files still have no independently verified current disposition. Dates distinguish source findings from dates checked; no update found never means unresolved.
 - Five expanded synopses/timelines, including Oliver Munson. Other entries carry brief source metadata and independently researched later developments where available. Court decisions, police resolutions and allegations are distinguished; no claim that all outstanding questions are resolved.
 - 54 sourced public city references across52 city centers. Pins are approximate city centers, not exact incident/private addresses.357 cases have no mapped location in this edition.
--56 cases have licensed/public-domain visual sources:26 archival subject images, oneFBI composite and29 location-context photographs. Credits, licenses and image types appear in dossiers. Remaining355 use distinct factual typographic index art, not simulated evidence. All411 have links to original official case-image sources; source images without established reuse permission are linked rather than copied. Remote media may fail; fallback labels disclose that fact.
+-56 cases have licensed/public-domain visual sources:26 archival subject images, one FBI composite and29 location-context photographs. Credits, licenses and image types appear in dossiers. Remaining355 use distinct factual typographic index art, not simulated evidence. All411 have links to original official case-image sources; source images without established reuse permission are linked rather than copied. Remote media may fail; fallback labels disclose that fact.
 
 ## Interface
 Brown manila folders open with a top-hinged flap into cream case dossiers. Current status findings and post-broadcast developments are prominent and separated from historical show labels. Keyboard, reduced-motion and mobile behavior are supported. Discovery URLs preserve search/category/show-label/review-state/sort/page and case ID. Browser Back closes or navigates dossiers.
