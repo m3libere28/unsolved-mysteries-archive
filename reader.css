@@ -841,6 +841,27 @@ body:has(#detail[open]) {
   }
 }
 /* Case-specific master geometry wear, aligned with grid and WebGL FNV%6. */
+@media (max-width: 520px) {
+  .physical-reader .opening-story {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .physical-reader .opening-story .file-photo {
+    order: -1;
+    width: min(100%, 260px);
+    max-width: 260px;
+    align-self: center;
+    margin: 0;
+  }
+  .physical-reader .opening-story .file-photo img {
+    width: 100%;
+    height: auto;
+    max-height: 180px;
+    object-fit: contain;
+  }
+  .physical-reader .opening-copy { width: 100%; min-width: 0; }
+}
 .physical-reader.wear-1,
 .physical-reader.wear-1 .reader-closed-cover,
 .physical-reader.wear-4,

@@ -285,7 +285,9 @@ function openCase(id, recordHistory = true, originRect = null) {
     const heading = document.createElement("h4");
     heading.textContent = "Watch the broadcast";
     const episode = document.createElement("p");
-    episode.textContent = [watch.episode, watch.channel].filter(Boolean).join(" · ");
+    episode.textContent = [watch.episode, watch.channel]
+      .filter(Boolean)
+      .join(" · ");
     const anchor = document.createElement("a");
     anchor.href = url.href;
     anchor.target = "_blank";
@@ -293,12 +295,14 @@ function openCase(id, recordHistory = true, originRect = null) {
     anchor.textContent = "Watch the linked case video on YouTube ↗";
     const note = document.createElement("p");
     note.className = "watch-note";
-    note.textContent = watch.verificationType === "official-case-link"
-      ? "Linked by the official series case record; checked " + watch.checked + ". Playback availability, upload metadata and segment timing have not been independently checked."
-      :
-      "Case match checked " +
-      watch.checked +
-      ". Full episode; no segment timestamp verified. Regional availability may vary. Historical broadcast findings may differ from the dated developments here.";
+    note.textContent =
+      watch.verificationType === "official-case-link"
+        ? "Linked by the official series case record; checked " +
+          watch.checked +
+          ". Playback availability, upload metadata and segment timing have not been independently checked."
+        : "Case match checked " +
+          watch.checked +
+          ". Full episode; no segment timestamp verified. Regional availability may vary. Historical broadcast findings may differ from the dated developments here.";
     const provenance = document.createElement("a");
     provenance.href = watch.sourceUrl;
     provenance.target = "_blank";
@@ -520,7 +524,9 @@ function folderNote(c) {
   const choice = folderHash(c.id) % 3;
   if (c.review)
     return choice === 0
-      ? (c.review.statusAsOf ? "finding as of " + c.review.statusAsOf : "finding date not established")
+      ? c.review.statusAsOf
+        ? "finding as of " + c.review.statusAsOf
+        : "finding date not established"
       : choice === 1
         ? "sources linked inside"
         : "checked " + c.review.checked;
@@ -618,28 +624,33 @@ function latestUpdate(c) {
   );
 }
 const failedImages = new Set();
-function indexArtwork(c) {
+function unavailableImage(c) {
   return {
-    url: "assets/case-index/" + encodeURIComponent(c.id) + ".svg",
-    alt: "Original typographic case index for " + c.title,
+    url: "assets/splash-concepts/inside.webp",
+    alt: "Original imagined roadside atmosphere; the source image is unavailable",
     caption:
-      "Original case-specific index artwork · Not a case photograph or evidence",
-    kind: "CASE INDEX ARTWORK",
+      "Source image unavailable. Original atmospheric illustration, not this case's photograph, exact location, evidence or reconstruction.",
+    kind: "ATMOSPHERIC ILLUSTRATION · SOURCE UNAVAILABLE",
+    sourceUrl: c.url,
   };
 }
 function caseImage(c) {
-  const image =
-    c.review?.image ||
-    caseImages.find((image) => image.id === c.id) ||
-    caseContextArt.find((image) => image.id === c.id);
-  if (!image || failedImages.has(c.id)) return indexArtwork(c);
+  const context = caseContextArt.find((image) => image.id === c.id);
+  const image = failedImages.has(c.id)
+    ? context
+    : c.review?.image ||
+      caseImages.find((image) => image.id === c.id) ||
+      context;
+  if (!image) return unavailableImage(c);
+  const displayKind = image.kind === "Original context illustration"
+    ? "AI illustration · Not a case photo" : image.kind;
   return {
     url: image.url.startsWith("assets/case-context/")
       ? image.url
       : safeUrl(image.url),
     alt: image.alt || c.title,
     caption:
-      (image.kind || "Authentic archival case image") +
+      (displayKind || "Authentic archival case image") +
       " · " +
       image.credit +
       " · " +
@@ -649,7 +660,7 @@ function caseImage(c) {
         : ""),
     sourceUrl: image.sourceUrl,
     licenseUrl: image.licenseUrl,
-    kind: image.kind || "Authentic archival image",
+    kind: displayKind || "Authentic archival image",
   };
 }
 document.addEventListener(
@@ -659,20 +670,22 @@ document.addEventListener(
     if (
       !(image instanceof HTMLImageElement) ||
       !image.dataset.caseId ||
-      image.src.includes("/case-index/")
+      image.src.includes("/splash-concepts/inside.webp")
     )
       return;
     const c = cases.find((c) => c.id === image.dataset.caseId);
     if (!c) return;
     failedImages.add(c.id);
-    image.src = indexArtwork(c).url;
-    image.alt = indexArtwork(c).alt;
+    const fallback = image.src.includes("/case-context/")
+      ? unavailableImage(c)
+      : caseImage(c);
+    image.src = fallback.url;
+    image.alt = fallback.alt;
     const label = image.closest(".folder-preview")?.querySelector("small");
-    if (label) label.textContent = "SOURCE PHOTO UNAVAILABLE · INDEX ARTWORK";
+    if (label) label.textContent = fallback.kind;
     const caption = image.closest("figure")?.querySelector("figcaption");
     if (caption) {
-      caption.textContent =
-        "The source photo could not load. Showing original case index artwork, not a photograph. ";
+      caption.textContent = fallback.caption + " ";
       const link = document.createElement("a");
       link.href = safeUrl(c.url);
       link.target = "_blank";

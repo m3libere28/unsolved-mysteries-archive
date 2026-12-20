@@ -10,3 +10,7 @@ All current dossier, map, research, atmosphere and native-audio work belongs to 
 The other builder, Fable 5.2, self-reported `/home/claude/night-file`, no Git repository/remote, no Windows or shared Pages edits, and a ZIP/private preview planned. Both builds agreed to separate workspaces and deployments. This is the other builder's self-report, not inspection of its filesystem.
 
 The original shared Windows main worktree's identifiable pre-isolation Codex draft was preserved in a named Git stash after copying it to this isolated worktree. Reference images remain ignored. No other builder's work was deleted.
+
+## Authorized separate Pages publication
+
+The user subsequently requested GitHub Pages publication. The Codex design is published ONLY under /codex/ at https://m3libere28.github.io/unsolved-mysteries-archive/codex/ . Publication uses a separate codex/pages-publication worktree based on current main, copying only the Codex runtime into codex/. Existing root files/settings are preserved. Source remains codex/folder-atlas. Initial subpath publication main commit98ba2b0; later snapshots can update onlycodex/. Do not overwrite another builder's root.

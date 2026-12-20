@@ -1,0 +1,146 @@
+[
+  {
+    "id": "robert-fisher",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Robert_William_Fisher.png/960px-Robert_William_Fisher.png",
+    "alt": "Robert William Fisher in FBI-distributed photographs",
+    "credit": "Federal Bureau of Investigation",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_William_Fisher.png",
+    "rights": "Public domain — U.S. federal government work",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "kind": "Authentic case image",
+    "caseSourceUrl": "https://unsolved.com/gallery/robert-fisher/",
+    "fileTitle": "File:Robert_William_Fisher.png",
+    "captionNote": "Historical identification photographs, not a claim about present Top Ten membership.",
+    "verification": {
+      "checked": "2026-12-20",
+      "httpStatus": 403,
+      "contentType": "text/plain",
+      "browserRenderVerified": true,
+      "browserDimensions": [
+        960,
+        620
+      ],
+      "browserError": null
+    }
+  },
+  {
+    "id": "ghost-blimp",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/L-8_blimp.jpg",
+    "alt": "Navy airship L-8 over USS Hornet in April 1942",
+    "credit": "U.S. Navy, photograph NH 53294",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:L-8_blimp.jpg",
+    "rights": "Public domain — U.S. federal government work",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "kind": "Authentic case image",
+    "caseSourceUrl": "https://unsolved.com/gallery/ghost-blimp/",
+    "fileTitle": "File:L-8_blimp.jpg",
+    "captionNote": "The actual airship before the August disappearance; not a photograph of the disappearance.",
+    "verification": {
+      "checked": "2026-12-20",
+      "httpStatus": 403,
+      "contentType": "text/plain",
+      "browserRenderVerified": true,
+      "browserDimensions": [
+        589,
+        734
+      ],
+      "browserError": null
+    }
+  },
+  {
+    "id": "alcatraz-escape",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg",
+    "alt": "FBI photograph of the dummy head found in Frank Morris’s cell",
+    "credit": "Federal Bureau of Investigation",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg",
+    "rights": "Public domain — U.S. federal government work",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "kind": "Authentic case artifact",
+    "caseSourceUrl": "https://unsolved.com/gallery/alcatraz-escape/",
+    "fileTitle": "File:Dummy_head_made_by_Frank_Morris_to_facilitate_his_escape_from_Alcatraz_in_1962.jpg",
+    "captionNote": "Actual escape artifact, not proof the escapees survived. Source versions differ in dimensions; inspect rendered result.",
+    "verification": {
+      "checked": "2026-12-20",
+      "httpStatus": 403,
+      "contentType": "text/plain",
+      "browserRenderVerified": true,
+      "browserDimensions": [
+        1415,
+        1500
+      ],
+      "browserError": null
+    }
+  },
+  {
+    "id": "shroud-of-turin",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Shroud_of_Turin_1898_poster.jpg",
+    "alt": "Historical poster advertising the 1898 exhibition of the Shroud of Turin",
+    "credit": "Catholic Church; historical poster via Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shroud_of_Turin_1898_poster.jpg",
+    "rights": "Public domain — 1898 publication; Commons PD-old designation",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "kind": "Authentic historical artifact",
+    "caseSourceUrl": "https://unsolved.com/gallery/shroud-of-turin/",
+    "fileTitle": "File:Shroud_of_Turin_1898_poster.jpg",
+    "captionNote": "Historical exhibition poster, not a scientific image or proof of the cloth’s age.",
+    "verification": {
+      "checked": "2026-12-20",
+      "httpStatus": 403,
+      "contentType": "text/plain",
+      "browserRenderVerified": true,
+      "browserDimensions": [
+        744,
+        1076
+      ],
+      "browserError": null
+    }
+  },
+  {
+    "id": "mickey-trudy-thompson",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Mickey_Thompson_Challenger_I_%282967316249%29.jpg/960px-Mickey_Thompson_Challenger_I_%282967316249%29.jpg",
+    "alt": "Mickey Thompson’s Challenger I land-speed record car at the NHRA museum",
+    "credit": "Wally Parks NHRA Motorsports Museum",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mickey_Thompson_Challenger_I_(2967316249).jpg",
+    "rights": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "kind": "Authentic biographical artifact",
+    "caseSourceUrl": "https://unsolved.com/gallery/mickey-trudy-thompson/",
+    "fileTitle": "File:Mickey_Thompson_Challenger_I_(2967316249).jpg",
+    "captionNote": "Actual career artifact photographed in 2008; not crime-scene evidence or a portrait of Trudy.",
+    "verification": {
+      "checked": "2026-12-20",
+      "httpStatus": 403,
+      "contentType": "text/plain",
+      "browserRenderVerified": true,
+      "browserDimensions": [
+        960,
+        638
+      ],
+      "browserError": null
+    }
+  },
+  {
+    "id": "airliner-crash-at-gander",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Arrow_Air_McDonnell_Douglas_DC-8-63CF_N950JW_at_Miami_International_Airport_%28MIA%29_on_4_May_1985.jpg/960px-Arrow_Air_McDonnell_Douglas_DC-8-63CF_N950JW_at_Miami_International_Airport_%28MIA%29_on_4_May_1985.jpg",
+    "alt": "Arrow Air DC-8 N950JW at Miami on May 4, 1985",
+    "credit": "Lukas Lusser, jetstream.ch",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arrow_Air_McDonnell_Douglas_DC-8-63CF_N950JW_at_Miami_International_Airport_(MIA)_on_4_May_1985.jpg",
+    "rights": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "kind": "Authentic case image",
+    "caseSourceUrl": "https://unsolved.com/gallery/airliner-crash-at-gander/",
+    "fileTitle": "File:Arrow_Air_McDonnell_Douglas_DC-8-63CF_N950JW_at_Miami_International_Airport_(MIA)_on_4_May_1985.jpg",
+    "captionNote": "The actual aircraft later lost at Gander; photograph taken months before the accident. Commons VRT permission ticket2025080510016672.",
+    "verification": {
+      "checked": "2026-12-20",
+      "httpStatus": 403,
+      "contentType": "text/plain",
+      "browserRenderVerified": true,
+      "browserDimensions": [
+        960,
+        640
+      ],
+      "browserError": null
+    }
+  }
+]

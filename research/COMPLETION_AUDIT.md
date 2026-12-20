@@ -12,15 +12,15 @@ This is a checkpoint, not full project completion. Preview http://localhost:8081
   "awaitingInDepthDossier": 306,
   "mappedCityReferences": 79,
   "withoutCoordinates": 332,
-  "filesWithSourcedImagery": 57,
-  "indexArtworkFallback": 346,
+  "filesWithSourcedImagery": 62,
+  "indexArtworkFallback": 0,
   "scope": "Official public-gallery records, not a verified list of every broadcast segment.",
   "caseLinkedYouTubeReferences": 380,
   "uploadMetadataReviewedYouTubeMatches": 7,
   "publisherOnlyYouTubeLinks": 373,
   "awaitingYouTubeMatch": 31,
   "outcomesUnconfirmedAfterReview": 36,
-  "originalContextIllustrations": 8,
+  "originalContextIllustrations": 349,
   "sourceDerivedChapterDiagrams": 1644,
   "chapterVisualSurfaces": 2055,
   "broadcastCandidateOccurrences": 1774,
@@ -64,3 +64,11 @@ Explicit user request: use animated Transmission as splash, keep Robert Stack ma
 ## Entrance transition update
 
 Enter archive now uses same-origin cross-document View Transitions for a650/800ms eased crossfade. Older engines use340ms departure plus650ms dark arrival veil; ordinary modified links remain native. Reduced motion skips authored transition animations; BFCache restore removes departure opacity. Intro prefetches main document/approved hero. Actual Chromium desktop/phone navigation exposed entrance-old/new animations; normal/reduced/forced fallback all reached visible Stack main without errors. Clips artifacts/entrance-handoff-{desktop,phone,reduced,fallback}.mp4. No shared publication.
+
+## Full folder-image and official-TV update
+
+All411folder primary images now load in Chromium:62sourced and349original labeled context illustrations; zero index-text fallback.351context records include2superseded by sourced photos. Six source/artifact records added, browserverified. All320bulk panels screened plus24context additions;8misleading panels regenerated. Context art normalized3:2. Mobile Story now single-column with roughly246x166px context images instead of tiny letterbox. Source photographs remain uncropped. Runtime source failures retain an explicitly labeled local atmospheric fallback.
+
+Official YouTube player cycles supported85-second episode openings from3metadata-reviewed Stack uploads. It is not a downloaded/edited new film or a case-timestamp-verified montage. Muted official playback, pause/resume and advancing to next video passed desktop/390. A curved SVG glass mask and perspective projection replace the rectangular-on-TV appearance. Client layout dimensions fix double-scaling from the entrance animation. No media download. Provider availability/ads/buffering/autoplay remain limitations. Intro handoff and approved Stack hero persist. Publication updates ONLY codex/ snapshot directory, never existing root files.
+
+New proof: artifacts/tv-top-bottom-curve.png, artifacts/all-images-phone-bermuda-triangle.png, artifacts/all-images-phone-ghost-blimp.png, artifacts/all-images-phone-tami-lynn-leppert.png. Latest independent folder score remains8.7 before this photo/readability change; no automatic9claim. Broad research still102/411reviewed,105/411expanded,79mapped. These gaps remain despite full image coverage.

@@ -12,7 +12,7 @@ Run `python -m http.server 8081`. The site is static, with no build dependencies
 - 102 source-reviewed records; 309 await review. 36 reviewed outcomes remain unconfirmed. Unknown finding dates remain unknown; checked dates are separate. No-update findings never establish an open case.
 - 105 expanded original on-site dossiers; 306 need expansion. Most have roughly 190–280 words plus facts/chronology; Roswell is deeper. This is substantial partial coverage, not archive-wide completion.
 - 79 sourced public city references at 76 unique coordinate points; 332 unmapped. Public city references never certify exact incident/private address precision.
-- 57 sourced Story images (29 case/archival/composite, 28 location-context), plus 8 explicitly labeled original context illustrations. 346 use index artwork. Four source-derived diagrams per record provide chapter visuals, not authentic evidence or additional case photography.
+- All 411 folders now have a visual: 62 sourced images and 349 explicitly labeled original AI context illustrations. No primary Story/index-text placeholders remain. Source photographs/artifacts take priority; illustrations do not depict actual evidence, possessions, people or exact locations. All411 primary image URLs passed Chromium loading;8potentially misleading generated panels were replaced after visual review.
 - 380 case-linked YouTube references: 7 upload-metadata-reviewed; 373 directly publisher-linked, with playback/upload metadata/timing not independently checked. 31 unmatched.
 
 `editorial-coverage.json` and `editorial-queue.json` track depth, review, imagery and map gaps for every record. These are progress reports, not a claim that the archive-wide work is finished.
@@ -59,3 +59,5 @@ Specialists actually used: visual/material/3D, factual case editing, imagery sou
 ## Interactive entrance comparison
 
 User requested working versions of all three concepts after reviewing mockups. Visit concepts.html?concept=transmission, concepts.html?concept=file, or concepts.html?concept=inside. These prototypes do not replace intro.html or the main Stack hero. The user selected animated Transmission. intro.html is now that entrance; the main Stack hero remains unchanged. The other concepts remain comparison prototypes.
+
+The Transmission entrance uses official YouTube episode-opening previews, cycled through the supported IFrame API, inside a curved SVG glass mask and perspective projection. The video itself follows bowed top/bottom edges. Provider controls remain available; no episode media downloaded. Muted autoplay is attempted, with Play TV fallback. Provider ads/availability/buffering remain under YouTube control. Current live design resides at https://m3libere28.github.io/unsolved-mysteries-archive/codex/ ; shared root design is preserved.

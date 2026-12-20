@@ -100,7 +100,7 @@
     "title": "Alcatraz Escape",
     "readingState": "in-depth",
     "reviewed": true,
-    "hasSourcedImage": false,
+    "hasSourcedImage": true,
     "mapped": true
   },
   {
@@ -1100,7 +1100,7 @@
     "title": "Ghost Blimp",
     "readingState": "in-depth",
     "reviewed": true,
-    "hasSourcedImage": false,
+    "hasSourcedImage": true,
     "mapped": false
   },
   {
@@ -2116,7 +2116,7 @@
     "title": "Mickey & Trudy Thompson",
     "readingState": "in-depth",
     "reviewed": true,
-    "hasSourcedImage": false,
+    "hasSourcedImage": true,
     "mapped": true
   },
   {
@@ -2636,7 +2636,7 @@
     "title": "Robert Fisher",
     "readingState": "in-depth",
     "reviewed": true,
-    "hasSourcedImage": false,
+    "hasSourcedImage": true,
     "mapped": true
   },
   {
@@ -2804,7 +2804,7 @@
     "title": "Shroud of Turin",
     "readingState": "in-depth",
     "reviewed": true,
-    "hasSourcedImage": false,
+    "hasSourcedImage": true,
     "mapped": true
   },
   {
