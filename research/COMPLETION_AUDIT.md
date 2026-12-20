@@ -37,13 +37,13 @@ Grid folder lifts into portrait overlay; top-hinged cover, real readable HTML ch
 
 Chapter visuals and varied aged-paper textures exist for every gallery file, but346 Story images remain typographic index art. Documentary content is still partial. Roswell includes deeper original synthesis and official explanations; blocked PDF acquisition was not fabricated.
 
-User explicitly requested fully rendered working versions of all three splash concepts. concepts.html?concept=transmission/file/inside provides semantic DOM text, separate illustrated scenes, motion, audio and actual Enter/Search links. Current intro and main unchanged; final splash direction awaits selection.
+User explicitly requested fully rendered working versions of all three splash concepts. concepts.html?concept=transmission/file/inside provides semantic DOM text, separate illustrated scenes, motion, audio and actual Enter/Search links. User subsequently selected animated Transmission: intro.html is now the chosen playing-CRT entrance. Main Stack hero remains unchanged; compare prototypes remain available.
 
 ## Verification and rating
 
 Data compiler assertions pass; modified JS syntax and git diff whitespace checked. Three prototype routes checked1440/390 with no overflow/pageerrors; audio playback, pause/resume, Stop reset and main-entry navigation passed. Publisher-only watch record and known/unknown-date dossiers tested390 reduced-motion without null/undefined leaks. Folder normal/reduced/blocked-library tested320/390 plus desktop with keyboard Next/Escape/focus return. Independent bounded score8.7/10, target9 unmet; research/INDEPENDENT_FOLDER_CURRENT.md. Reviewer withheld full temporal endorsement because recordings were not watched fully.
 
-Remaining folder quality gaps:390 Story columns still narrow and persistent status/header dominates; repeated distress appears theatrical. Real-device Safari, screen-reader speech, sustained low-end GPU/network testing remain incomplete. Tree-sway prototype remains disabled/unaccepted due seams/ghosting. Final splash selection pending. Research309 unreviewed,306 unexpanded;332 unmapped;346 index-art fallbacks;31 unmatched YouTube. No universal9/10 or comprehensive archive claim.
+Remaining folder quality gaps:390 Story columns still narrow and persistent status/header dominates; repeated distress appears theatrical. Real-device Safari, screen-reader speech, sustained low-end GPU/network testing remain incomplete. Tree-sway prototype remains disabled/unaccepted due seams/ghosting. Splash selection is complete: animated Transmission is active locally. Research309 unreviewed,306 unexpanded;332 unmapped;346 index-art fallbacks;31 unmatched YouTube. No universal9/10 or comprehensive archive claim.
 
 ## Current proof artifacts (absolute paths)
 
@@ -56,3 +56,7 @@ C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive/artifacts/sp
 C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive/artifacts/splash-inside-1440.png
 
 Root canonical folder captures predate latest compact-phone tweaks; independent artifacts reflect those tweaks. Splash working clips predate small feathering/rectangle cleanup, still describe interaction; final screenshots updated. User Downloads/source audio preserved, active copied MP3 previously committed at2e753a2 by explicit request. No new personal audio or unrelated files staged.
+
+## Selected entrance acceptance update
+
+Explicit user request: use animated Transmission as splash, keep Robert Stack main hero. intro.html now uses the selected scene with comparison navigation removed; main index unchanged. Fresh-root routing, playing canvas presence, Enter->approved Stack image, returning bypass and Search->archive passed1440/390 without errors. Current screenshots artifacts/selected-transmission-splash-{1440,390}.png and selected-main-stack-{1440,390}.png. Shared main/root Pages still unchanged.

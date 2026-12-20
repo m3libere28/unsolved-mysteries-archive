@@ -25,17 +25,24 @@ const options = {
     label: "03 / INSIDE THE MYSTERY",
   },
 };
-const key = new URLSearchParams(location.search).get("concept"),
+const isEntrance = document.body.dataset.entrance === "transmission";
+const key = isEntrance
+    ? "transmission"
+    : new URLSearchParams(location.search).get("concept"),
   choice = options[key] ? key : "transmission",
   data = options[choice];
 document.querySelector("#scene").className = choice;
 for (const id of ["eyebrow", "hook", "description", "tease"])
   document.getElementById(id).textContent = data[id];
-document.getElementById("concept-label").textContent = data.label;
-document.title = data.label + " · Unsolved Mysteries";
+document.getElementById("concept-label").textContent = isEntrance
+  ? "THE UNOFFICIAL CASE ARCHIVE"
+  : data.label;
+document.title = isEntrance
+  ? "Enter the archive · Unsolved Mysteries"
+  : data.label + " · Unsolved Mysteries";
 document
   .querySelector(`nav a[href="?concept=${choice}"]`)
-  .setAttribute("aria-current", "page");
+  ?.setAttribute("aria-current", "page");
 const motion = document.querySelector("#motion"),
   reduce = matchMedia("(prefers-reduced-motion: reduce)");
 let paused = reduce.matches;

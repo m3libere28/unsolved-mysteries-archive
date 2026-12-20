@@ -58,4 +58,4 @@ Specialists actually used: visual/material/3D, factual case editing, imagery sou
 
 ## Interactive entrance comparison
 
-User requested working versions of all three concepts after reviewing mockups. Visit concepts.html?concept=transmission, concepts.html?concept=file, or concepts.html?concept=inside. These prototypes do not replace intro.html or the main Stack hero. Final concept selection is pending.
+User requested working versions of all three concepts after reviewing mockups. Visit concepts.html?concept=transmission, concepts.html?concept=file, or concepts.html?concept=inside. These prototypes do not replace intro.html or the main Stack hero. The user selected animated Transmission. intro.html is now that entrance; the main Stack hero remains unchanged. The other concepts remain comparison prototypes.
