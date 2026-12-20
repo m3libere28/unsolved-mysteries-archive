@@ -470,3 +470,21 @@ body[data-discovery-view="map"] .mobile-search-shortcut {
 
 /* Explicit Map discovery opens the map below the sticky site navigation. */
 #atlas { scroll-margin-top: 110px; }
+/* Dark geographic plate: only tiles are recolored; markers, controls and attribution stay crisp. */
+#case-map .leaflet-tile-pane { filter:invert(.87) hue-rotate(175deg) saturate(.38) brightness(1.2) contrast(.85); }
+#case-map { border-color:#bba16a65; box-shadow:0 20px 70px #0007; background:#0d171c; }
+#case-map .leaflet-control-attribution { background:#101b22f5; color:#d5dfe1; border-top:1px solid #8a9b9f55; }
+#case-map .leaflet-control-attribution a { color:#e4c990; }
+.map-heading p { font-size:14px; line-height:1.75; }
+.map-toolbar button { border-radius:3px; border-color:#a18d6266; background:#15252c; }
+.map-toolbar button:focus-visible { outline:2px solid #e4c990; outline-offset:3px; }
+@media(max-width:760px) {
+ .atlas-real { padding-top:34px; padding-bottom:40px; }
+ .map-heading { margin-bottom:18px; }
+ .map-heading h2 { font-size:34px; line-height:1.1; }
+ .map-heading p { max-width:37ch; }
+ .map-toolbar { gap:8px; }
+ .map-toolbar button { flex:1; padding-inline:10px; }
+ #map-count { width:100%; margin:4px 0 0; }
+ #case-map { height:60svh; min-height:360px; }
+}

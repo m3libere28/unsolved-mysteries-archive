@@ -1848,6 +1848,272 @@
     "findingDate": null
   },
   {
+    "id": "bermuda-triangle",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "NOAA labels the page updated September 23, 2026, but expressly says its substantive Ocean Fact text dates to January 4, 2010 and has not changed. The displayed update date is therefore not a new discovery or an announcement that every disappearance has been explained.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Source review; not a new event",
+        "text": "NOAA labels the page updated September 23, 2026, but expressly says its substantive Ocean Fact text dates to January 4, 2010 and has not changed. The displayed update date is therefore not a new discovery or an announcement that every disappearance has been explained.",
+        "url": "https://oceanservice.noaa.gov/facts/bermudatri.html",
+        "source": "NOAA Ocean Service",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "NOAA Ocean Service",
+        "url": "https://oceanservice.noaa.gov/facts/bermudatri.html"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "champ",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "The reviewed series page is historical and undated. This review establishes what the program reported, not a newly authenticated species or a current scientific resolution. No later independently verified identification was established in this limited source review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Source review; not a new event",
+        "text": "The reviewed series page is historical and undated. This review establishes what the program reported, not a newly authenticated species or a current scientific resolution. No later independently verified identification was established in this limited source review.",
+        "url": "https://unsolved.com/gallery/champ/",
+        "source": "Unsolved Mysteries historical account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries historical account",
+        "url": "https://unsolved.com/gallery/champ/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "keith-reinhard",
+    "checked": "2026-12-20",
+    "status": "Missing person listed by agency",
+    "statusAsOf": null,
+    "statusSummary": "The live CBI entry continues to solicit information, and a 2023 state missing-person publication also includes Reinhard. These are positive records of a continuing missing-person listing, not an inference from silence. Neither reviewed record announces a recovery or explains his fate. The sources differ in some biographical details; this dossier therefore avoids presenting an exact birth date or disappearance age as settled.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new event",
+        "text": "The live CBI entry continues to solicit information, and a 2023 state missing-person publication also includes Reinhard. These are positive records of a continuing missing-person listing, not an inference from silence. Neither reviewed record announces a recovery or explains his fate. The sources differ in some biographical details; this dossier therefore avoids presenting an exact birth date or disappearance age as settled.",
+        "url": "https://apps.colorado.gov/apps/coldcase/casedetail.html?id=307",
+        "source": "Colorado Bureau of Investigation missing-person record",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Colorado Bureau of Investigation missing-person record",
+        "url": "https://apps.colorado.gov/apps/coldcase/casedetail.html?id=307"
+      },
+      {
+        "title": "Additional reviewed account",
+        "url": "https://unsolved.com/gallery/keith-reinhard/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "dottie-caylor",
+    "checked": "2026-12-20",
+    "status": "Missing person listed by agency",
+    "statusAsOf": null,
+    "statusSummary": "California’s Department of Justice currently lists Dorothy M Caylor, nickname Dottie, with Concord Police case 85-12575. That is a verifiable public missing-person record. It does not resolve her fate or prove the train-station narrative. Historical suspicions and anonymous allegations are not presented here as criminal findings; no later adjudicated outcome was established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new event",
+        "text": "California’s Department of Justice currently lists Dorothy M Caylor, nickname Dottie, with Concord Police case 85-12575. That is a verifiable public missing-person record. It does not resolve her fate or prove the train-station narrative. Historical suspicions and anonymous allegations are not presented here as criminal findings; no later adjudicated outcome was established in this review.",
+        "url": "https://oag.ca.gov/missing/search?page=24",
+        "source": "California Department of Justice missing-person listing",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "California Department of Justice missing-person listing",
+        "url": "https://oag.ca.gov/missing/search?page=24"
+      },
+      {
+        "title": "Additional reviewed account",
+        "url": "https://charleyproject.org/case/dorothy-may-caylor"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "keith-warren",
+    "checked": "2026-12-20",
+    "status": "Investigation reopened — reported November 2025",
+    "statusAsOf": "2025-11-07",
+    "statusSummary": "Reopening was reported in November 2025 after medical-examiner reclassification. This dated development supersedes the older closed-case account; it is not a finding of homicide or an announcement of an arrest.",
+    "developments": [
+      {
+        "date": "2025-11-07",
+        "title": "Renewed investigation reported",
+        "text": "Local reporting quotes Montgomery County Police on notification of medical-examiner reclassification; the family reports an undetermined classification and reopening. This is not a finding of homicide or an arrest.",
+        "url": "https://mocoshow.com/2025/11/07/investigation-reopens-into-1986-death-of-montgomery-county-teen-found-hanging-from-a-tree/",
+        "source": "The MoCo Show, November 7, 2025"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The MoCo Show, November 7, 2025",
+        "url": "https://mocoshow.com/2025/11/07/investigation-reopens-into-1986-death-of-montgomery-county-teen-found-hanging-from-a-tree/"
+      },
+      {
+        "title": "Additional reviewed account",
+        "url": "https://www.thekeithwarrenjusticesite.com/a-step-toward-truth-the-reclassification-and-reopening-of-my-brothers-case/"
+      }
+    ],
+    "findingDate": "2025-11-07"
+  },
+  {
+    "id": "diana-robertson",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Riemer’s remains were identified in 2011. The reviewed reporting did not establish how he died or resolve Robertson’s homicide; no later definitive case outcome was independently confirmed.",
+    "developments": [
+      {
+        "date": "2011-04-12",
+        "title": "Missing man’s remains identified",
+        "text": "Reporting quoted the sheriff’s office identifying Michael Riemer’s remains through dental records. His manner of death remained unknown; this did not resolve Diana Robertson’s homicide.",
+        "url": "https://lewiscountysirens.com/?p=5889",
+        "source": "Lewis County Sirens, quoting the sheriff’s office"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lewis County Sirens reporting quoting sheriff’s office",
+        "url": "https://lewiscountysirens.com/?p=5889"
+      },
+      {
+        "title": "Additional reviewed account",
+        "url": "https://unsolved.com/gallery/diana-robertson/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "adam-emery",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "This review did not independently establish a currently accessible FBI wanted entry or a later verified recovery. Accordingly, the 2017 appeal is presented with its date, not rewritten as a fresh 2026 notice. Viewer comments claiming sightings or identifying a country of residence are not verified locations. No conclusion that Emery is alive or dead is inferred from the absence of a later announcement.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new event",
+        "text": "This review did not independently establish a currently accessible FBI wanted entry or a later verified recovery. Accordingly, the 2017 appeal is presented with its date, not rewritten as a fresh 2026 notice. Viewer comments claiming sightings or identifying a country of residence are not verified locations. No conclusion that Emery is alive or dead is inferred from the absence of a later announcement.",
+        "url": "https://whatsupnewp.com/2017/01/fbi-seeking-location-man-wanted-second-degree-murder-1993/",
+        "source": "What’s Up Newp reporting on FBI appeal",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "What’s Up Newp reporting on FBI appeal",
+        "url": "https://whatsupnewp.com/2017/01/fbi-seeking-location-man-wanted-second-degree-murder-1993/"
+      },
+      {
+        "title": "Additional reviewed account",
+        "url": "https://unsolved.com/gallery/adam-emery/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "dexter-stefonek",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "The reviewed official gallery continues to label the file open. That is the publisher’s historical archive status, not an independently obtained police update. This review found no later agency disposition sufficient to establish a current outcome. Reader comments offering suspect names, criminal theories or supposed forensic breakthroughs have been excluded. The gap between an intriguing lead and a demonstrated conclusion remains central to this file.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new event",
+        "text": "The reviewed official gallery continues to label the file open. That is the publisher’s historical archive status, not an independently obtained police update. This review found no later agency disposition sufficient to establish a current outcome. Reader comments offering suspect names, criminal theories or supposed forensic breakthroughs have been excluded. The gap between an intriguing lead and a demonstrated conclusion remains central to this file.",
+        "url": "https://unsolved.com/gallery/dexter-stefonek/",
+        "source": "Unsolved Mysteries historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries historical case account",
+        "url": "https://unsolved.com/gallery/dexter-stefonek/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "chad-langford",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "A June 2023 retrospective from The Trail Went Cold revisited the controversy and linked contemporary reporting, but it did not provide a new adjudicated disposition in the material reviewed here. The suicide finding described by the program should be dated as a historical finding. No later primary military order or court decision was independently established in this review, so the current case outcome remains expressly unverified.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new event",
+        "text": "A June 2023 retrospective from The Trail Went Cold revisited the controversy and linked contemporary reporting, but it did not provide a new adjudicated disposition in the material reviewed here. The suicide finding described by the program should be dated as a historical finding. No later primary military order or court decision was independently established in this review, so the current case outcome remains expressly unverified.",
+        "url": "https://unsolved.com/gallery/chad-langford/",
+        "source": "Unsolved Mysteries historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries historical case account",
+        "url": "https://unsolved.com/gallery/chad-langford/"
+      },
+      {
+        "title": "Additional reviewed account",
+        "url": "https://www.trailwentcold.com/e/the-trail-went-cold-episode-334-chad-langford/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "chad-maurer",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "The Trail Went Cold revisited Maurer’s story in May 2020, linking historical newspaper coverage and the series account. That retrospective supplies later public discussion, not a new criminal finding. No newer authoritative disposition was independently established in this limited review. The date this file was checked should therefore not be read as an investigative breakthrough, and uncertainty should not be converted into a confident accusation.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new event",
+        "text": "The Trail Went Cold revisited Maurer’s story in May 2020, linking historical newspaper coverage and the series account. That retrospective supplies later public discussion, not a new criminal finding. No newer authoritative disposition was independently established in this limited review. The date this file was checked should therefore not be read as an investigative breakthrough, and uncertainty should not be converted into a confident accusation.",
+        "url": "https://unsolved.com/gallery/chad-maurer/",
+        "source": "Unsolved Mysteries historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries historical case account",
+        "url": "https://unsolved.com/gallery/chad-maurer/"
+      },
+      {
+        "title": "Additional reviewed account",
+        "url": "https://www.trailwentcold.com/2020/05/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
     "id": "gloria-schulze",
     "checked": "2026-12-20",
     "status": "Person located",

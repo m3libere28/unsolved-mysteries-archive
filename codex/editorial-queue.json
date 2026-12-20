@@ -42,8 +42,8 @@
   {
     "id": "adam-emery",
     "title": "Adam Emery",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -298,8 +298,8 @@
   {
     "id": "bermuda-triangle",
     "title": "Bermuda Triangle",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -506,16 +506,16 @@
   {
     "id": "chad-langford",
     "title": "Chad Langford",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
   {
     "id": "chad-maurer",
     "title": "Chad Maurer",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -530,8 +530,8 @@
   {
     "id": "champ",
     "title": "Champ",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
@@ -826,16 +826,16 @@
   {
     "id": "dexter-stefonek",
     "title": "Dexter Stefonek",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
   {
     "id": "diana-robertson",
     "title": "Diana Robertson",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -906,8 +906,8 @@
   {
     "id": "dottie-caylor",
     "title": "Dottie Caylor",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
   },
@@ -1642,16 +1642,16 @@
   {
     "id": "keith-reinhard",
     "title": "Keith Reinhard",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
   {
     "id": "keith-warren",
     "title": "Keith Warren",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },

@@ -45,29 +45,9 @@ const safeUrl = (url) => {
 };
 async function init() {
   try {
-    const responses = await Promise.all(
-      [
-        "catalog.json",
-        "real-cases.json",
-        "coverage.json",
-        "current-reviews.json",
-        "case-images.json",
-        "locations.json",
-        "dossiers.json",
-        "watch-links.json",
-        "case-context-art.json",
-      ].map((url, index) =>
-        fetch(url, { cache: "no-cache" })
-          .then((r) => {
-            if (!r.ok) throw Error("Catalog unavailable");
-            return r.json();
-          })
-          .catch((error) => {
-            if (index >= 7) return [];
-            throw error;
-          }),
-      ),
-    );
+    const response = await fetch("assets/data/bootstrap.json", {cache:"no-cache"});
+    if (!response.ok) throw Error("Catalog unavailable");
+    const responses = await response.json();
     [cases, featured, coverage, reviews, caseImages, caseLocations] = responses;
     richDossiers = responses.slice(6, 7).flat();
     watchLinks = responses[7];
@@ -162,7 +142,14 @@ async function init() {
     $("#coverage-note").textContent =
       "Please reload or visit the official case archive at unsolved.com/gallery/.";
     $("#empty").hidden = false;
-    $("#empty").textContent = "Unable to load case data. Please try again.";
+    $("#review-progress").textContent = "Source-review coverage will appear when the catalog loads.";
+    $("#empty").setAttribute("role", "alert");
+    $("#empty").replaceChildren(document.createTextNode("Case files are temporarily unavailable. "));
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.textContent = "Try loading again";
+    retry.addEventListener("click", () => location.reload());
+    $("#empty").append(retry);
   }
 }
 function render() {
@@ -255,7 +242,89 @@ function changePage(delta) {
 }
 const dialog = $("#detail");
 let dossierTrigger, dossierTriggerCaseId;
-function openCase(id, recordHistory = true, originRect = null) {
+function animateDialogEntrance(originRect) {
+  if (
+    !matchMedia("(prefers-reduced-motion: reduce)").matches &&
+    typeof dialog.animate === "function"
+  ) {
+    const rect = dialog.getBoundingClientRect();
+    const dx = originRect
+      ? originRect.left + originRect.width / 2 - rect.left - rect.width / 2
+      : 0;
+    const dy = originRect
+      ? originRect.top + originRect.height / 2 - rect.top - rect.height / 2
+      : 18;
+    const scale = originRect
+      ? Math.max(0.3, Math.min(0.7, originRect.width / rect.width))
+      : 0.98;
+    dialog.animate(
+      [
+        {
+          transform: `translate(${dx}px, ${dy}px) scale(${scale})`,
+          opacity: 0.2,
+        },
+        { transform: "translate(0,0) scale(1)", opacity: 1 },
+      ],
+      { duration: originRect ? 340 : 200, easing: "cubic-bezier(.16,1,.3,1)" },
+    );
+  }
+}
+const caseLoads = new Map();
+function loadCaseDetails(c) {
+ if(c._hydrated)return Promise.resolve(c);
+ if(caseLoads.has(c.id))return caseLoads.get(c.id);
+ const promise=fetch("assets/data/cases/"+encodeURIComponent(c.id)+".json", {cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Case unavailable");return r.json();}).then(payload=>{
+ if(payload.id!==c.id)throw Error("Identity mismatch");
+ c.dossier=payload.dossier;c.watch=payload.watch;c._hydrated=true;
+ if(payload.context){caseContextArt=caseContextArt.filter(x=>x.id!==c.id);caseContextArt.push(payload.context);}
+ return c;
+ }).catch(error=>{caseLoads.delete(c.id);throw error;});
+ caseLoads.set(c.id,promise);return promise;
+}
+function prefetchFolder(event) {
+ const folder=event.target.closest?.(".folder[data-id]");if(!folder)return;
+ const c=cases.find(x=>x.id===folder.dataset.id);if(c)loadCaseDetails(c).catch(()=>{});
+}
+document.addEventListener("pointerover",prefetchFolder);
+document.addEventListener("focusin",prefetchFolder);
+let readerRequest = 0;
+let pendingAudioObserver;
+async function openCase(id, recordHistory = true, originRect = null) {
+ const c=cases.find(x=>String(x.id)===String(id));if(!c)return;
+ pendingAudioObserver?.disconnect();
+ const token=++readerRequest;
+ if(c._hydrated)return renderCase(id,recordHistory,originRect);
+ if(!dialog.open){dossierTrigger=document.activeElement;dossierTriggerCaseId=c.id;}
+ if(recordHistory&&new URL(location.href).searchParams.get("case")!==c.id){const u=new URL(location.href);u.searchParams.set("case",c.id);history.pushState(null,"",u);}
+ window.archiveDossierCleanup?.();
+ $("#detail-body").innerHTML=window.archiveDossierMarkup({...c,dossier:null},{esc,safeUrl,caseImage,reviewTone});
+ const pending=dialog.querySelector(".physical-reader");pending.dataset.caseId=c.id;
+ pending.querySelector(".reader-content").inert=true;pending.querySelector(".reader-content").setAttribute("aria-hidden","true");
+ const message=document.createElement("p");message.setAttribute("role","status");message.textContent="Opening the case file...";message.style.cssText="position:absolute;bottom:64px;left:28px;right:28px;z-index:15;background:#e8d4a9;padding:12px;color:#332718;font:14px/1.5 Georgia";
+ pending.append(message);
+ const mute = document.createElement("button");
+ mute.type = "button";
+ mute.style.cssText = "position:absolute;bottom:8px;left:28px;z-index:16;min-height:44px;padding:8px 12px;border:1px solid #8a7250;border-radius:3px;background:#e9d8b5;color:#332718";
+ const syncPendingMute = () => {
+   const source = $("#sound");
+   mute.textContent = source.textContent;
+   mute.hidden = source.hidden || source.disabled;
+   mute.setAttribute("aria-label", source.getAttribute("aria-label") || source.textContent);
+ };
+ mute.onclick = () => { $("#sound").click(); syncPendingMute(); };
+ pending.append(mute);
+ syncPendingMute();
+ pendingAudioObserver = new MutationObserver(syncPendingMute);
+ pendingAudioObserver.observe($("#sound"), { childList: true, attributes: true });
+ const wasOpen=dialog.open;if(!wasOpen){dialog.showModal();animateDialogEntrance(originRect);}$("#close").focus();
+ try{
+ await loadCaseDetails(c);
+ if(token!==readerRequest||!dialog.open)return;
+ renderCase(id,false,originRect);
+ }catch(error){if(token!==readerRequest||!dialog.open)return;$("#detail-body").innerHTML=`<article class="case-file"><h2 id="case-title">${esc(c.title)}</h2><p role="status">This file could not load. Your archive search is preserved.</p><button id="retry-case">Try loading this file again</button></article>`;$("#retry-case").onclick=()=>openCase(id,false,originRect);}
+}
+function renderCase(id, recordHistory = true, originRect = null) {
+  pendingAudioObserver?.disconnect();
   const c = cases.find((c) => String(c.id) === String(id));
   if (!c) return;
   if (
@@ -362,36 +431,13 @@ function openCase(id, recordHistory = true, originRect = null) {
     new CustomEvent("archive-caseopen", { detail: { case: c } }),
   );
   dialog.scrollTop = 0;
-  if (
-    !wasOpen &&
-    !matchMedia("(prefers-reduced-motion: reduce)").matches &&
-    typeof dialog.animate === "function"
-  ) {
-    const rect = dialog.getBoundingClientRect();
-    const dx = originRect
-      ? originRect.left + originRect.width / 2 - rect.left - rect.width / 2
-      : 0;
-    const dy = originRect
-      ? originRect.top + originRect.height / 2 - rect.top - rect.height / 2
-      : 18;
-    const scale = originRect
-      ? Math.max(0.3, Math.min(0.7, originRect.width / rect.width))
-      : 0.98;
-    dialog.animate(
-      [
-        {
-          transform: `translate(${dx}px, ${dy}px) scale(${scale})`,
-          opacity: 0.2,
-        },
-        { transform: "translate(0,0) scale(1)", opacity: 1 },
-      ],
-      { duration: originRect ? 340 : 200, easing: "cubic-bezier(.16,1,.3,1)" },
-    );
-  }
+  if (!wasOpen) animateDialogEntrance(originRect);
   $("#close").focus();
 }
 $("#close").onclick = () => dialog.close();
 dialog.addEventListener("close", () => {
+  pendingAudioObserver?.disconnect();
+ readerRequest++;
   window.archiveDossierCleanup?.();
   const returnTarget = dossierTrigger?.isConnected
     ? dossierTrigger
@@ -639,12 +685,13 @@ function unavailableImage(c) {
 }
 function caseImage(c) {
   const context = caseContextArt.find((image) => image.id === c.id);
-  const image = failedImages.has(c.id)
+  let image = failedImages.has(c.id)
     ? context
     : c.review?.image ||
       caseImages.find((image) => image.id === c.id) ||
       context;
   if (!image) return unavailableImage(c);
+  if(image.kind === "Original context illustration") image={credit:"Original archive illustration",rights:"AI-generated context, not a case photograph",sourceUrl:c.url,alt:"Original contextual illustration for "+c.title,...image};
   const displayKind = image.kind === "Original context illustration"
     ? "AI illustration · Not a case photo" : image.kind;
   return {
@@ -793,3 +840,10 @@ document
     document.querySelector("#review-filter").closest("label"),
     document.querySelector(".discovery-view"),
   );
+
+document.addEventListener("keydown", event => {
+ if(event.key === "Escape" && !dialog.open) {
+  clearTimeout(openingTimer);
+  document.querySelectorAll(".folder.lifting,.folder.opening").forEach(folder=>{folder.classList.remove("lifting","opening");folder.removeAttribute("aria-busy");});
+ }
+});

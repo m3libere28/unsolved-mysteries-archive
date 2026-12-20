@@ -126,7 +126,7 @@
       n.append(
         text(
           "p",
-          `Finding as of ${c.review.statusAsOf} · checked ${c.review.checked}`,
+          `${c.review.statusAsOf ? "Finding as of " + c.review.statusAsOf : "Finding date not established"} / sources checked ${c.review.checked}`,
           "geo-accuracy",
         ),
       );
@@ -339,7 +339,7 @@
             animate: !matchMedia("(prefers-reduced-motion: reduce)").matches,
             iconCreateFunction: (cluster) =>
               L.divIcon({
-                html: `<span>${cluster.getChildCount()}</span>`,
+                html: `<span aria-hidden="true">${cluster.getChildCount()}</span><span class="sr-only">Zoom to ${cluster.getChildCount()} cases</span>`,
                 className: "geo-cluster",
                 iconSize: [44, 44],
               }),

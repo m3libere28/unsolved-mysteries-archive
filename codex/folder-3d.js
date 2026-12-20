@@ -186,6 +186,11 @@
               figure.style.boxShadow = "none";
               figure.style.transform = "none";
             });
+            // Interactive video links belong to the accessible DOM, not the
+            // printed sheet bitmap (SVG/link capture can leave an empty badge).
+            copy.querySelectorAll(".watch-here-tab").forEach((link) => {
+              link.style.visibility = "hidden";
+            });
             copy.querySelectorAll("input[type=range]").forEach((input) => {
               const track = doc.createElement("span");
               const value =
@@ -648,7 +653,7 @@
       const key = new T.DirectionalLight(0xffedd0, 2);
       key.position.set(-3.5, 4, 12);
       key.castShadow = true;
-      key.shadow.mapSize.set(512, 512);
+      key.shadow.mapSize.set(1024, 1024);
       Object.assign(key.shadow.camera, {
         left: -4.8,
         right: 4.8,
@@ -664,8 +669,8 @@
       const fill = new T.DirectionalLight(0xa6c0d7, 0.7);
       fill.position.set(4, -5, 9);
       scene.add(fill);
-      const camera = new T.OrthographicCamera(-3.2, 3.2, 4.3, -4.3, 0.1, 80);
-      camera.position.set(0, -0.8, 20);
+      const camera = new T.PerspectiveCamera(24, 1, 0.1, 80);
+      camera.position.set(0, 0, 20);
       camera.up.set(0, 1, 0);
       camera.lookAt(0, 0, 0);
       const a = {
@@ -854,11 +859,17 @@
           Math.max(1, el.clientWidth),
           Math.max(1, el.clientHeight),
         );
-        camera.left = -w / 2 - 0.045;
-        camera.right = w / 2 + 0.045;
-        camera.top = h / 2 + 0.045;
-        camera.bottom = -h / 2 - 0.045;
-        camera.updateProjectionMatrix();
+        // Match the former flat-sheet footprint exactly at z=0. Raised curls
+        // now acquire real depth perspective instead of only vertical squash.
+        const nearScale = camera.near / camera.position.z;
+        camera.projectionMatrix.makePerspective(
+          (-w / 2 - 0.045) * nearScale,
+          (w / 2 + 0.045) * nearScale,
+          (h / 2 + 0.045) * nearScale,
+          (-h / 2 - 0.045) * nearScale,
+          camera.near, camera.far,
+        );
+        camera.projectionMatrixInverse.copy(camera.projectionMatrix).invert();
         render();
       };
       callbacks(data, "onReady");
@@ -866,6 +877,9 @@
       a.observer.observe(el);
       size();
       a.curl = (amount) => {
+        // The receiving plane gets the actual deformed mesh's projected shadow.
+        // Lifted paper scatters a lighter penumbra; contact is denser at rest.
+        contactMaterial.opacity = 0.24 - Math.min(1, amount / 0.62) * 0.13;
         const pos = pageGeometry.attributes.position,
           ph = pageHeight;
         for (let i = 0; i < pos.count; i++) {
