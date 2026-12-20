@@ -54,21 +54,24 @@ async function init() {
         "case-images.json",
         "locations.json",
         "dossiers.json",
-      ].map((url) =>
-        fetch(url, { cache: "no-cache" }).then((r) => {
-          if (!r.ok) throw Error("Catalog unavailable");
-          return r.json();
-        }),
+        "watch-links.json",
+        "case-context-art.json",
+      ].map((url, index) =>
+        fetch(url, { cache: "no-cache" })
+          .then((r) => {
+            if (!r.ok) throw Error("Catalog unavailable");
+            return r.json();
+          })
+          .catch((error) => {
+            if (index >= 7) return [];
+            throw error;
+          }),
       ),
     );
     [cases, featured, coverage, reviews, caseImages, caseLocations] = responses;
-    richDossiers = responses.slice(6).flat();
-    watchLinks = await fetch("watch-links.json", { cache: "no-cache" })
-      .then((r) => (r.ok ? r.json() : []))
-      .catch(() => []);
-    caseContextArt = await fetch("case-context-art.json", { cache: "no-cache" })
-      .then((r) => (r.ok ? r.json() : []))
-      .catch(() => []);
+    richDossiers = responses.slice(6, 7).flat();
+    watchLinks = responses[7];
+    caseContextArt = responses[8];
     cases = cases.map((c) => {
       const detail = featured.find((f) =>
         f.sources.some((s) => s.url === c.url),
@@ -727,7 +730,20 @@ window.archiveSetView = (view) => {
 };
 document
   .querySelectorAll("[data-view]")
-  .forEach((b) => (b.onclick = () => window.archiveSetView(b.dataset.view)));
+  .forEach((b) => (b.onclick = () => {
+    window.archiveSetView(b.dataset.view);
+    if (b.dataset.view === "map") {
+      requestAnimationFrame(() => {
+        const atlas = $("#atlas");
+        const heading = atlas.querySelector("h2");
+        if (heading) {
+          heading.tabIndex = -1;
+          heading.focus({ preventScroll: true });
+        }
+        atlas.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+      });
+    }
+  }));
 document
   .querySelectorAll('a[href="#atlas"]')
   .forEach((a) =>

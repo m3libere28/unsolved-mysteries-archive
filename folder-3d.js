@@ -1036,7 +1036,7 @@
     const tick = (now) => {
       if (active !== a) return;
       const p = Math.min(1, (now - start) / 650);
-      a.curl(Math.sin(p * Math.PI) * 0.82);
+      a.curl(Math.sin(p * Math.PI) * 0.62);
       if (p >= 0.5 && !revealed) {
         revealed = true;
         setFront(incoming, next);

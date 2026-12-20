@@ -467,3 +467,6 @@ body[data-discovery-view="map"] .mobile-search-shortcut {
     line-height: 44px;
   }
 }
+
+/* Explicit Map discovery opens the map below the sticky site navigation. */
+#atlas { scroll-margin-top: 110px; }

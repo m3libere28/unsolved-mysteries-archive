@@ -119,6 +119,16 @@ window.bindArchiveDossier = (c) => {
   const tabs = [...document.querySelectorAll('.dossier-tabs [role="tab"]')],
     panels = [...document.querySelectorAll(".dossier-page")];
   const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Keep the phone's persistent footer for reading navigation. Secondary case
+  // actions remain available in Sources, rather than consuming every page.
+  if (matchMedia("(max-width: 520px)").matches) {
+    const tools = reader.querySelector(".detail-actions");
+    const sources = reader.querySelector("#page-sources .page-inner");
+    if (tools && sources) {
+      tools.classList.add("reading-tools");
+      sources.append(tools);
+    }
+  }
   const chapterNav = reader.querySelector(".dossier-tabs"),
     chapterHint = document.createElement("p");
   chapterHint.className = "chapter-scroll-hint";

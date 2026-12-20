@@ -1,6 +1,6 @@
 # Unsolved Mysteries — Codex archive design
 
-This design lives on `codex/folder-atlas` in `C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive`. Preview: http://localhost:8081/. Shared main and root GitHub Pages are deliberately unchanged. See ISOLATION.md.
+This design lives on `codex/folder-atlas` in `C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive`. Preview: http://localhost:8081/. The published design is isolated under /codex/; the shared root design is preserved. See ISOLATION.md.
 
 ## Run and verify
 
@@ -41,7 +41,7 @@ The owner-supplied recording's audio is now native MP3 playback with direct mute
 
 The independent overall bounded review improved from 6.7 to 7.2/10. Folder-specific passes improved from 7.7 to 8.2 to 8.5/10; the requested 9 target remains unmet. The latest review still observes a darker moving-paper rectangle, despite improved DOM composition and material edges. These are not final acceptance or award claims. Browser Back/focus, native audio, image inspection, reading memory and map selection were verified on desktop/phone. See QUALITY_REVIEW_RESULTS.md and TEST_MATRIX.md. Real-device GPU performance, Safari, screen-reader use and a full rights/fact audit remain unestablished. Research depth, authentic imagery, broadcast-catalog completeness and geographic coverage are incomplete. Tree-sway experiments remain disabled because the separated foliage/clean background still show artifacts; labelled experimental clips are review artifacts only.
 
-The separate intro.html is a rejected draft retained for comparison; the main index.html preserves the approved Stack hero. Further splash recreation is PAUSED pending the user's review of research/TOP_TEN_ENTRANCES.md and ENTRANCE_VISUAL_REFERENCES.md. Those references are research, not a claim that a final entrance has been approved.
+The user selected the Transmission splash. intro.html is the accepted separate room entrance, with the approved Robert Stack hero preserved on index.html. Native user-supplied montage footage is fitted to the curved CRT; the room has aged surfaces, dust, lamp flicker and video-driven light bounce. Only mute/unmute remains visible for soundtrack control. Autoplay follows browser policy and saved mute preference.
 
 ## Maintenance and sources
 
@@ -60,4 +60,4 @@ Specialists actually used: visual/material/3D, factual case editing, imagery sou
 
 User requested working versions of all three concepts after reviewing mockups. Visit concepts.html?concept=transmission, concepts.html?concept=file, or concepts.html?concept=inside. These prototypes do not replace intro.html or the main Stack hero. The user selected animated Transmission. intro.html is now that entrance; the main Stack hero remains unchanged. The other concepts remain comparison prototypes.
 
-The Transmission entrance uses official YouTube episode-opening previews, cycled through the supported IFrame API, inside a curved SVG glass mask and perspective projection. The video itself follows bowed top/bottom edges. Provider controls remain available; no episode media downloaded. Muted autoplay is attempted, with Play TV fallback. Provider ads/availability/buffering remain under YouTube control. Current live design resides at https://m3libere28.github.io/unsolved-mysteries-archive/codex/ ; shared root design is preserved.
+The current Transmission entrance uses the user-supplied 30-second montage through the native CRT renderer. Genuine 4:3 shots have only their uniform encoded side bars removed; widescreen shots preserve their framing. No third-party player media is extracted. A supported ordinary YouTube embed remains an optional fallback, without curved masking or distortion. Runtime assets live under assets/intro-scene and assets/video. See docs/SELECTED_MONTAGE.md and docs/INTRO_SCENE_RESOURCES.md. Current live design: https://m3libere28.github.io/unsolved-mysteries-archive/codex/ .

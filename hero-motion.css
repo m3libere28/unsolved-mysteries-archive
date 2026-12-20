@@ -28,7 +28,7 @@
   top: 3%;
   width: 140%;
   height: 105%;
-  background: url("assets/fog-wisps-v1.webp") center/100% 100% no-repeat;
+  background: url("assets/fog-wisps-optimized.webp") center/100% 100% no-repeat;
   opacity: 0.24;
   filter: blur(1px);
   animation: hero-wisp-drift 23s ease-in-out infinite alternate;
@@ -39,7 +39,7 @@
   content: "";
   position: absolute;
   inset: -23% -9% 12%;
-  background: url("assets/fog-wisps-v1.webp") center/100% 100% no-repeat;
+  background: url("assets/fog-wisps-optimized.webp") center/100% 100% no-repeat;
   opacity: 0.45;
   transform: scaleX(-1);
   animation: hero-wisp-depth 37s ease-in-out infinite alternate;

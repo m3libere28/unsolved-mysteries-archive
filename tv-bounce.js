@@ -30,7 +30,7 @@ export function createTVBounce(plate) {
     if(!alive)return;requestAnimationFrame(tick);if(time-last<125)return;last=time;
     if(document.hidden||!visible||(document.body.classList.contains('paused')&&drawn)||(reduced.matches&&drawn))return;
     const video=window.archiveCRTPreview?.video;if(!video||video.readyState<2||!masks.length)return;
-    sx.drawImage(video,0,0,24,18);const pixels=sx.getImageData(0,0,24,18).data;const sums=[[0,0,0,0],[0,0,0,0],[0,0,0,0]];
+    sx.drawImage(window.archiveCRTPreview.frame?.() || video,0,0,24,18);const pixels=sx.getImageData(0,0,24,18).data;const sums=[[0,0,0,0],[0,0,0,0],[0,0,0,0]];
     for(let y=0;y<18;y++)for(let x=0;x<24;x++){
       const zone=x<8?0:x>15?2:1;const weight=zone===1?(y>8?1:.35):1;const i=(y*24+x)*4;
       for(let c=0;c<3;c++)sums[zone][c]+=pixels[i+c]*weight;sums[zone][3]+=weight;
