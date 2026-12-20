@@ -87,3 +87,29 @@
   outline: 2px solid #654f31;
   outline-offset: 2px;
 }
+
+.reader-audio-controls {
+  font-size: 12px;
+  gap: 2px 6px;
+  padding-top: 0;
+}
+@media (max-width: 520px) {
+  .reader-audio-controls {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 2px;
+  }
+  .reader-audio-controls button {
+    padding: 2px 3px;
+    white-space: nowrap;
+    font-size: 12px;
+  }
+  .reader-audio-controls label {
+    gap: 3px;
+    font-size: 12px;
+  }
+  .reader-audio-controls input {
+    width: 50px;
+    min-width: 35px;
+  }
+}

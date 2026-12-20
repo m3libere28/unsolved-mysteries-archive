@@ -699,6 +699,12 @@ document.addEventListener(
 
 window.archiveReviewTone = reviewTone;
 init();
+const searchHero = document.querySelector(".hero");
+if (searchHero && "IntersectionObserver" in window) {
+  new IntersectionObserver(([entry]) => {
+    document.body.classList.toggle("has-passed-hero", !entry.isIntersecting);
+  }).observe(searchHero);
+}
 
 function applyDiscoveryView() {
   document.body.dataset.discoveryView = discoveryView;

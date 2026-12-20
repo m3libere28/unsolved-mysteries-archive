@@ -860,7 +860,10 @@ body:has(#detail[open]) {
     max-height: 180px;
     object-fit: contain;
   }
-  .physical-reader .opening-copy { width: 100%; min-width: 0; }
+  .physical-reader .opening-copy {
+    width: 100%;
+    min-width: 0;
+  }
 }
 .physical-reader.wear-1,
 .physical-reader.wear-1 .reader-closed-cover,
@@ -882,26 +885,245 @@ body:has(#detail[open]) {
 /* Compact phone frame: preserve generous type and touch targets, reserve height
    for the actual scrollable documentary rather than permanent chrome. */
 @media (max-width: 520px) {
-  .physical-reader .file-heading { padding-bottom: 5px; }
-  .physical-reader .file-heading .eyebrow { margin-bottom: 5px; }
-  .physical-reader .file-heading h2 { font-size: 32px; }
+  .physical-reader .file-heading {
+    padding-bottom: 5px;
+  }
+  .physical-reader .file-heading .eyebrow {
+    margin-bottom: 5px;
+  }
+  .physical-reader .file-heading h2 {
+    font-size: 32px;
+  }
   .physical-reader .dossier-tabs {
     margin-bottom: 6px;
     padding-top: 2px;
     padding-bottom: 3px;
   }
-  .physical-reader .dossier-tabs button { min-height: 44px; padding-block: 8px; }
-  .physical-reader .chapter-controls { padding-top: 6px; padding-bottom: 0; }
-  .physical-reader .chapter-controls button { min-height: 44px; }
-  .physical-reader .detail-actions { gap: 8px; }
-  .physical-reader .detail-actions button { min-height: 44px; }
-  .physical-reader .reader-art-note { line-height: 1.25 !important; }
-  .physical-reader .page-inner .compact-status { padding: 8px 10px; margin-bottom: 8px; }
-  .physical-reader .page-inner .compact-status .status-title { font-size: 21px; }
-  .physical-reader .page-inner .official-status { margin-bottom: 8px; }
+  .physical-reader .dossier-tabs button {
+    min-height: 44px;
+    padding-block: 8px;
+  }
+  .physical-reader .chapter-controls {
+    padding-top: 6px;
+    padding-bottom: 0;
+  }
+  .physical-reader .chapter-controls button {
+    min-height: 44px;
+  }
+  .physical-reader .detail-actions {
+    gap: 8px;
+  }
+  .physical-reader .detail-actions button {
+    min-height: 44px;
+  }
+  .physical-reader .reader-art-note {
+    line-height: 1.25 !important;
+  }
+  .physical-reader .page-inner .compact-status {
+    padding: 8px 10px;
+    margin-bottom: 8px;
+  }
+  .physical-reader .page-inner .compact-status .status-title {
+    font-size: 21px;
+  }
+  .physical-reader .page-inner .official-status {
+    margin-bottom: 8px;
+  }
 }
 @media (max-width: 360px) {
-  .physical-reader .opening-story { grid-template-columns: 1fr; }
-  .physical-reader .opening-story .file-photo { width: 100%; max-width: 190px; margin-inline: auto; }
-  .physical-reader .opening-story .file-photo img { height: 150px; object-fit: contain; }
+  .physical-reader .opening-story {
+    grid-template-columns: 1fr;
+  }
+  .physical-reader .opening-story .file-photo {
+    width: 100%;
+    max-width: 190px;
+    margin-inline: auto;
+  }
+  .physical-reader .opening-story .file-photo img {
+    height: 150px;
+    object-fit: contain;
+  }
+}
+
+/* Readable documentary type with compact, stable chrome. */
+@media (max-width: 520px) {
+  .physical-reader .opening-story .opening-copy > h3 {
+    display: none;
+  }
+  .physical-reader .opening-story .opening-copy .dossier-lede {
+    margin: 0;
+  }
+  .physical-reader .opening-story .file-photo {
+    order: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 5px;
+  }
+  .physical-reader .opening-story .file-photo .image-trigger {
+    grid-column: 1/-1;
+  }
+  .physical-reader .opening-story .file-photo figcaption {
+    grid-column: 1;
+    min-width: 0;
+  }
+  .physical-reader .opening-story .file-photo .photo-credit summary {
+    min-height: 44px;
+    padding: 6px 0;
+  }
+  .physical-reader .opening-story .file-photo .watch-here-tab {
+    grid-column: 2;
+    grid-row: 2;
+    width: auto !important;
+    margin: 0;
+    padding: 6px;
+    min-width: 88px;
+  }
+  .physical-reader
+    .opening-story
+    .file-photo:has(.photo-credit[open])
+    figcaption {
+    grid-column: 1/-1;
+  }
+  .physical-reader
+    .opening-story
+    .file-photo:has(.photo-credit[open])
+    .watch-here-tab {
+    grid-row: 3;
+    grid-column: 1/-1;
+  }
+}
+.physical-reader .page-inner .compact-status {
+  position: relative;
+}
+.physical-reader .status-heading {
+  padding-right: 80px;
+}
+.physical-reader .status-rationale {
+  margin: 0;
+}
+.physical-reader .status-rationale > summary {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  padding: 6px 8px;
+  font:
+    13px/1.3 "DM Sans",
+    sans-serif;
+  cursor: pointer;
+  border: 1px solid #675e4b40;
+  border-radius: 3px;
+}
+.physical-reader .status-rationale > summary::after {
+  content: "＋";
+  margin-left: 5px;
+}
+.physical-reader .status-rationale[open] > summary::after {
+  content: "−";
+}
+.physical-reader .status-expanded {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #675e4b40;
+}
+.physical-reader .page-inner .story-location {
+  font:
+    12px/1.5 "DM Sans",
+    sans-serif !important;
+  margin-bottom: 8px;
+}
+.physical-reader .page-inner .compact-status .status-kicker {
+  margin: 0 0 3px;
+  font-size: 12px !important;
+}
+.physical-reader .page-inner .compact-status .status-title {
+  margin: 0;
+  line-height: 1.2;
+}
+.physical-reader .page-inner p,
+.physical-reader .opening-copy .dossier-lede {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px !important;
+  line-height: 1.6 !important;
+}
+.physical-reader .dossier-tabs button {
+  font:
+    13px/1.35 "DM Sans",
+    sans-serif;
+  min-height: 44px;
+}
+.physical-reader .photo-credit,
+.physical-reader .photo-credit summary,
+.physical-reader figcaption,
+.physical-reader .reader-art-note,
+.physical-reader .official-status,
+.physical-reader .status-dates,
+.physical-reader .detail-actions button,
+.physical-reader .chapter-controls button {
+  font-size: 12px !important;
+}
+.physical-reader .file-heading {
+  padding-bottom: 6px;
+}
+.physical-reader .dossier-tabs {
+  margin-bottom: 6px;
+}
+.physical-reader .page-inner .compact-status p {
+  font:
+    12px/1.45 "DM Sans",
+    sans-serif !important;
+}
+@media (max-width: 520px) {
+  .physical-reader .reader-content {
+    padding: 14px 12px 6px;
+  }
+  .physical-reader .file-heading h2 {
+    font-size: 30px;
+  }
+  .physical-reader .file-heading .eyebrow {
+    font-size: 11px;
+  }
+  .physical-reader .dossier-tabs button {
+    font-size: 13px;
+    padding: 7px 9px;
+  }
+  .physical-reader .page-inner p,
+  .physical-reader .opening-copy .dossier-lede {
+    font-size: 17px !important;
+    line-height: 1.55 !important;
+  }
+  .physical-reader .page-inner .compact-status {
+    padding: 7px 9px;
+  }
+  .physical-reader .page-inner .compact-status .status-title {
+    font-size: 20px;
+  }
+  .physical-reader .opening-story {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .physical-reader .opening-story .file-photo {
+    width: 100%;
+    max-width: 230px;
+    margin: 0 auto 8px;
+  }
+  .physical-reader .opening-story .file-photo img {
+    height: 170px;
+    object-fit: contain;
+  }
+  .physical-reader .chapter-controls {
+    padding-top: 4px;
+  }
+  .physical-reader .detail-actions {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 520px) {
+  .physical-reader .opening-story .file-photo img {
+    height: 150px;
+    object-fit: contain;
+  }
 }
