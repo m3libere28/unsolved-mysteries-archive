@@ -99,19 +99,3 @@ def tick(dt):
   unreal.unregister_slate_post_tick_callback(handle);unreal.SystemLibrary.quit_editor()
  if state['n']>1800:unreal.unregister_slate_post_tick_callback(handle);unreal.SystemLibrary.quit_editor()
 handle=unreal.register_slate_post_tick_callback(tick)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

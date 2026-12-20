@@ -6,5 +6,3 @@ def start(dt):
   unreal.unregister_slate_post_tick_callback(handle)
   runpy.run_path(os.path.join(unreal.Paths.project_dir(),'Scripts','build_scene.py'),run_name='__main__')
 handle=unreal.register_slate_post_tick_callback(start)
-
-
