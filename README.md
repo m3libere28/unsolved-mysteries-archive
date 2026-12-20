@@ -1,18 +1,30 @@
-# Unsolved — independent fan archive
+# Unsolved Mysteries — independent fan case archive
 
-A responsive static fan site exploring four actual cases featured by Unsolved Mysteries. Includes category filtering, search, detailed case dialogs, direct source links, a schematic location map and opt-in synthesized ambient sound. No show assets or music are used. Not affiliated with or endorsed by the series.
+Cinematic responsive fan site with original AI Robert Stack tribute artwork, four category illustrations, optional synthesized atmosphere, and searchable official public-gallery metadata. Not affiliated with or endorsed by the series or host's estate. Generated art is illustrative, never documentary evidence.
 
 ## Preview
-Run `python -m http.server 8080`, then open http://localhost:8080. No build dependencies. Google Fonts is optional; system fonts work offline.
+Run `python -m http.server 8080` and open http://localhost:8080. No build dependencies. Internet required only for optional Google Fonts; system fallbacks work.
 
-## Content and source limits
-Cases: Patricia Meehan, Berkshires UFO, Resurrection Mary and Mia Zapata. Status follows the linked official series archive reviewed December 20, 2026; it is not live police confirmation. Witness claims and folklore are qualified, and speculative accusations are excluded. The map is schematic and positions approximate. Original CSS scenery is illustrative, not documentary case imagery.
+## Exact content coverage
+411 distinct official public gallery pages imported, zero failures. This matches the official gallery's displayed All 411 and its sitemap at retrieval on December 20, 2026. **This is not a verified inventory of every segment ever broadcast.** News, podcast and season pages are outside the gallery import scope. See `coverage.json` for provenance and gaps.
 
-`real-cases.json` holds the researched content; `app.js` includes the same data for dependency-free static delivery. Update both when editing cases. Include direct sources and a new review date when revising status.
+361 source records are labeled Open, 49 Solved, one Conviction 2022. These are historical source labels, not independently verified current police statuses. Broad source categories are retained in sourceCategories; useful display categories are mapped by the importer. Location is only populated where separately researched, so geographic search has limited coverage and the map shows four expanded files only.
+
+Four expanded case files: Patricia Meehan, Berkshires UFO, Resurrection Mary and Mia Zapata. Other entries show brief official metadata and direct source links, with clear distinction from expanded research. Full narratives and public comments are not copied. Case descriptions are attributed to the official source; witness/folklore claims do not establish supernatural causes.
+
+## Files and maintenance
+- `catalog.json`: bulk title/category/status/short metadata and provenance.
+- `real-cases.json`: four expanded source-based files.
+- `coverage.json`: retrieval scope, counts and limitations.
+- `scripts/import_catalog.py`: reproducible import; Python + requests. See scripts/README.md.
+- `app.js`: search, combined filters, sorting, 12-result pagination, source dialogs, related cases, direct share links and schematic map.
+- `audio.js`: original opt-in oscillator atmosphere with background suspension and error handling.
+- `assets/`: five original AI-generated WebP images. No series music or footage.
 
 ## Hosting
-GitHub Pages deploys via `.github/workflows/pages.yml` on pushes to main. Repository: https://github.com/m3libere28/unsolved-mysteries-archive
-Live site: https://m3libere28.github.io/unsolved-mysteries-archive/
+Repository: https://github.com/m3libere28/unsolved-mysteries-archive
+Live: https://m3libere28.github.io/unsolved-mysteries-archive/
+GitHub Pages deploys via `.github/workflows/pages.yml` on main pushes.
 
-## Validation
-Browser checks cover case rendering, categories, search and empty results, modal opening/closing and Escape, map markers, audio context start/stop and oscillator creation, desktop/mobile horizontal overflow, and runtime errors. Audio is programmatically verified, not perceptually audited. Desktop and mobile screenshots are generated for visual review. Accessibility specialist review added skip navigation and dialog naming; design specialist review improved spacing, mobile hero composition, cards, and source readability.
+## Validation and roles
+Implementation lead integrated visual design, case research/import and accessibility/testing specialists. Chromium checks cover pagination, search, filters/reset, no-results state, source dialogs/Escape/related-case focus, four map markers, audio context start/stop, loading failure and mobile overflow. Desktop/mobile screenshots are visually reviewed. Audio generation is checked programmatically, not perceptually audited. Statuses and geographic metadata are not exhaustive current investigative data.

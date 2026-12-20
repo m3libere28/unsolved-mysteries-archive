@@ -1,3 +1,6 @@
 node_modules/
 desktop.png
 mobile.png
+design-*.png
+mobile-hero.png
+__pycache__/

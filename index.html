@@ -4,13 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#101c22" />
-    <title>Unsolved — An archive of the unexplained</title>
+    <title>Unsolved Mysteries — The Fan Case Archive</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
-      <a class="brand" href="#"
-        >UNSOLVED<span>AN INDEPENDENT MYSTERY ARCHIVE</span></a
+      <a class="brand" href="#" aria-label="Unsolved Mysteries fan archive"
+        ><span>UNSOLVED</span><span>MYSTERIES</span></a
       >
       <nav>
         <a href="#archive">The archive</a><a href="#atlas">Field map</a
@@ -20,66 +20,108 @@
     <a class="skip-link" href="#archive">Skip to case files</a>
     <main>
       <section class="hero">
-        <div class="landscape" aria-hidden="true">
-          <div class="moon"></div>
-          <div class="ridge back"></div>
-          <div class="ridge front"></div>
-          <div class="road"></div>
-        </div>
+        <img
+          class="hero-image"
+          src="assets/robert-stack-hero.webp"
+          alt="Original AI-created tribute portrait of Robert Stack in a dark trench coat amid nighttime fog"
+          fetchpriority="high"
+        />
         <div class="hero-copy">
-          <p class="eyebrow">SOME QUESTIONS STAY WITH US.</p>
-          <h1>Beyond the edge<br />of <em>explanation.</em></h1>
+          <p class="eyebrow">THE STORIES STAY WITH YOU.</p>
+          <h1><span>UNSOLVED</span><span>MYSTERIES</span></h1>
+          <p class="hero-label">The independent fan case archive</p>
           <p>
-            Strange encounters. Vanished lives. Answers just out of reach.<br />Follow
-            the evidence into the unknown.
+            A familiar voice. An unanswered question.<br />Return to the cases
+            that never left you.
           </p>
-          <a class="primary" href="#archive">Enter the archive <span>↗</span></a
-          ><span class="hero-note"
-            >A fan-made exploration of enduring mysteries</span
+          <a class="primary" href="#archive"
+            >Search the case files <span>↗</span></a
+          >
+          <span class="hero-note"
+            >A tribute to the series and original host Robert Stack.<br />Original
+            AI artwork · No affiliation or endorsement.</span
           >
         </div>
         <div class="hero-bottom">
-          <span>45°31′ N &nbsp; 122°40′ W</span
+          <span>EST. 1987 / STILL SEARCHING</span
           ><span>KEEP LOOKING. KEEP QUESTIONING.</span
           ><a href="#archive">SCROLL TO INVESTIGATE ↓</a>
         </div>
       </section>
       <section id="archive" class="archive">
+        <div class="stats">
+          <div>
+            <strong id="catalog-total">—</strong
+            ><span>PUBLIC CASE RECORDS</span>
+          </div>
+          <div><strong>4</strong><span>EXPANDED CASE FILES</span></div>
+          <div><strong>1987</strong><span>THE FIRST BROADCAST</span></div>
+        </div>
         <div class="section-top">
           <div>
-            <p class="eyebrow">THE CASE FILES / VOLUME 01</p>
-            <h2>Every detail tells a story.</h2>
+            <p class="eyebrow">THE CASE FILES / AN OPEN ARCHIVE</p>
+            <h2>Someone knows something.</h2>
           </div>
           <p>
             Look closer. Separate what we know<br />from what we can only
             imagine.
           </p>
         </div>
-        <div class="toolbar">
-          <div id="filters" role="group" aria-label="Filter cases"></div>
-          <label class="search"
-            >⌕
-            <input
+        <div class="search-hero">
+          <label class="search" for="search"
+            ><span aria-hidden="true">⌕</span
+            ><input
               id="search"
               type="search"
-              placeholder="Search the archive"
-              aria-label="Search the archive"
-          /></label>
+                aria-label="Search case titles, descriptions and known locations"
+              placeholder="A name, a place, an unanswered question…"
+              autocomplete="off" /></label
+          ><span class="search-hint"
+            >Search titles, descriptions and known locations</span
+          >
         </div>
-        <p class="disclaimer">
-          FOUR STORIES FROM THE SERIES ARCHIVE · Historical sources reviewed
-          December 20, 2026. Case status follows the linked show archive.
-        </p>
+        <div class="toolbar">
+          <div id="filters" role="group" aria-label="Filter by category"></div>
+          <div class="selects">
+            <label
+              >Status
+              <select id="status-filter">
+                <option value="all">All statuses</option>
+              </select></label
+            ><label
+              >Sort
+              <select id="sort-filter">
+                <option value="featured">Featured first</option>
+                <option value="az">Title A–Z</option>
+                <option value="za">Title Z–A</option>
+              </select></label
+            >
+          </div>
+        </div>
+        <div class="catalog-count">
+          <span id="result-count" role="status" aria-live="polite"
+            >Loading case catalog…</span
+          ><button id="reset" type="button">Reset filters ↺</button>
+        </div>
+        <p class="catalog-note" id="coverage-note">Loading source coverage…</p>
         <div id="cards" class="cards"></div>
-        <p id="empty" hidden>No files match your search. Try another term.</p>
+        <p id="empty" hidden>
+          No case files match. Try a surname, another location, or reset the
+          filters.
+        </p>
+        <div
+          class="pagination"
+          id="pagination"
+          aria-label="Case result pages"
+        ></div>
       </section>
       <section id="atlas" class="atlas">
         <div>
           <p class="eyebrow">PATTERNS ACROSS THE LANDSCAPE</p>
-          <h2>The unknown<br />has coordinates.</h2>
+          <h2>Four cases.<br />Four places.</h2>
           <p>
-            Select a marker to open its case file.<br />A schematic view of the
-            archive. Locations are approximate.
+            Select a marker to open an expanded case file.<br />Four researched
+            locations, shown approximately. Search the full catalog above.
           </p>
           <div class="legend">
             ● Unresolved &nbsp; <span>● Solved / explained</span>
@@ -115,8 +157,8 @@
       <span class="brand">UNSOLVED</span>
       <p>
         Independent fan concept. Not affiliated with or endorsed by Unsolved
-        Mysteries.<br />Original artwork and synthesized atmosphere. Sources
-        included in every case file.
+        Mysteries.<br />Original AI tribute artwork and synthesized atmosphere.
+        Illustrations are not case evidence. Sources in every file.
       </p>
       <span>EST. 2026</span>
     </footer>
@@ -125,5 +167,6 @@
       <div id="detail-body"></div>
     </dialog>
     <script src="app.js"></script>
+    <script src="audio.js"></script>
   </body>
 </html>

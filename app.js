@@ -1,175 +1,208 @@
-const cases = [
-  {
-    id: "01",
-    title: "Patricia Meehan",
-    category: "Missing persons",
-    place: "Circle, Montana",
-    year: "1989",
-    status: "Unresolved",
-    art: "",
-    x: 31,
-    y: 26,
-    summary:
-      "After a road collision near Circle, Patricia Meehan walked away. Her whereabouts remain unknown in the show's archive.",
-    intro:
-      "Patricia Meehan was last seen on April 20, 1989. The official series archive describes a collision on a rural Montana road, followed by her departure from the scene on foot.",
-    timeline: [
-      "April 20, 1989 — A collision occurs near Circle, Montana.",
-      "After the collision — Witnesses see the driver walk away.",
-      "Following five days — Ground and aerial searches find no trace, according to the series.",
-    ],
-    evidence:
-      "The vehicle was traced to Meehan. The series records later reported sightings, but those reports do not establish her present whereabouts.",
-    theories:
-      "The show's historical account raises possible memory loss. That is a hypothesis, not a confirmed diagnosis or an established explanation for her disappearance.",
-    sources: [
-      {
-        title: "Unsolved Mysteries — Patricia Meehan (listed Open)",
-        url: "https://unsolved.com/gallery/patricia-meehan/",
-      },
-    ],
-    reviewed: "2026-12-20",
-  },
-  {
-    id: "02",
-    title: "Berkshires UFO",
-    category: "UFOs",
-    place: "Berkshire County, Massachusetts",
-    year: "1969",
-    status: "Unresolved",
-    art: "ufo",
-    x: 82,
-    y: 31,
-    summary:
-      "Residents recall unusual lights and encounters on a September evening. Their stories became a Netflix-era episode.",
-    intro:
-      "On September 1, 1969, residents in Berkshire County reported unusual aerial experiences. The series revisits accounts from people in Great Barrington and nearby Sheffield.",
-    timeline: [
-      "September 1, 1969 — Residents report unusual lights and encounters.",
-      "2020 — The Netflix revival features the accounts in Berkshires UFO.",
-    ],
-    evidence:
-      "The official episode account presents recollections from Tommy Warner, Melanie Baumann, the Reed family and Jane Green. This archive summarizes witness reports; it does not independently verify their extraordinary interpretations.",
-    theories:
-      "An unidentified sighting does not establish an extraterrestrial origin. The selected sources do not provide a conclusive physical explanation.",
-    sources: [
-      {
-        title: "Unsolved Mysteries — Berkshires UFO",
-        url: "https://unsolved.com/gallery/berkshires-ufo/",
-      },
-      {
-        title: "Spectrum News — Berkshires episode announcement, June 22, 2020",
-        url: "https://spectrumnews1.com/ca/la/news/2020/06/21/unsolved-mysteries-berkshires",
-      },
-    ],
-    reviewed: "2026-12-20",
-  },
-  {
-    id: "03",
-    title: "Resurrection Mary",
-    category: "Paranormal",
-    place: "Justice, Illinois · Chicago area",
-    year: "1939–1989",
-    status: "Unresolved",
-    art: "paranormal",
-    x: 62,
-    y: 37,
-    summary:
-      "A disappearing passenger near Resurrection Cemetery became one of the Chicago area's enduring ghost stories.",
-    intro:
-      "The series explores the Resurrection Mary legend through accounts of a young woman said to vanish near Resurrection Cemetery. These are reported experiences and folklore, rather than verified evidence of a haunting.",
-    timeline: [
-      "1939 — Jerry Palus dates his reported dance-hall encounter to this year.",
-      "January 1979 — A cab driver reports a disappearing passenger near the cemetery.",
-      "1980 and 1989 — Additional witnesses describe encounters in the series account.",
-    ],
-    evidence:
-      "The episode relies on witness narratives and local folklore. The official page asks whether the story is a haunting or an urban myth; it does not establish a supernatural cause.",
-    theories:
-      "Folklore, mistaken perception and paranormal interpretations surround the story. No identity or supernatural explanation is confirmed here. Unresolved describes the legend, not an active criminal investigation.",
-    sources: [
-      {
-        title: "Unsolved Mysteries — Resurrection Mary",
-        url: "https://unsolved.com/gallery/resurrection-mary/",
-      },
-    ],
-    reviewed: "2026-12-20",
-  },
-  {
-    id: "04",
-    title: "Mia Zapata",
-    category: "Solved cases",
-    place: "Seattle, Washington",
-    year: "1993",
-    status: "Solved",
-    art: "solved",
-    x: 17,
-    y: 18,
-    summary:
-      "The Gits' singer was killed in 1993. Years later, a DNA match helped bring a conviction.",
-    intro:
-      "Mia Zapata, the 27-year-old singer of Seattle band the Gits, was killed on July 7, 1993. Her friends and the music community supported efforts to find answers.",
-    timeline: [
-      "July 7, 1993 — Zapata is killed in Seattle.",
-      "About ten years later — A DNA database match leads to an arrest, according to the show's update.",
-      "Case update — The series records a first-degree murder conviction and a 36-year sentence.",
-    ],
-    evidence:
-      "The official series update identifies a DNA match as the breakthrough and records Jesus Mezquia's conviction. The archive marks the case solved.",
-    theories:
-      "The conviction supersedes the earlier speculative scenarios in the original broadcast. This summary does not repeat unsubstantiated allegations from the page's public comments.",
-    sources: [
-      {
-        title: "Unsolved Mysteries — Mia Zapata, solved case update",
-        url: "https://unsolved.com/gallery/mia-zapata/",
-      },
-    ],
-    reviewed: "2026-12-20",
-  },
-];
-let category = "All cases";
-const filters = document.querySelector("#filters");
-["All cases", ...new Set(cases.map((c) => c.category))].forEach((label) => {
-  const b = document.createElement("button");
-  b.textContent = label;
-  b.onclick = () => {
-    category = label;
+"use strict";
+const $ = (s) => document.querySelector(s);
+const esc = (value) =>
+  String(value ?? "").replace(
+    /[&<>"']/g,
+    (c) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
+        c
+      ],
+  );
+let cases = [],
+  featured = [],
+  coverage = {},
+  category = "All cases",
+  page = 1,
+  filtered = [];
+const pageSize = 12;
+const imageFor = (c) =>
+  ({
+    UFOs: "ufo",
+    Paranormal: "paranormal",
+    Legends: "paranormal",
+    "Missing persons": "missing",
+    "Lost loves": "missing",
+  })[c.category] || "crime";
+const resolved = (c) =>
+  /solved|closed|explained|conviction/i.test(c.status) &&
+  !/unsolved|unresolved/i.test(c.status);
+const statusLabel = (c) =>
+  c.status === "Open" ? "Open / unresolved" : c.status || "Not recorded";
+const safeUrl = (url) => {
+  try {
+    const u = new URL(url);
+    return /^https:$/.test(u.protocol) ? u.href : "#";
+  } catch {
+    return "#";
+  }
+};
+async function init() {
+  try {
+    const responses = await Promise.all(
+      ["catalog.json", "real-cases.json", "coverage.json"].map((url) =>
+        fetch(url).then((r) => {
+          if (!r.ok) throw Error("Catalog unavailable");
+          return r.json();
+        }),
+      ),
+    );
+    [cases, featured, coverage] = responses;
+    cases = cases.map((c) => {
+      const detail = featured.find((f) =>
+        f.sources.some((s) => s.url === c.url),
+      );
+      return {
+        ...c,
+        detail,
+        location: detail?.place || c.location || "",
+        category:
+          detail?.category === "Solved cases"
+            ? c.category
+            : detail?.category || c.category,
+        status: c.status || detail?.status,
+      };
+    });
+    const missing = featured.filter((f) => !cases.some((c) => c.detail === f));
+    missing.forEach((f) =>
+      cases.push({
+        id: "feature-" + f.id,
+        title: f.title,
+        url: f.sources[0].url,
+        category: f.category,
+        status: f.status,
+        summary: f.summary,
+        location: f.place,
+        detail: f,
+      }),
+    );
+    const cats = ["All cases", ...new Set(cases.map((c) => c.category))];
+    cats.forEach((label) => {
+      const b = document.createElement("button");
+      b.textContent = label;
+      b.onclick = () => {
+        category = label;
+        page = 1;
+        render();
+      };
+      $("#filters").append(b);
+    });
+    [...new Set(cases.map((c) => c.status || "Not recorded"))]
+      .sort()
+      .forEach((status) => {
+        const option = document.createElement("option");
+        option.value = status;
+        option.textContent = status === "Open" ? "Open / unresolved" : status;
+        $("#status-filter").append(option);
+      });
+    $("#coverage-note").textContent =
+      `${cases.length} case pages indexed from the official public gallery. This is coverage of that online catalog, not a verified list of every segment ever broadcast. Four files include expanded research. Other files provide source metadata and a direct link to the original case. Historical labels may not reflect current investigations.`;
+    $("#catalog-total").textContent = cases.length;
     render();
-  };
-  filters.append(b);
-});
+    renderMarkers();
+    const initial = new URLSearchParams(location.search).get("case");
+    if (initial && cases.some((c) => String(c.id) === initial))
+      openCase(initial);
+  } catch (e) {
+    $("#result-count").textContent = "The catalog could not be loaded.";
+    $("#coverage-note").textContent =
+      "Please reload or visit the official case archive at unsolved.com/gallery/.";
+    $("#empty").hidden = false;
+    $("#empty").textContent = "Unable to load case data. Please try again.";
+  }
+}
 function render() {
-  [...filters.children].forEach((b) => {
-    b.classList.toggle("active", b.textContent === category);
-    b.setAttribute("aria-pressed", b.textContent === category);
-  });
-  const q = document.querySelector("#search").value.trim().toLowerCase();
-  const found = cases.filter(
+  const q = $("#search")
+      .value.trim()
+      .toLowerCase()
+      .split(/\s+/)
+      .filter(Boolean),
+    status = $("#status-filter").value;
+  filtered = cases.filter(
     (c) =>
       (category === "All cases" || c.category === category) &&
-      `${c.title} ${c.place} ${c.status} ${c.summary}`
-        .toLowerCase()
-        .includes(q),
+      (status === "all" || (c.status || "Not recorded") === status) &&
+      q.every((term) =>
+        `${c.title} ${c.summary || ""} ${c.location || ""} ${c.category} ${statusLabel(c)}`
+          .toLowerCase()
+          .includes(term),
+      ),
   );
-  document.querySelector("#cards").innerHTML = found
+  const sort = $("#sort-filter").value;
+  filtered.sort((a, b) =>
+    sort === "za"
+      ? b.title.localeCompare(a.title)
+      : sort === "az"
+        ? a.title.localeCompare(b.title)
+        : Number(!!b.detail) - Number(!!a.detail) ||
+          a.title.localeCompare(b.title),
+  );
+  const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
+  page = Math.min(page, pages);
+  const start = (page - 1) * pageSize;
+  $("#result-count").textContent = filtered.length
+    ? `Showing ${start + 1}–${Math.min(start + pageSize, filtered.length)} of ${filtered.length} case files`
+    : "No matching case files";
+  $("#empty").hidden = filtered.length > 0;
+  [...$("#filters").children].forEach((b) => {
+    b.classList.toggle("active", b.textContent === category);
+    b.setAttribute("aria-pressed", String(b.textContent === category));
+  });
+  $("#cards").innerHTML = filtered
+    .slice(start, start + pageSize)
     .map(
       (c) =>
-        `<button class="card" data-id="${c.id}"><div class="art ${c.art}"><span class="art-label">CASE FILE / ${c.id}</span></div><div class="card-body"><div class="meta"><span>${c.category.toUpperCase()}</span><span class="status ${c.status === "Solved" || c.status === "Explained" ? "resolved" : ""}">● ${c.status.toUpperCase()}</span></div><h3>${c.title}</h3><p>${c.summary}</p><div class="card-bottom"><span>${c.place} / ${c.year}</span><span>OPEN FILE ↗</span></div></div></button>`,
+        `<button class="card" data-id="${esc(c.id)}" aria-label="Open case: ${esc(c.title)}"><div class="art"><img src="assets/${imageFor(c)}.webp" alt="" loading="lazy" width="768" height="512"><span class="art-label">${c.detail ? "EXPANDED CASE FILE" : "OFFICIAL CATALOG"} / ${esc(c.id)}</span></div><div class="card-body"><div class="meta"><span>${esc(c.category)}</span><span class="status ${resolved(c) ? "resolved" : ""}">● ${esc(statusLabel(c))}</span></div><h3>${esc(c.title)}</h3><p>${esc(c.detail?.summary || c.summary || "Explore the original case record in the official series archive.")}</p><div class="card-bottom"><span>${esc(c.location || "Location not indexed")}${c.detail ? " / " + esc(c.detail.year) : ""}</span><span>OPEN FILE ↗</span></div></div></button>`,
     )
     .join("");
-  document.querySelector("#empty").hidden = found.length > 0;
   document
     .querySelectorAll(".card")
     .forEach((b) => (b.onclick = () => openCase(b.dataset.id)));
+  $("#pagination").innerHTML = filtered.length
+    ? `<button id="previous" ${page === 1 ? "disabled" : ""}>← Previous</button><span>Page ${page} of ${pages}</span><button id="next" ${page === pages ? "disabled" : ""}>Next →</button>`
+    : "";
+  if ($("#previous")) {
+    $("#previous").onclick = () => changePage(-1);
+    $("#next").onclick = () => changePage(1);
+  }
 }
-const dialog = document.querySelector("#detail");
+function changePage(delta) {
+  page += delta;
+  render();
+  $("#archive").scrollIntoView({
+    behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "instant"
+      : "smooth",
+  });
+}
+const dialog = $("#detail");
 function openCase(id) {
-  const c = cases.find((c) => c.id === id);
-  document.querySelector("#detail-body").innerHTML =
-    `<p class="eyebrow">CASE FILE ${c.id} / ${c.category.toUpperCase()} / ${c.status.toUpperCase()}</p><h2 id="case-title">${c.title}</h2><p class="case-note">Status reflects the linked series archive, not live police records. Source notes reviewed ${c.reviewed}. Unresolved reports and witness accounts are not proof of a particular explanation.</p><p>${c.intro}</p><h3>Timeline</h3><ol>${c.timeline.map((t) => `<li>${t}</li>`).join("")}</ol><h3>What the record shows</h3><p>${c.evidence}</p><h3>What remains uncertain</h3><p>${c.theories}</p><h3>Sources & further reading</h3><ul class="sources">${c.sources.map((source) => `<li><a href="${source.url}" target="_blank" rel="noopener noreferrer">${source.title} ↗</a></li>`).join("")}</ul><p class="eyebrow">${c.place.toUpperCase()} · ${c.year}</p>`;
-  dialog.showModal();
+  const c = cases.find((c) => String(c.id) === String(id));
+  if (!c) return;
+  const d = c.detail;
+  $("#detail-body").innerHTML =
+    `<p class="eyebrow">${esc(c.category)} / ${esc(statusLabel(c))}</p><h2 id="case-title">${esc(c.title)}</h2><figure class="detail-art"><img src="assets/${imageFor(c)}.webp" alt=""><figcaption>Original AI category illustration · Not a photograph of this case</figcaption></figure><p class="case-note">${d ? "Expanded source-based case file" : "Catalog entry · Short official metadata; full narrative available at the source"}. Status is a historical series-archive label, not live police confirmation. ${d ? "Reviewed " + esc(d.reviewed) + "." : ""}</p>${d ? `<p>${esc(d.intro)}</p><h3>Timeline</h3><ol>${d.timeline.map((t) => `<li>${esc(t)}</li>`).join("")}</ol><h3>What the record shows</h3><p>${esc(d.evidence)}</p><h3>What remains uncertain</h3><p>${esc(d.theories)}</p>` : `<p>${esc(c.summary || "This case is included in the official Unsolved Mysteries public gallery.")}</p><p>We have indexed this case for discovery. Its complete narrative has not been independently summarized here. Read the original record for the series account, updates and context.</p>`}<h3>Sources & further reading</h3><ul class="sources">${(d?.sources || [{ title: "Official Unsolved Mysteries case record", url: c.url }]).map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a></li>`).join("")}</ul><div class="detail-actions"><button id="copy-case">Copy case link</button><button id="related-case">Explore another ${esc(c.category.toLowerCase())} case →</button></div><p class="eyebrow">${esc(c.location || "LOCATION NOT INDEXED")}</p>`;
+  $("#copy-case").onclick = async () => {
+    const url = new URL(location.href);
+    url.searchParams.set("case", c.id);
+    url.hash = "archive";
+    try {
+      await navigator.clipboard.writeText(url.href);
+      $("#copy-case").textContent = "Link copied";
+    } catch {
+      $("#copy-case").textContent = "Copy unavailable in this browser";
+    }
+  };
+  const related = cases.filter(
+    (other) => other.id !== c.id && other.category === c.category,
+  );
+  $("#related-case").disabled = !related.length;
+  $("#related-case").onclick = () =>
+    openCase(related[Math.floor(Math.random() * related.length)].id);
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
+  $("#close").focus();
 }
-document.querySelector("#close").onclick = () => dialog.close();
+$("#close").onclick = () => dialog.close();
 dialog.addEventListener("click", (e) => {
   if (e.target === dialog) {
     const r = dialog.getBoundingClientRect();
@@ -182,65 +215,36 @@ dialog.addEventListener("click", (e) => {
       dialog.close();
   }
 });
-document.querySelector("#search").addEventListener("input", render);
-cases.forEach((c) => {
-  const b = document.createElement("button");
-  b.className =
-    "pin" +
-    (c.status === "Solved" || c.status === "Explained" ? " resolved" : "");
-  b.style.left = c.x + "%";
-  b.style.top = c.y + "%";
-  b.textContent = c.id;
-  b.setAttribute("aria-label", `Open ${c.title}`);
-  b.onclick = () => openCase(c.id);
-  document.querySelector("#markers").append(b);
+function renderMarkers() {
+  featured.forEach((f) => {
+    const c = cases.find((c) => c.detail === f);
+    if (!c) return;
+    const b = document.createElement("button");
+    b.className = "pin" + (resolved(c) ? " resolved" : "");
+    b.style.left = f.x + "%";
+    b.style.top = f.y + "%";
+    b.textContent = f.id;
+    b.setAttribute("aria-label", `Open ${f.title}`);
+    b.onclick = () => openCase(c.id);
+    $("#markers").append(b);
+  });
+}
+$("#search").addEventListener("input", () => {
+  page = 1;
+  render();
 });
-let audio,
-  oscillators = [],
-  gain;
-document.querySelector("#sound").onclick = async () => {
-  const b = document.querySelector("#sound");
-  b.disabled = true;
-  try {
-    if (!audio) {
-      const AudioEngine = window.AudioContext || window.webkitAudioContext;
-      if (!AudioEngine) throw new Error("Audio unavailable");
-      audio = new AudioEngine();
-      gain = audio.createGain();
-      gain.gain.value = 0.025;
-      gain.connect(audio.destination);
-      [55, 82.41, 110.3].forEach((f) => {
-        let o = audio.createOscillator();
-        o.type = "sine";
-        o.frequency.value = f;
-        o.connect(gain);
-        o.start();
-        oscillators.push(o);
-      });
-    }
-    if (b.getAttribute("aria-pressed") === "true") {
-      await audio.suspend();
-      b.setAttribute("aria-pressed", "false");
-      b.textContent = "◉ Sound off";
-    } else {
-      await audio.resume();
-      b.setAttribute("aria-pressed", "true");
-      b.textContent = "◉ Sound on";
-    }
-  } catch (error) {
-    b.setAttribute("aria-pressed", "false");
-    b.textContent = "◉ Sound unavailable";
-    b.title = "Atmospheric audio is unavailable in this browser.";
-  } finally {
-    b.disabled = false;
-  }
+["#status-filter", "#sort-filter"].forEach((s) =>
+  $(s).addEventListener("change", () => {
+    page = 1;
+    render();
+  }),
+);
+$("#reset").onclick = () => {
+  category = "All cases";
+  page = 1;
+  $("#search").value = "";
+  $("#status-filter").value = "all";
+  $("#sort-filter").value = "featured";
+  render();
 };
-document.addEventListener("visibilitychange", () => {
-  if (document.hidden && audio) {
-    audio.suspend().catch(() => {});
-    const b = document.querySelector("#sound");
-    b.setAttribute("aria-pressed", "false");
-    b.textContent = "◉ Sound off";
-  }
-});
-render();
+init();

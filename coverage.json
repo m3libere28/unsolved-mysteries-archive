@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-20T12:31:59.579314+00:00",
+  "scope": "Every case URL in the official public gallery sitemap at retrieval time. This is not a complete list of all broadcast segments or podcast episodes.",
+  "source": "https://unsolved.com/gallery-sitemap.xml",
+  "discovered": 411,
+  "imported": 411,
+  "failed": [],
+  "completeSitemapImport": true,
+  "limitations": [
+    "Official public gallery pages only; broadcast segments absent from this sitemap are not included.",
+    "Status is the official page label, which can lag case developments; no independent police-status verification for bulk records.",
+    "Location left blank unless separately curated; no inferred map coordinates.",
+    "Image URLs retained solely for provenance; no image files downloaded or licensed.",
+    "Brief summaries are source metadata, limited to 24 words; full narratives and public comments are excluded.",
+    "Source categories can be broad or historical; solved pages may have no specific crime category.",
+    "Podcast, news, video and season pages are outside this case-gallery scope."
+  ],
+  "archiveListingCrossCheck": {
+    "url": "https://unsolved.com/multi-gallery/",
+    "displayedAllCount": 411,
+    "matchesSitemap": true
+  }
+}
