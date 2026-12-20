@@ -49,6 +49,8 @@ window.registerArchiveScene = async function registerArchiveScene(
   };
   let version = 0;
   let atmosphere;
+  let lighting;
+  const lightingModule = import("./room-lighting.js?v=1");
   const atmosphereModule = import("./room-atmosphere.js?v=1");
   const images = new Map();
   const imageFor = (src) => {
@@ -121,6 +123,10 @@ window.registerArchiveScene = async function registerArchiveScene(
         `${Math.max(24, oy + h * scale - end + 16)}px`,
       );
     }
+    const { createRoomLighting } = await lightingModule;
+    if (current !== version) return;
+    lighting ||= createRoomLighting(plate);
+    lighting.update({ width: w, height: h, phone: phone.matches });
     if (air) {
       const { createRoomAtmosphere } = await atmosphereModule;
       if (current !== version) return;
