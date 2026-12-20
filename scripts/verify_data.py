@@ -73,3 +73,7 @@ if (root/'research/broadcast-segments.json').exists():
 rich_ids={d['id'] for d in rich}
 (root/'editorial-queue.json').write_text(json.dumps([{'id':c['id'],'title':c['title'],'readingState':'in-depth' if c['id'] in rich_ids else 'awaiting-enrichment','reviewed':c['id'] in {r['id'] for r in reviews},'hasSourcedImage':c['id'] in visual_ids,'mapped':c['id'] in {l['id'] for l in locations}} for c in catalog],indent=2),encoding='utf8')
 print('PASS '+json.dumps(coverage))
+
+from build_runtime_data import build
+before,after=build(root)
+print(f"Runtime JSON: {before} -> {after} bytes; exact data equivalence checked")

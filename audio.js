@@ -30,7 +30,7 @@
   audio.id = "archive-ambience";
   audio.src = config.nativeSource;
   audio.loop = true;
-  audio.preload = "auto";
+  audio.preload = "none";
   audio.muted = muted;
   const savedVolume = Number(
     read("archive-sound-volume", String(config.defaultVolume ?? 0.18)),
@@ -38,30 +38,17 @@
   audio.volume = Number.isFinite(savedVolume)
     ? Math.max(0, Math.min(1, savedVolume))
     : 0.18;
-  audio.autoplay = !muted;
-  const controls = document.createElement("div");
-  controls.className = "music-native-controls";
-  controls.setAttribute("aria-label", "Site audio controls");
-  const label = document.createElement("label");
-  label.textContent = "Volume ";
-  const volume = document.createElement("input");
-  volume.type = "range";
-  volume.min = "0";
-  volume.max = "1";
-  volume.step = ".01";
-  volume.value = String(audio.volume);
-  volume.setAttribute("aria-label", "Soundtrack volume");
-  label.append(volume);
+  // play() below requests autoplay; do not prefetch a full soundtrack when blocked.
+  audio.autoplay = false;
   const state = document.createElement("span");
   state.setAttribute("role", "status");
   state.setAttribute("aria-live", "polite");
-  controls.append(label, state);
-  document.querySelector(".hero").after(controls);
+  state.className = "sr-only";
+  document.body.append(state);
   document.body.append(audio);
   button.hidden = false;
   button.removeAttribute("aria-pressed");
   const reflect = () => {
-    const playing = !audio.paused && !muted;
     button.textContent = muted ? "Unmute sound" : "Mute sound";
     button.hidden = audio.paused && !muted;
     button.setAttribute(
@@ -117,12 +104,6 @@
     state.textContent = "Sound stopped";
     reflect();
   };
-  volume.oninput = () => {
-    audio.volume = Number(volume.value);
-    save("archive-sound-volume", audio.volume);
-    const readerVolume = document.querySelector("#reader-volume");
-    if (readerVolume) readerVolume.value = volume.value;
-  };
   // Keep the soundtrack controllable while a native modal makes the header inert.
   const mountReaderControls = () => {
     const footer = document.querySelector(".reader-footer");
@@ -134,22 +115,7 @@
     toggle.type = "button";
     toggle.id = "reader-sound";
     toggle.onclick = () => button.click();
-    const readerLabel = document.createElement("label");
-    readerLabel.textContent = "Volume ";
-    const slider = document.createElement("input");
-    slider.id = "reader-volume";
-    slider.type = "range";
-    slider.min = "0";
-    slider.max = "1";
-    slider.step = ".01";
-    slider.value = String(audio.volume);
-    slider.setAttribute("aria-label", "Soundtrack volume");
-    slider.oninput = () => {
-      volume.value = slider.value;
-      volume.oninput();
-    };
-    readerLabel.append(slider);
-    group.append(toggle, readerLabel);
+    group.append(toggle);
     footer.append(group);
     reflect();
   };
@@ -177,7 +143,6 @@
     state.textContent = "Soundtrack unavailable.";
     button.textContent = "Sound unavailable";
     button.disabled = true;
-    volume.disabled = true;
   });
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) audio.pause();

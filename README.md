@@ -9,8 +9,8 @@ Run `python -m http.server 8081`. The site is static, with no build dependencies
 ## Honest coverage
 
 - 411 official public-gallery records, matching that gallery's sitemap/listing at retrieval on December 20, 2026. Some pages discuss overlapping events. This is NOT a verified list of every broadcast segment, season or podcast episode.
-- 102 source-reviewed records; 309 await review. 36 reviewed outcomes remain unconfirmed. Unknown finding dates remain unknown; checked dates are separate. No-update findings never establish an open case.
-- 105 expanded original on-site dossiers; 306 need expansion. Most have roughly 190–280 words plus facts/chronology; Roswell is deeper. This is substantial partial coverage, not archive-wide completion.
+- 112 source-reviewed records; 299 await review. 43 reviewed outcomes remain unconfirmed. Unknown finding dates remain unknown; checked dates are separate. No-update findings never establish an open case.
+- 115 expanded original on-site dossiers; 296 need expansion. Most have roughly 190–280 words plus facts/chronology; Roswell is deeper. This is substantial partial coverage, not archive-wide completion.
 - 79 sourced public city references at 76 unique coordinate points; 332 unmapped. Public city references never certify exact incident/private address precision.
 - All 411 folders now have a visual: 62 sourced images and 349 explicitly labeled original AI context illustrations. No primary Story/index-text placeholders remain. Source photographs/artifacts take priority; illustrations do not depict actual evidence, possessions, people or exact locations. All411 primary image URLs passed Chromium loading;8potentially misleading generated panels were replaced after visual review.
 - 380 case-linked YouTube references: 7 upload-metadata-reviewed; 373 directly publisher-linked, with playback/upload metadata/timing not independently checked. 31 unmatched.
@@ -61,3 +61,9 @@ Specialists actually used: visual/material/3D, factual case editing, imagery sou
 User requested working versions of all three concepts after reviewing mockups. Visit concepts.html?concept=transmission, concepts.html?concept=file, or concepts.html?concept=inside. These prototypes do not replace intro.html or the main Stack hero. The user selected animated Transmission. intro.html is now that entrance; the main Stack hero remains unchanged. The other concepts remain comparison prototypes.
 
 The current Transmission entrance uses the user-supplied 30-second montage through the native CRT renderer. Genuine 4:3 shots have only their uniform encoded side bars removed; widescreen shots preserve their framing. No third-party player media is extracted. A supported ordinary YouTube embed remains an optional fallback, without curved masking or distortion. Runtime assets live under assets/intro-scene and assets/video. See docs/SELECTED_MONTAGE.md and docs/INTRO_SCENE_RESOURCES.md. Current live design: https://m3libere28.github.io/unsolved-mysteries-archive/codex/ .
+
+
+## Quality refinement release
+Independent rendered review now rates the site 9.0/10 overall and folders 9.0/10, using the same anchored rubric as earlier rounds. This is a reviewer judgment, not an award or a claim that research is complete. See docs/QUALITY_REFINEMENT.md.
+
+The browser starts from a compact searchable index of all 411 records and loads full case detail per file, with matching closed-cover loading feedback and cancellable navigation. Run scripts/verify_data.py after editorial changes: it rebuilds assets/data/bootstrap.json and all per-case runtime payloads, retaining canonical source JSON. Existing fonts are self-hosted without changing the typefaces; original SIL OFL notices are in assets/fonts. scripts/vendor_fonts.py can regenerate them from the font provider.

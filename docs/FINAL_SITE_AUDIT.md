@@ -1,5 +1,7 @@
 # Site audit and release - 20 December 2026
 
+This report describes the earlier audited snapshot. For the later quality refinement, updated coverage and independent 9.0 review, see [QUALITY_REFINEMENT.md](QUALITY_REFINEMENT.md).
+
 The requested technical/design audit is complete for this release. This is a reviewable published fan site, not a claim that every case has received complete new research or that the interface has reached an award-winning score.
 
 ## Release changes

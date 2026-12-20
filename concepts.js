@@ -88,8 +88,8 @@ fetch("audio-config.json", { cache: "no-cache" })
   .then((c) => {
     music.volume = c.defaultVolume ?? 0.18;
     music.muted = muted;
-    music.autoplay = !muted;
-    music.preload = "auto";
+    music.autoplay = false;
+    music.preload = "none";
     music.src = c.nativeSource;
     if (!muted) startSound(); else label();
   })
@@ -97,7 +97,7 @@ fetch("audio-config.json", { cache: "no-cache" })
 sound.onclick = () => {
   muted = !muted;
   music.muted = muted;
-  music.autoplay = !muted;
+  music.autoplay = false;
   saveSoundPreference();
   if (!muted) startSound();
   label();

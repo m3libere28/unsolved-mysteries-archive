@@ -2,6 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <link rel="stylesheet" href="fonts.css?v=quality-1" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <link rel="stylesheet" href="entrance-transition.css?v=1" />
     <script>
@@ -23,14 +24,16 @@
     </script>
     <meta name="description" content="Explore the Unsolved Mysteries fan archive: case folders, sourced developments, documentary timelines and a geographic case map." />
     <meta name="theme-color" content="#101c22" />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/dm-sans-713ca32c3c.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/libre-caslon-display-a43e6d862c.woff2" crossorigin />
     <title>Unsolved Mysteries — The Fan Case Archive</title>
-    <link rel="stylesheet" href="style.css?v=archive-13" />
-    <link rel="stylesheet" href="map.css?v=audit-1" />
+    <link rel="stylesheet" href="style.css?v=quality-4" />
+    <link rel="stylesheet" href="map.css?v=quality-4" />
     <link rel="stylesheet" href="music.css?v=archive-13" />
     <link rel="stylesheet" href="folder-3d.css?v=archive-12" />
     <link rel="stylesheet" href="dossier.css?v=archive-12" />
     <link rel="stylesheet" href="hero-motion.css?v=audit-1" />
-    <link rel="stylesheet" href="reader.css?v=audit-1" />
+    <link rel="stylesheet" href="reader.css?v=quality-4" />
     <link rel="stylesheet" href="page-art.css?v=archive-13" />
   </head>
   <body>
@@ -220,6 +223,17 @@
             Loading source coverage…
           </p>
         </details>
+
+        <div id="cards" class="cards"></div>
+        <p id="empty" hidden>
+          No case files match. Try a surname, another location, or reset the
+          filters.
+        </p>
+        <div
+          class="pagination"
+          id="pagination"
+          aria-label="Case result pages"
+        ></div>
         <details id="broadcast-guide" class="broadcast-guide">
           <summary>Looking for a story beyond the 411 gallery records?</summary>
           <p>
@@ -257,16 +271,6 @@
             establish complete broadcast coverage.
           </p>
         </details>
-        <div id="cards" class="cards"></div>
-        <p id="empty" hidden>
-          No case files match. Try a surname, another location, or reset the
-          filters.
-        </p>
-        <div
-          class="pagination"
-          id="pagination"
-          aria-label="Case result pages"
-        ></div>
       </section>
       <section id="atlas" class="atlas-real">
         <div class="map-heading">
@@ -275,9 +279,7 @@
             <h2>Every place holds a story.</h2>
           </div>
           <p>
-            Explore real geography. Source-backed public city references connect
-            the cases, with approximate accuracy disclosed. Search and filters
-            above also refine the map.
+            Explore sourced city references. Markers are approximate; your search and filters apply here.
           </p>
         </div>
         <div class="map-toolbar">
@@ -326,11 +328,11 @@
       <button id="close" aria-label="Close case">✕</button>
       <div id="detail-body"></div>
     </dialog>
-    <script src="folder-3d.js?v=audit-1"></script>
-    <script src="dossier.js?v=audit-1"></script>
-    <script src="app.js?v=audit-1"></script>
-    <script src="audio.js?v=mute-only-1"></script>
-    <script src="map.js?v=archive-12"></script>
+    <script src="folder-3d.js?v=quality-4"></script>
+    <script src="dossier.js?v=quality-4"></script>
+    <script src="app.js?v=quality-4"></script>
+    <script src="audio.js?v=mute-only-2"></script>
+    <script src="map.js?v=quality-4"></script>
     <script src="hero-motion.js?v=atmosphere-14"></script>
     <script src="hero-title.js?v=atmosphere-14"></script>
     <script src="broadcast-index.js?v=archive-12"></script>

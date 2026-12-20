@@ -54,9 +54,9 @@
     "title": "Adam Emery",
     "source": "https://unsolved.com/gallery/adam-emery/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
     "findingAsOf": null
   },
   {
@@ -374,9 +374,9 @@
     "title": "Bermuda Triangle",
     "source": "https://unsolved.com/gallery/bermuda-triangle/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
     "findingAsOf": null
   },
   {
@@ -634,9 +634,9 @@
     "title": "Chad Langford",
     "source": "https://unsolved.com/gallery/chad-langford/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
     "findingAsOf": null
   },
   {
@@ -644,9 +644,9 @@
     "title": "Chad Maurer",
     "source": "https://unsolved.com/gallery/chad-maurer/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
     "findingAsOf": null
   },
   {
@@ -664,9 +664,9 @@
     "title": "Champ",
     "source": "https://unsolved.com/gallery/champ/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
     "findingAsOf": null
   },
   {
@@ -1034,9 +1034,9 @@
     "title": "Dexter Stefonek",
     "source": "https://unsolved.com/gallery/dexter-stefonek/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
     "findingAsOf": null
   },
   {
@@ -1044,9 +1044,9 @@
     "title": "Diana Robertson",
     "source": "https://unsolved.com/gallery/diana-robertson/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
     "findingAsOf": null
   },
   {
@@ -1134,9 +1134,9 @@
     "title": "Dottie Caylor",
     "source": "https://unsolved.com/gallery/dottie-caylor/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Missing person listed by agency",
     "findingAsOf": null
   },
   {
@@ -2054,9 +2054,9 @@
     "title": "Keith Reinhard",
     "source": "https://unsolved.com/gallery/keith-reinhard/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Missing person listed by agency",
     "findingAsOf": null
   },
   {
@@ -2064,10 +2064,10 @@
     "title": "Keith Warren",
     "source": "https://unsolved.com/gallery/keith-warren/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Investigation reopened — reported November 2025",
+    "findingAsOf": "2025-11-07"
   },
   {
     "id": "ken-palmer",

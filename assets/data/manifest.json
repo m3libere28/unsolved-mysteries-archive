@@ -1,0 +1,38 @@
+{
+  "catalog.json": {
+    "sourceSha256": "13e805cace48a8259034d471d8e1482f75386a637aa596290a74eefdf9a7008a",
+    "bytes": 204092
+  },
+  "real-cases.json": {
+    "sourceSha256": "a31864d28af30a13d8fa354a2990652343e8cc030e2dc44b77383d1d78281607",
+    "bytes": 6280
+  },
+  "coverage.json": {
+    "sourceSha256": "ec7502d2e8885995eb13d30e15f4ec358147a3aae815ff1566bf92eb918bcb29",
+    "bytes": 1145
+  },
+  "current-reviews.json": {
+    "sourceSha256": "f66266b2ca2e2e73cb6c51b656fcf1038e984a36d7eb44de6ce09427ad86a062",
+    "bytes": 115362
+  },
+  "case-images.json": {
+    "sourceSha256": "8dec85ecdb194c91aa5631a5aef9809b5e064e2a7bfb06862cf5f459345e5a22",
+    "bytes": 47285
+  },
+  "locations.json": {
+    "sourceSha256": "eda1f7f9079728a8badedc9a9d21ca79f871e8339348a7603fb51ddbfa4b8806",
+    "bytes": 30596
+  },
+  "dossiers.json": {
+    "sourceSha256": "32a4122309312c49b7389d1f5cfb48919d1a4107599b56ad8db3f5817363a0a2",
+    "bytes": 328418
+  },
+  "watch-links.json": {
+    "sourceSha256": "f464584709461e78cd764107fd9e1a5e327df73cc0a34fb765d281a78fae999d",
+    "bytes": 265996
+  },
+  "case-context-art.json": {
+    "sourceSha256": "927403518e862a1f9de1511905cfdc901ed3a76643a75daf4edda4fce847b84e",
+    "bytes": 404343
+  }
+}

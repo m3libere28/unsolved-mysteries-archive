@@ -105,7 +105,7 @@ window.archiveDossierMarkup = (c, helpers) => {
     {
       key: "sources",
       label: "Sources",
-      html: `<h3>Verify the record</h3><p>This file is an original synthesis. These references let you examine the underlying reporting, documents and source photographs.</p><ul class="sources">${sources.map((s) => "<li>" + link(s) + "</li>").join("")}</ul><div class="source-photo-link">${c.imageUrl ? link({ title: "Open actual case image at its original source", url: c.imageUrl }) + "<br>" : ""}${link({ title: "Original photographs and official series account", url: c.url })}<span>Third-party source photographs are linked rather than copied where reuse permission has not been established.</span></div>${rich ? `<p class="review-note">Reading file reviewed ${e(rich.reviewed)}. Claims remain limited to the cited evidence; findings remain limited to the dated source record.</p>` : ""}`,
+      html: `<h3>Verify the record</h3><p>This file is an original synthesis. These references let you examine the underlying reporting, documents and source photographs.</p><ul class="sources">${sources.map((s) => "<li>" + link(s) + "</li>").join("")}</ul><div class="source-photo-link">${c.imageUrl ? link({ title: "Open actual case image at its original source", url: c.imageUrl }) + "<br>" : ""}${link({ title: "Original photographs and official series account", url: c.url })}<span>Third-party source photographs are linked rather than copied where reuse permission has not been established.</span></div>${rich ? `<p class="review-note">${rich.reviewed || c.review?.checked ? `Reading file reviewed ${e(rich.reviewed || c.review.checked)}. ` : ""}Claims remain limited to the cited evidence; findings remain limited to the dated source record.</p>` : ""}`,
     },
   ];
   let stockHash = 2166136261;
@@ -135,12 +135,22 @@ window.bindArchiveDossier = (c) => {
   chapterHint.textContent = "Swipe for more chapters ↔";
   chapterHint.setAttribute("aria-hidden", "true");
   chapterNav.after(chapterHint);
-  const chapterSize = new ResizeObserver(() =>
+  const chapterPicker = document.createElement("label");
+  chapterPicker.className = "chapter-picker";
+  chapterPicker.textContent = "Chapter";
+  const chapterSelect = document.createElement("select");
+  chapterSelect.setAttribute("aria-label", "Case chapter");
+  tabs.forEach((tab, i) => chapterSelect.add(new Option(tab.textContent, String(i))));
+  chapterPicker.append(chapterSelect);
+  chapterHint.after(chapterPicker);
+  chapterSelect.onchange = () => choose(Number(chapterSelect.value));
+  const chapterSize = new ResizeObserver(() => {
     reader.classList.toggle(
       "chapters-overflow",
       chapterNav.scrollWidth > chapterNav.clientWidth + 2,
-    ),
-  );
+    );
+    syncPageControls();
+  });
   chapterSize.observe(chapterNav);
   let page = 0,
     revealTimer,
@@ -158,6 +168,16 @@ window.bindArchiveDossier = (c) => {
     clearTimeout(flipTimer);
   };
   let selectionSerial = 0;
+  function syncPageControls() {
+    const previous = reader.querySelector("#chapter-previous");
+    const next = reader.querySelector("#chapter-next");
+    const narrow = matchMedia("(max-width: 340px)").matches;
+    previous.textContent = narrow ? "← Prev" : "← Previous page";
+    previous.setAttribute("aria-label", page > 0 ? "Previous chapter: " + tabs[page - 1].textContent : "Previous chapter");
+    next.textContent = page < tabs.length - 1 ? (narrow ? "Next →" : "Next: " + tabs[page + 1].textContent + " →") : (narrow ? "End" : "End of file");
+    next.setAttribute("aria-label", page < tabs.length - 1 ? "Next chapter: " + tabs[page + 1].textContent : "End of file");
+  }
+  syncPageControls();
   async function choose(index, focus = false) {
     if (typeof closeHover === "function") closeHover();
     const next = Math.max(0, Math.min(tabs.length - 1, index));
@@ -170,6 +190,7 @@ window.bindArchiveDossier = (c) => {
     }
     const direction = next > page ? 1 : -1;
     page = next;
+    chapterSelect.value = String(page);
     try {
       localStorage.setItem("archive-reading-" + c.id, String(page));
     } catch {}
@@ -187,8 +208,10 @@ window.bindArchiveDossier = (c) => {
         : "End of file";
     document.querySelector("#chapter-count").textContent =
       "Page " + (page + 1) + " of " + tabs.length;
-    if (focus) tabs[page].focus();
-    tabs[page].scrollIntoView({
+    syncPageControls();
+    const phoneChapters = matchMedia("(max-width: 520px)").matches;
+    if (focus) (phoneChapters ? chapterSelect : tabs[page]).focus();
+    if (!phoneChapters) tabs[page].scrollIntoView({
       block: "nearest",
       inline: "nearest",
       behavior: reduced() ? "instant" : "smooth",
@@ -281,6 +304,8 @@ window.bindArchiveDossier = (c) => {
     if (locationLine) {
       locationLine.textContent = "";
       locationLine.append(mapButton);
+      if (matchMedia("(max-width: 340px)").matches)
+        reader.querySelector(".status-expanded")?.prepend(locationLine);
     }
   }
   reader
