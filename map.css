@@ -1,0 +1,333 @@
+.atlas-real {
+  padding: 70px 7%;
+  background: linear-gradient(140deg, #101f2a, #080e15);
+  border-block: 1px solid #c6d6e61c;
+}
+.map-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 28px;
+}
+.map-heading p {
+  color: #a7bac7;
+  line-height: 1.9;
+  font-size: 12px;
+  max-width: 420px;
+}
+.map-toolbar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 17px;
+}
+.map-toolbar button,
+.geo-preview button {
+  min-height: 44px;
+  background: #1a2e3c;
+  color: #e3edf3;
+  border: 1px solid #58758a;
+  padding: 10px 17px;
+  font-size: 11px;
+  cursor: pointer;
+}
+.map-toolbar button:hover,
+.geo-preview button:hover {
+  background: #304b60;
+}
+.map-toolbar button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+#map-count {
+  margin-left: auto;
+  color: #b1c6d3;
+  font-size: 11px;
+}
+#case-map {
+  height: 540px;
+  min-height: 350px;
+  background: #162633;
+  border: 1px solid #58708266;
+  z-index: 0;
+  box-shadow: 0 10px 50px #0005;
+}
+#case-map .leaflet-tile-pane {
+  filter: brightness(0.7) saturate(0.55);
+}
+#case-map .leaflet-control-attribution {
+  background: #f4f4efed;
+  color: #263540;
+  font-size: 10px;
+  padding: 4px 8px;
+}
+#case-map .leaflet-control-attribution a {
+  color: #154469;
+  text-decoration: underline;
+}
+#case-map .leaflet-bar a {
+  background: #142734;
+  color: #e7edf1;
+  border-color: #536d7f;
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+}
+#case-map .leaflet-control-scale-line {
+  background: #f1eee8db;
+  color: #263540;
+  border-color: #4b606d;
+}
+#case-map .leaflet-popup-content-wrapper,
+#case-map .leaflet-popup-tip {
+  background: #172a38;
+  color: #e7eef3;
+}
+#case-map .leaflet-popup-close-button {
+  color: #d8e6ee;
+  width: 30px;
+  height: 30px;
+  font-size: 23px;
+}
+.geo-preview {
+  padding: 4px;
+}
+.geo-category {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #b4cad8;
+}
+.geo-preview h3 {
+  font:
+    400 28px/1.1 "Libre Caslon Display",
+    Georgia,
+    serif;
+  margin: 13px 0;
+}
+.geo-preview p {
+  font:
+    12px/1.7 "DM Sans",
+    sans-serif;
+  color: #b7cbd7;
+  margin: 12px 0;
+}
+.geo-preview .geo-accuracy {
+  font-size: 10px;
+  color: #a8bdca;
+}
+.geo-preview button {
+  width: 100%;
+  margin-top: 5px;
+}
+.geo-pin {
+  background: none;
+  border: 0;
+}
+.geo-pin span {
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin: 4px;
+  background: #bb694a;
+  border: 3px solid #f1d4b8;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  box-shadow: 0 3px 12px #0009;
+}
+.geo-pin.solved span {
+  background: #436f5b;
+  border-color: #c5e0c9;
+}
+.geo-pin:focus {
+  outline: 3px solid #ffe2a8;
+  border-radius: 50%;
+}
+.geo-cluster {
+  background: #132836e8;
+  border: 1px solid #9ab5c9;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 5px #142b4060,
+    0 3px 15px #0008;
+  color: #f0e2c8;
+  font:
+    600 14px/42px "DM Sans",
+    sans-serif;
+  text-align: center;
+}
+.map-list-panel {
+  margin-top: 22px;
+  border: 1px solid #607c8f44;
+  background: #0d1922;
+}
+.map-list-panel summary {
+  cursor: pointer;
+  min-height: 48px;
+  padding: 16px 20px;
+  color: #c3d5e0;
+  font-size: 12px;
+}
+#map-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding: 0 18px 18px;
+}
+.geo-list-case {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-height: 66px;
+  background: #152733;
+  border: 1px solid #607d8e44;
+  color: #e2eaf0;
+  text-align: left;
+  padding: 13px;
+  font-size: 11px;
+  cursor: pointer;
+}
+.geo-list-case:hover {
+  border-color: #b3c9d6;
+}
+.geo-list-case span {
+  font-size: 10px;
+  color: #9eb8c9;
+  line-height: 1.6;
+}
+#map-note {
+  font-size: 10px;
+  color: #9eb2c0;
+  line-height: 1.9;
+  max-width: 950px;
+  margin-top: 18px;
+}
+.geo-fallback {
+  padding: 45px;
+  color: #b5c9d7;
+  line-height: 1.8;
+}
+.atlas-real button:focus-visible,
+.atlas-real summary:focus-visible {
+  outline: 2px solid #f1d2a3;
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .atlas-real {
+    padding: 45px 6%;
+  }
+  .map-heading {
+    display: block;
+  }
+  #case-map {
+    height: 450px;
+  }
+  #map-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #map-count {
+    margin-left: 0;
+    width: 100%;
+    margin-top: 4px;
+  }
+}
+@media (max-width: 520px) {
+  #case-map {
+    height: 420px;
+  }
+  #map-list {
+    grid-template-columns: 1fr;
+  }
+  #case-map .leaflet-control-attribution {
+    font-size: 9px;
+    max-width: 290px;
+  }
+  .map-toolbar button {
+    flex: 1;
+  }
+  .geo-fallback {
+    padding: 30px;
+  }
+  .map-heading h2 {
+    font-size: 36px;
+  }
+}
+.geo-photo {
+  margin: 12px 0;
+  background: #0a141c;
+  border: 1px solid #6b859733;
+  padding: 5px;
+}
+.geo-photo img {
+  width: 100%;
+  height: auto;
+  max-height: 150px;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  display: block;
+}
+.geo-photo figcaption {
+  font-size: 9px;
+  line-height: 1.55;
+  color: #a6bbc9;
+  padding: 5px 2px 1px;
+}
+.geo-preview .geo-finding {
+  border-left: 2px solid #c39b76;
+  padding-left: 9px;
+  color: #e5ded2;
+  font-size: 11px;
+}
+.geo-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin: 12px 0;
+}
+.geo-sources a {
+  font-size: 10px;
+  color: #c3d8e6;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.geo-sources a:focus-visible {
+  outline: 2px solid #f1d2a3;
+  outline-offset: 3px;
+}
+.geo-pin span {
+  margin: 10px;
+}
+.geo-pin.unreviewed span {
+  background: #61727b;
+  border-color: #d6dfe2;
+}
+.geo-pin.pending span {
+  background: #9e7b36;
+  border-color: #edddb3;
+}
+.map-status-key {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 10px;
+  color: #a8becb;
+  margin: 14px 0;
+}
+.map-status-key span::before {
+  content: "●";
+  margin-right: 7px;
+}
+.map-status-key .solved::before {
+  color: #8fbea1;
+}
+.map-status-key .open::before {
+  color: #db997a;
+}
+.map-status-key .pending::before {
+  color: #e2c47e;
+}
+.map-status-key .unreviewed::before {
+  color: #b0bec6;
+}

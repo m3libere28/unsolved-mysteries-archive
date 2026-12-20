@@ -1,0 +1,279 @@
+/* Leaflet 1.9.4 + markercluster 1.5.3. OSM standard tiles: no prefetch,
+   normal browser cache/Referer, visible attribution. See OSM tile usage policy. */
+(() => {
+  "use strict";
+  let map,
+    group,
+    locations = [],
+    results = window.archiveCases || [],
+    ready = false,
+    failed = false,
+    received = false;
+  const el = (id) => document.getElementById(id);
+  const text = (tag, value, cls) => {
+    const n = document.createElement(tag);
+    n.textContent = value || "";
+    if (cls) n.className = cls;
+    return n;
+  };
+  const css = (url) =>
+    new Promise((resolve, reject) => {
+      const n = document.createElement("link");
+      n.rel = "stylesheet";
+      n.href = url;
+      n.onload = resolve;
+      n.onerror = reject;
+      document.head.append(n);
+    });
+  const script = (url) =>
+    new Promise((resolve, reject) => {
+      const n = document.createElement("script");
+      n.src = url;
+      n.onload = resolve;
+      n.onerror = reject;
+      document.head.append(n);
+    });
+  const matched = () => {
+    const index = new Map(results.map((c) => [String(c.id), c]));
+    return locations
+      .filter(
+        (l) =>
+          index.has(String(l.id)) &&
+          Number.isFinite(l.lat) &&
+          Number.isFinite(l.lng) &&
+          Math.abs(l.lat) <= 90 &&
+          Math.abs(l.lng) <= 180,
+      )
+      .map((l) => ({ loc: l, c: index.get(String(l.id)) }));
+  };
+  const open = (c) => {
+    if (typeof window.archiveOpenCase === "function")
+      window.archiveOpenCase(c.id);
+  };
+  const safeUrl = (value) => {
+    try {
+      const u = new URL(value, location.href);
+      return ["http:", "https:"].includes(u.protocol) ? u.href : null;
+    } catch {
+      return null;
+    }
+  };
+  function sourceLink(label, url) {
+    const href = safeUrl(url);
+    if (!href) return null;
+    const a = text("a", label);
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    return a;
+  }
+  function preview(c, l) {
+    const n = text("div", "", "geo-preview");
+    n.append(text("span", c.category, "geo-category"), text("h3", c.title));
+    if (typeof window.archiveCaseImage === "function") {
+      const picture = window.archiveCaseImage(c);
+      if (picture && safeUrl(picture.url)) {
+        const figure = text("figure", "", "geo-photo");
+        const img = document.createElement("img");
+        img.src = safeUrl(picture.url);
+        img.alt = picture.alt || "";
+        img.loading = "lazy";
+        img.addEventListener("error", () => figure.remove(), { once: true });
+        figure.append(img);
+        if (picture.caption) {
+          const caption = text("figcaption", picture.caption);
+          const creditLink = sourceLink("Image source", picture.sourceUrl),
+            licenseLink = sourceLink("License", picture.licenseUrl);
+          if (creditLink)
+            caption.append(document.createTextNode(" · "), creditLink);
+          if (licenseLink)
+            caption.append(document.createTextNode(" · "), licenseLink);
+          figure.append(caption);
+        }
+        n.append(figure);
+      }
+    }
+    n.append(
+      text("p", l.place),
+      text("p", l.accuracy || "Approximate location", "geo-accuracy"),
+      text(
+        "p",
+        "Current finding: " +
+          (c.currentStatus || c.review?.status || "Not independently reviewed"),
+        "geo-finding",
+      ),
+      text(
+        "p",
+        "Historical show label: " + (c.status || "Not specified"),
+        "geo-accuracy",
+      ),
+    );
+    if (c.review)
+      n.append(
+        text(
+          "p",
+          `Finding as of ${c.review.statusAsOf} · checked ${c.review.checked}`,
+          "geo-accuracy",
+        ),
+      );
+    const links = text("div", "", "geo-sources");
+    const a = sourceLink("Location reference", l.sourceUrl),
+      b = sourceLink("Coordinate reference", l.coordinateSource);
+    if (a) links.append(a);
+    if (b) links.append(b);
+    n.append(links);
+    const button = text("button", "Open case file ↗");
+    button.type = "button";
+    button.onclick = () => open(c);
+    n.append(button);
+    return n;
+  }
+  function fit() {
+    if (!map || !group) return;
+    const bounds = group.getBounds();
+    if (bounds.isValid())
+      map.fitBounds(bounds, {
+        padding: [45, 45],
+        maxZoom: 9,
+        animate: !matchMedia("(prefers-reduced-motion: reduce)").matches,
+      });
+  }
+  function render() {
+    const items = matched(),
+      list = el("map-list");
+    if (!list) return;
+    list.replaceChildren();
+    items.forEach(({ c, loc }) => {
+      const b = text("button", "", "geo-list-case");
+      b.type = "button";
+      b.append(
+        text("strong", c.title),
+        text("span", `${loc.place} · ${loc.accuracy || "Approximate"}`),
+      );
+      b.onclick = () => open(c);
+      list.append(b);
+    });
+    if (!items.length)
+      list.append(
+        text("p", "No verified locations match the current archive filters."),
+      );
+    el("map-count").textContent =
+      `${items.length} mapped of ${results.length} matching cases`;
+    el("map-note").textContent =
+      `Only source-backed public locations are plotted. Pins may represent a town or region, not an exact incident address. ${results.length - items.length} matching cases have no verified coordinate in this edition. ${failed ? "The interactive map is unavailable; use the case list above." : "Search, category and status filters above also filter this map. Scroll the page normally; use +/− or pinch to zoom."}`;
+    if (!ready) return;
+    group.clearLayers();
+    items.forEach(({ c, loc }) => {
+      const finding = c.review?.status || "";
+      const tone =
+        !finding || finding === "Not independently verified"
+          ? "unreviewed"
+          : /solved|located/i.test(finding)
+            ? "solved"
+            : /court|pending/i.test(finding)
+              ? "pending"
+              : "open";
+      const icon = L.divIcon({
+        className: `geo-pin ${tone}`,
+        html: '<span aria-hidden="true"></span>',
+        iconSize: [44, 44],
+        iconAnchor: [22, 22],
+      });
+      const marker = L.marker([loc.lat, loc.lng], {
+        icon,
+        title: `${c.title} — ${loc.place}`,
+        alt: `${c.title}: ${loc.place}`,
+        keyboard: true,
+      });
+      marker.bindPopup(preview(c, loc), { maxWidth: 290, minWidth: 220 });
+      group.addLayer(marker);
+    });
+  }
+  window.addEventListener("case-results", (e) => {
+    received = true;
+    results = e.detail.cases || [];
+    render();
+  });
+  async function init() {
+    if (!el("case-map")) return;
+    el("case-map").setAttribute("role", "region");
+    el("case-map").setAttribute(
+      "aria-label",
+      "Geographic case map. Use the case list below for keyboard browsing.",
+    );
+    el("map-count").setAttribute("aria-live", "polite");
+    el("map-fit").onclick = fit;
+    el("map-reset").onclick = () => map && map.setView([39, -98], 4);
+    try {
+      const r = await fetch("locations.json");
+      if (!r.ok) throw Error("Locations unavailable");
+      const data = await r.json();
+      locations = Array.isArray(data) ? data : data.locations || [];
+      if (!received) results = window.archiveCases || results;
+      render();
+      await Promise.all([
+        css("https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"),
+        css(
+          "https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css",
+        ),
+        script("https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"),
+      ]);
+      await script(
+        "https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js",
+      );
+      map = L.map("case-map", {
+        scrollWheelZoom: false,
+        worldCopyJump: true,
+        minZoom: 2,
+        maxZoom: 18,
+      }).setView([39, -98], 4);
+      window.archiveMap = map;
+      const tile = L.tileLayer(
+        "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+        {
+          maxZoom: 19,
+          attribution:
+            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · <a href="https://www.openstreetmap.org/fixthemap">Report map issue</a>',
+        },
+      ).addTo(map);
+      let errors = 0;
+      tile.on("tileerror", () => {
+        if (++errors > 3)
+          el("map-note").textContent =
+            "Some map tiles could not load. Pins and the accessible case list remain available. No offline tiles are stored.";
+      });
+      group = L.markerClusterGroup({
+        maxClusterRadius: 45,
+        showCoverageOnHover: false,
+        spiderfyOnMaxZoom: true,
+        animate: !matchMedia("(prefers-reduced-motion: reduce)").matches,
+        iconCreateFunction: (cluster) =>
+          L.divIcon({
+            html: `<span>${cluster.getChildCount()}</span>`,
+            className: "geo-cluster",
+            iconSize: [44, 44],
+          }),
+      }).addTo(map);
+      L.control.scale({ imperial: true, metric: true }).addTo(map);
+      ready = true;
+      render();
+      // Start with detailed North American geography; Fit results includes overseas cases.
+      new ResizeObserver(() => map.invalidateSize()).observe(el("case-map"));
+    } catch (error) {
+      failed = true;
+      el("case-map").replaceChildren(
+        text(
+          "p",
+          "Map resources could not load. Browse the sourced locations in the list below.",
+          "geo-fallback",
+        ),
+      );
+      el("map-fit").disabled = true;
+      el("map-reset").disabled = true;
+      render();
+      el("map-list").closest("details").open = true;
+      console.warn("Case map fallback:", error.message);
+    }
+  }
+  init();
+})();

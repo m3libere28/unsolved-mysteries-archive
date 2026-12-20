@@ -1,0 +1,402 @@
+[
+  {
+    "id": "amy-bradley",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2026-12-20",
+    "statusSummary": "The FBI continues to publish a missing-person appeal and a reward of up to $100,000. The undated live listing was checked on this date; it does not resolve her whereabouts.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "FBI missing-person appeal remains published",
+        "text": "The FBI continues to publish a missing-person appeal and a reward of up to $100,000. The undated live listing was checked on this date; it does not resolve her whereabouts.",
+        "url": "https://www.fbi.gov/wanted/kidnap/amy-lynn-bradley",
+        "source": "FBI"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI — FBI missing-person appeal remains published",
+        "url": "https://www.fbi.gov/wanted/kidnap/amy-lynn-bradley"
+      }
+    ]
+  },
+  {
+    "id": "anthonette-cayedito",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2026-12-20",
+    "statusSummary": "The FBI still publishes a missing-person appeal for Anthonette Cayedito, with a reward of up to $25,000. This is a check of the live undated listing, not a new investigative announcement.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Live FBI missing-child appeal",
+        "text": "The FBI still publishes a missing-person appeal for Anthonette Cayedito, with a reward of up to $25,000. This is a check of the live undated listing, not a new investigative announcement.",
+        "url": "https://www.fbi.gov/wanted/kidnap/anthonette-christine-cayedito",
+        "source": "FBI"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI — Live FBI missing-child appeal",
+        "url": "https://www.fbi.gov/wanted/kidnap/anthonette-christine-cayedito"
+      }
+    ]
+  },
+  {
+    "id": "db-cooper",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2016-07-12",
+    "statusSummary": "The FBI announced in July 2016 that it redirected resources to other priorities. The case remains unidentified on its historical case page; this review does not establish a newly reopened investigation.",
+    "developments": [
+      {
+        "date": "2016-07-12",
+        "title": "Active-investigation resources redirected",
+        "text": "The FBI announced in July 2016 that it redirected resources to other priorities. The case remains unidentified on its historical case page; this review does not establish a newly reopened investigation.",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking",
+        "source": "FBI"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI — Active-investigation resources redirected",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking"
+      }
+    ],
+    "image": {
+      "url": "https://www.fbi.gov/image-repository/cooper-sketches.jpeg",
+      "credit": "FBI artist composite sketches; Federal Bureau of Investigation",
+      "sourceUrl": "https://www.fbi.gov/image-repository/cooper-sketches.jpeg/view",
+      "rights": "U.S. federal government work: official source identifies the renderings as FBI artist work; public domain in the United States under 17 USC 105. No endorsement implied.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:D.B._Cooper_Composite_Sketch_B.jpg"
+    }
+  },
+  {
+    "id": "bonnie-haim",
+    "checked": "2026-12-20",
+    "status": "Court proceedings",
+    "statusAsOf": "2023-05-02",
+    "statusSummary": "News4JAX reported that the 2019 murder conviction and life sentence were upheld in 2021, and that new counsel sought post-conviction relief in 2023. Later disposition was not verified in this review.",
+    "developments": [
+      {
+        "date": "2023-05-02",
+        "title": "Post-conviction relief motion reported",
+        "text": "News4JAX reported that the 2019 murder conviction and life sentence were upheld in 2021, and that new counsel sought post-conviction relief in 2023. Later disposition was not verified in this review.",
+        "url": "https://www.news4jax.com/news/local/2023/05/02/jacksonville-man-who-killed-wife-in-1993-again-appeals-conviction-now-claiming-ineffective-counsel/",
+        "source": "News4JAX / News Service of Florida"
+      }
+    ],
+    "sources": [
+      {
+        "title": "News4JAX / News Service of Florida — Post-conviction relief motion reported",
+        "url": "https://www.news4jax.com/news/local/2023/05/02/jacksonville-man-who-killed-wife-in-1993-again-appeals-conviction-now-claiming-ineffective-counsel/"
+      }
+    ]
+  },
+  {
+    "id": "kristin-smart",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2026-01-14",
+    "statusSummary": "The San Luis Obispo County District Attorney announced on January 14, 2026 that the California Supreme Court denied Paul Flores’s petition for review after his conviction was affirmed on appeal. This is a court-status finding, not a finding that every outstanding question is resolved.",
+    "developments": [
+      {
+        "date": "2025-10-24",
+        "title": "Conviction upheld on appeal",
+        "text": "A California appellate opinion filed October 24, 2025 addresses Paul Flores’s murder conviction. The conviction was upheld; this does not establish recovery of Kristin Smart’s remains.",
+        "url": "https://www.courthousenews.com/wp-content/uploads/2025/10/kristin-smart-killer-conviction-upheld-on-appeal.pdf",
+        "source": "California Court of Appeal opinion, hosted by Courthouse News"
+      },
+      {
+        "date": "2026-01-14",
+        "title": "State Supreme Court review denied",
+        "text": "The district attorney’s office announced denial of Flores’s petition for review following the October 2025 appellate affirmance.",
+        "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/january/paul-flores%E2%80%99-petition-for-review-of-his-conviction-denied-by-california-supreme-court",
+        "source": "San Luis Obispo County District Attorney"
+      }
+    ],
+    "sources": [
+      {
+        "title": "California Court of Appeal opinion, hosted by Courthouse News — Conviction upheld on appeal",
+        "url": "https://www.courthousenews.com/wp-content/uploads/2025/10/kristin-smart-killer-conviction-upheld-on-appeal.pdf"
+      },
+      {
+        "title": "District Attorney — January 2026 Supreme Court review decision",
+        "url": "https://www.slocounty.ca.gov/departments/district-attorney/latest-news/2026/january/paul-flores%E2%80%99-petition-for-review-of-his-conviction-denied-by-california-supreme-court"
+      }
+    ]
+  },
+  {
+    "id": "bobbie-jo-oberholzer-annette-kay-schnee",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2022-09-16",
+    "statusSummary": "A Park County release reports that a jury convicted Alan Phillips on all eight charges on September 15, 2022. This dated conviction update supersedes the original broadcast mystery; later proceedings were not independently reviewed here.",
+    "developments": [
+      {
+        "date": "2022-09-16",
+        "title": "Jury convicts Alan Phillips",
+        "text": "A Park County release reports that a jury convicted Alan Phillips on all eight charges on September 15, 2022. This dated conviction update supersedes the original broadcast mystery; later proceedings were not independently reviewed here.",
+        "url": "https://www.parkcountyco.gov/DocumentCenter/View/7916/Cold-Case-Conviction-Park-County?bidId=",
+        "source": "Park County / Colorado District Attorneys Council"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Park County / Colorado District Attorneys Council — Jury convicts Alan Phillips",
+        "url": "https://www.parkcountyco.gov/DocumentCenter/View/7916/Cold-Case-Conviction-Park-County?bidId="
+      }
+    ]
+  },
+  {
+    "id": "donald-eugene-webb",
+    "checked": "2026-12-20",
+    "status": "Person located",
+    "statusAsOf": "2017-07-13",
+    "statusSummary": "The FBI’s case update records that remains recovered July 13, 2017 were identified as Donald Eugene Webb. He is not described here as a fugitive still being sought.",
+    "developments": [
+      {
+        "date": "2017-07-13",
+        "title": "Fugitive’s remains identified",
+        "text": "The FBI’s case update records that remains recovered July 13, 2017 were identified as Donald Eugene Webb. He is not described here as a fugitive still being sought.",
+        "url": "https://www.fbi.gov/news/stories/new-information-in-donald-eugene-webb-case",
+        "source": "FBI"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI — Fugitive’s remains identified",
+        "url": "https://www.fbi.gov/news/stories/new-information-in-donald-eugene-webb-case"
+      }
+    ]
+  },
+  {
+    "id": "eric-rudolph",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2026-12-20",
+    "statusSummary": "The FBI’s live historical case page records Rudolph’s capture in 2003, guilty pleas to four bombings, and multiple life sentences without parole. Checked on this date; it is not a new court ruling.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "FBI history records guilty pleas and life sentences",
+        "text": "The FBI’s live historical case page records Rudolph’s capture in 2003, guilty pleas to four bombings, and multiple life sentences without parole. Checked on this date; it is not a new court ruling.",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/eric-rudolph",
+        "source": "FBI"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI — FBI history records guilty pleas and life sentences",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/eric-rudolph"
+      }
+    ]
+  },
+  {
+    "id": "anthrax-murder",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2010-02-19",
+    "statusSummary": "The FBI records that the Justice Department, FBI and Postal Inspection Service formally concluded the investigation in 2010. Authorities attributed the mailings to Bruce Ivins, who died before charges; no criminal conviction tested that attribution. Solved here denotes agency closure.",
+    "developments": [
+      {
+        "date": "2010-02-19",
+        "title": "Federal investigation formally concluded",
+        "text": "The FBI records that the Justice Department, FBI and Postal Inspection Service formally concluded the investigation in 2010. Authorities attributed the mailings to Bruce Ivins, who died before charges; no criminal conviction tested that attribution. Solved here denotes agency closure.",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/amerithrax-or-anthrax-investigation",
+        "source": "FBI"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI — Federal investigation formally concluded",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/amerithrax-or-anthrax-investigation"
+      }
+    ]
+  },
+  {
+    "id": "green-river-killings",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2012-07-01",
+    "statusSummary": "An FBI publication describes Gary Ridgway’s admitted killings; the FBI Seattle history records his 2003 guilty pleas and life sentence. This is a historical resolution review, not confirmation that every associated victim has been identified.",
+    "developments": [
+      {
+        "date": "2012-07-01",
+        "title": "FBI publication describes established case resolution",
+        "text": "An FBI publication describes Gary Ridgway’s admitted killings; the FBI Seattle history records his 2003 guilty pleas and life sentence. This is a historical resolution review, not confirmation that every associated victim has been identified.",
+        "url": "https://leb.fbi.gov/articles/featured-articles/looking-behind-the-mask-implications-for-interviewing-psychopaths",
+        "source": "FBI Law Enforcement Bulletin"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI Law Enforcement Bulletin — FBI publication describes established case resolution",
+        "url": "https://leb.fbi.gov/articles/featured-articles/looking-behind-the-mask-implications-for-interviewing-psychopaths"
+      },
+      {
+        "title": "FBI Seattle history — 2003 guilty pleas and life sentence",
+        "url": "https://www.fbi.gov/history/field-office-histories/seattle"
+      }
+    ]
+  },
+  {
+    "id": "jay-cook-and-tanya-van-cuylenborg",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2023-12-04",
+    "statusSummary": "The Washington Court of Appeals affirmed William Earl Talbott II’s convictions on remand, while directing correction of an erroneous firearm enhancement. This provides a later outcome than the show page’s account of the 2021 reversal.",
+    "developments": [
+      {
+        "date": "2023-12-04",
+        "title": "Court affirms murder convictions on remand",
+        "text": "The Washington Court of Appeals affirmed William Earl Talbott II’s convictions on remand, while directing correction of an erroneous firearm enhancement. This provides a later outcome than the show page’s account of the 2021 reversal.",
+        "url": "https://www.courts.wa.gov/opinions/pdf/803344.pdf",
+        "source": "Washington Court of Appeals"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Washington Court of Appeals — Court affirms murder convictions on remand",
+        "url": "https://www.courts.wa.gov/opinions/pdf/803344.pdf"
+      }
+    ]
+  },
+  {
+    "id": "lauria-bible-ashley-freeman",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2024-02-08",
+    "statusSummary": "An Oklahoma House release records Ronnie Busick’s release on May 19, 2023 following his accessory-to-murder conviction. It says the teenagers’ remains had not been recovered. Later recovery or court developments were not verified here.",
+    "developments": [
+      {
+        "date": "2024-02-08",
+        "title": "Official release describes conviction and unrecovered remains",
+        "text": "An Oklahoma House release records Ronnie Busick’s release on May 19, 2023 following his accessory-to-murder conviction. It says the teenagers’ remains had not been recovered. Later recovery or court developments were not verified here.",
+        "url": "https://www.okhouse.gov/posts/news-20240208_1",
+        "source": "Oklahoma House of Representatives"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Oklahoma House of Representatives — Official release describes conviction and unrecovered remains",
+        "url": "https://www.okhouse.gov/posts/news-20240208_1"
+      }
+    ]
+  },
+  {
+    "id": "no-ride-home",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2021-04-05",
+    "statusSummary": "The FBI announced that a federal forensic examination determined Alonzo Brooks’s death was homicide. Its live appeal still seeks information; the historical announcement does not identify a convicted perpetrator.",
+    "developments": [
+      {
+        "date": "2021-04-05",
+        "title": "New autopsy determines homicide",
+        "text": "The FBI announced that a federal forensic examination determined Alonzo Brooks’s death was homicide. Its live appeal still seeks information; the historical announcement does not identify a convicted perpetrator.",
+        "url": "https://www.fbi.gov/contact-us/field-offices/kansascity/news/press-releases/new-autopsy-determines-death-of-alonzo-brooks-was-a-homicide",
+        "source": "FBI"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI — New autopsy determines homicide",
+        "url": "https://www.fbi.gov/contact-us/field-offices/kansascity/news/press-releases/new-autopsy-determines-death-of-alonzo-brooks-was-a-homicide"
+      },
+      {
+        "title": "FBI live seeking-information appeal — Alonzo Brooks",
+        "url": "https://www.fbi.gov/wanted/seeking-info/alonzo-brooks"
+      }
+    ]
+  },
+  {
+    "id": "lisa-ziegert",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2019-09-25",
+    "statusSummary": "The Hampden District Attorney announced Gary Schara’s guilty plea to first-degree murder and life sentence. This dated official resolution replaces the original unsolved framing; later proceedings were not checked.",
+    "developments": [
+      {
+        "date": "2019-09-25",
+        "title": "First-degree murder guilty plea",
+        "text": "The Hampden District Attorney announced Gary Schara’s guilty plea to first-degree murder and life sentence. This dated official resolution replaces the original unsolved framing; later proceedings were not checked.",
+        "url": "https://hampdenda.com/gary-schara-pleads-guilty-to-first-degree-murder-in-the-homicide-of-lisa-ziegert/",
+        "source": "Hampden District Attorney"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Hampden District Attorney — First-degree murder guilty plea",
+        "url": "https://hampdenda.com/gary-schara-pleads-guilty-to-first-degree-murder-in-the-homicide-of-lisa-ziegert/"
+      }
+    ]
+  },
+  {
+    "id": "morgan-nick",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2024-10-01",
+    "statusSummary": "AP reported that police named the deceased Billy Jack Lincks as a suspect after testing hair from his former truck. Police said the investigation continued. A suspect designation is not a conviction, and Morgan’s whereabouts were unresolved in that report.",
+    "developments": [
+      {
+        "date": "2024-10-01",
+        "title": "Police identify suspect; search remains unresolved",
+        "text": "AP reported that police named the deceased Billy Jack Lincks as a suspect after testing hair from his former truck. Police said the investigation continued. A suspect designation is not a conviction, and Morgan’s whereabouts were unresolved in that report.",
+        "url": "https://apnews.com/article/4e8ac90eef21aab9d0665817f8000979",
+        "source": "Associated Press"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Associated Press — Police identify suspect; search remains unresolved",
+        "url": "https://apnews.com/article/4e8ac90eef21aab9d0665817f8000979"
+      }
+    ]
+  },
+  {
+    "id": "mia-zapata",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2021-05-24",
+    "statusSummary": "Rolling Stone reported that Washington corrections officials confirmed Jesus Mezquia died January 21, 2021. The article records his conviction and reinstated 36-year sentence. This is a dated resolution update, not a new present-day custody claim.",
+    "developments": [
+      {
+        "date": "2021-05-24",
+        "title": "Convicted killer’s death confirmed",
+        "text": "Rolling Stone reported that Washington corrections officials confirmed Jesus Mezquia died January 21, 2021. The article records his conviction and reinstated 36-year sentence. This is a dated resolution update, not a new present-day custody claim.",
+        "url": "https://au.rollingstone.com/music/music-features/mia-zapata-murderer-dead-26049/",
+        "source": "Rolling Stone"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Rolling Stone — Convicted killer’s death confirmed",
+        "url": "https://au.rollingstone.com/music/music-features/mia-zapata-murderer-dead-26049/"
+      }
+    ]
+  },
+  {
+    "id": "alie-berrelez",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2011-09-13",
+    "statusSummary": "ABC News reported that Englewood police identified a deceased suspect through DNA and closed the investigation. The suspect died before prosecution, so this is a police resolution rather than a criminal conviction.",
+    "developments": [
+      {
+        "date": "2011-09-13",
+        "title": "Police close case after DNA identification",
+        "text": "ABC News reported that Englewood police identified a deceased suspect through DNA and closed the investigation. The suspect died before prosecution, so this is a police resolution rather than a criminal conviction.",
+        "url": "https://abcnews.com/US/cold-case-year-murdered-1993-solved-dna/story?id=14510785",
+        "source": "ABC News"
+      }
+    ],
+    "sources": [
+      {
+        "title": "ABC News — Police close case after DNA identification",
+        "url": "https://abcnews.com/US/cold-case-year-murdered-1993-solved-dna/story?id=14510785"
+      }
+    ]
+  }
+]

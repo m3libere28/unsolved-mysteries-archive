@@ -123,7 +123,7 @@ nav button:hover {
   position: absolute;
   inset: 0;
   z-index: -3;
-  background-image: url("assets/robert-stack-hero.webp");
+  background-image: url("assets/robert-stack-hero-v2.webp");
   background-size: cover;
   background-position: center 38%;
   width: 100%;
@@ -1299,4 +1299,553 @@ dialog a {
     font-size: 10px;
   }
 }
-select{min-height:44px}
+select {
+  min-height: 44px;
+}
+/* Tactile archive folders: the flap hinges along its upper edge. */
+.card.folder {
+  background: transparent;
+  border: 0;
+  overflow: visible;
+  padding-top: 24px;
+  perspective: 1200px;
+  box-shadow: none;
+  isolation: isolate;
+  min-height: 365px;
+  color: #332519;
+}
+.card.folder:before,
+.card.folder:after {
+  content: "";
+  position: absolute;
+  inset: 33px 4px -3px;
+  background: #a77c43;
+  border: 1px solid #73542e;
+  z-index: -1;
+  box-shadow: 0 10px 24px #0005;
+  border-radius: 3px;
+}
+.card.folder:after {
+  inset: 40px 10px 4px;
+  background: #eadbc0;
+  transform: rotate(-1deg);
+  box-shadow: none;
+}
+.card.folder:hover {
+  transform: translateY(-4px);
+  border: 0;
+  box-shadow: none;
+}
+.folder-tab {
+  position: absolute;
+  top: 3px;
+  left: 0;
+  max-width: 85%;
+  height: 28px;
+  padding: 8px 19px;
+  background: #b98f54;
+  border: 1px solid #6f512e;
+  border-bottom: 0;
+  border-radius: 7px 9px 0 0;
+  font:
+    600 9px "DM Sans",
+    sans-serif;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.folder-cover {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  width: 100%;
+  padding: 22px;
+  background: linear-gradient(120deg, #d0aa70, #bc9159 50%, #c9a16a);
+  border: 1px solid #795b36;
+  border-radius: 2px;
+  box-shadow:
+    inset 0 1px #f4d7a47a,
+    inset 0 -7px 0 #805d2520,
+    0 6px 12px #0004;
+  transform-origin: top center;
+  transition:
+    transform 0.35s ease,
+    filter 0.25s;
+  backface-visibility: hidden;
+  min-height: 330px;
+}
+.folder-cover:after {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  pointer-events: none;
+  border: 1px solid #67451c25;
+  border-top: 0;
+}
+.folder-stamp {
+  display: inline-block;
+  color: #74352a;
+  border: 2px solid currentColor;
+  padding: 5px 9px;
+  font:
+    700 10px "DM Sans",
+    sans-serif;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transform: rotate(-3deg);
+  max-width: 100%;
+  line-height: 1.5;
+}
+.folder-stamp.resolved,
+.folder-stamp[data-tone="solved"] {
+  color: #35513d;
+}
+.folder-title {
+  font:
+    400 29px/1.08 "Libre Caslon Display",
+    Georgia,
+    serif;
+  color: #302419;
+  display: block;
+  margin: 18px 0 15px;
+  letter-spacing: -0.3px;
+}
+.folder-preview {
+  display: block;
+  width: 100%;
+  height: 130px;
+  overflow: hidden;
+  background: #5e6256;
+  border: 5px solid #e8dcc5;
+  box-shadow: 0 2px 6px #39290e44;
+  transform: rotate(-1deg);
+  margin: 0 0 20px;
+}
+.folder-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(0.25) saturate(0.6);
+}
+.folder-meta {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  border-top: 1px solid #65472455;
+  padding-top: 12px;
+  font:
+    10px/1.6 "DM Sans",
+    sans-serif;
+  color: #443221;
+  letter-spacing: 0.3px;
+}
+.card.folder.opening {
+  transform: none;
+  z-index: 5;
+  pointer-events: none;
+}
+.card.folder.opening .folder-cover {
+  transform: rotateX(85deg);
+  filter: brightness(0.7);
+}
+.card.folder:focus-visible {
+  outline: 3px solid #f5d6a5;
+  outline-offset: 7px;
+}
+#detail {
+  background: #e8dfcb;
+  color: #302c25;
+  border: 1px solid #af9c78;
+  box-shadow: 0 25px 100px #000b;
+  padding: 38px;
+  max-width: 850px;
+}
+#detail::backdrop {
+  background: #02070ded;
+}
+#detail #close {
+  background: #dfd3ba;
+  color: #342e24;
+  border-color: #a29378;
+  min-width: 44px;
+  min-height: 44px;
+}
+#detail .eyebrow {
+  color: #655943;
+}
+#detail h2,
+#detail h3,
+#detail h4 {
+  color: #302c25;
+}
+#detail p,
+#detail li {
+  color: #514a3e;
+}
+#detail a {
+  color: #71432b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#detail h2 {
+  padding-right: 40px;
+}
+#detail .case-note,
+#detail .review-note {
+  background: #9e783915;
+  border-left: 3px solid #9c7139;
+  padding: 14px 18px;
+  font-size: 12px;
+  color: #51452f;
+}
+.file-heading {
+  border-bottom: 1px solid #ab9a794f;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+.file-photo {
+  margin: 0 0 28px;
+  background: #f8f2e5;
+  padding: 10px;
+  box-shadow: 0 3px 8px #392d1920;
+  border: 1px solid #c5b99d;
+}
+.file-photo img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.8);
+}
+.file-photo figcaption {
+  font-size: 10px;
+  line-height: 1.7;
+  color: #665d4d;
+  padding: 9px 3px 1px;
+}
+.status-panel {
+  border: 1px solid #ab8b67;
+  border-left: 5px solid #8e4d35;
+  background: #f2e9d7;
+  padding: 23px;
+  margin: 25px 0;
+}
+.status-panel[data-tone="solved"] {
+  border-left-color: #3e6650;
+  background: #e2e8d8;
+}
+.status-panel[data-tone="pending"] {
+  border-left-color: #9c762b;
+  background: #eee3c4;
+}
+.status-panel[data-tone="unreviewed"] {
+  border-left-color: #767263;
+  background: #e1dfd5;
+}
+.status-kicker {
+  font-size: 9px !important;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin: 0 0 8px !important;
+  color: #6b563b !important;
+}
+#detail .status-title {
+  font:
+    600 26px/1.2 "Barlow Condensed",
+    Arial,
+    sans-serif;
+  letter-spacing: 0.3px;
+  margin: 0 0 12px;
+  color: #493b2b;
+}
+.status-summary {
+  font-size: 13px !important;
+  line-height: 1.85;
+}
+.status-dates {
+  font-size: 10px !important;
+  border-top: 1px solid #a7987844;
+  padding-top: 12px;
+  margin-bottom: 0;
+  line-height: 1.8;
+}
+.official-status {
+  display: inline-block;
+  border: 1px solid #9d8b6a;
+  padding: 6px 9px;
+  font-size: 10px;
+  color: #65563d;
+  margin-bottom: 12px;
+}
+.developments {
+  margin: 25px 0;
+  padding-left: 22px;
+  border-left: 1px solid #ad9c7d;
+}
+.development {
+  position: relative;
+  padding: 0 0 25px 6px;
+}
+.development:before {
+  content: "";
+  position: absolute;
+  left: -28px;
+  top: 5px;
+  width: 9px;
+  height: 9px;
+  background: #8b5a3b;
+  border: 2px solid #e8dfcb;
+  border-radius: 50%;
+}
+.development time {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  color: #7a6244;
+}
+.development h4 {
+  font:
+    400 24px "Libre Caslon Display",
+    Georgia,
+    serif;
+  margin: 7px 0 9px;
+}
+.development p {
+  margin: 0 0 8px;
+}
+.development a {
+  font-size: 11px;
+}
+#detail .sources {
+  border-top: 1px solid #ab9a7955;
+  padding-top: 18px;
+}
+@media (max-width: 1000px) {
+  .folder-cover {
+    padding: 18px;
+  }
+  .folder-title {
+    font-size: 27px;
+  }
+  .folder-preview {
+    height: 115px;
+  }
+  .card.folder {
+    min-height: 345px;
+  }
+}
+@media (max-width: 760px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .folder-stamp {
+    font-size: 8px;
+    padding: 5px 6px;
+    letter-spacing: 1px;
+  }
+  .folder-meta {
+    font-size: 9px;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 520px) {
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .folder-cover {
+    padding: 23px;
+    min-height: 370px;
+  }
+  .folder-title {
+    font-size: 34px;
+  }
+  .folder-preview {
+    height: 155px;
+  }
+  .folder-stamp {
+    font-size: 10px;
+    padding: 6px 9px;
+  }
+  .folder-meta {
+    font-size: 10px;
+  }
+  .folder-tab {
+    font-size: 9px;
+  }
+  .card.folder {
+    min-height: 395px;
+  }
+  #detail {
+    padding: 22px;
+  }
+  .file-heading {
+    padding-bottom: 12px;
+  }
+  .status-panel {
+    padding: 18px;
+  }
+  .file-photo img {
+    max-height: 220px;
+  }
+  .status-title {
+    font-size: 25px;
+  }
+  .developments {
+    padding-left: 17px;
+  }
+  .development:before {
+    left: -23px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card.folder.opening .folder-cover {
+    transform: none;
+    filter: none;
+  }
+}
+.research-progress {
+  padding: 21px 24px;
+  background: #14212c;
+  border-left: 3px solid #b19566;
+  margin: 20px 0 24px;
+  color: #b9c9d3;
+  line-height: 1.9;
+  font-size: 12px;
+}
+.research-progress > p {
+  margin: 6px 0;
+}
+.selects {
+  flex-wrap: wrap;
+}
+.selects label {
+  min-width: 145px;
+}
+.folder-preview {
+  position: relative;
+}
+.folder-preview small {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #14202be6;
+  color: #e3ddcf;
+  padding: 5px 8px;
+  font-size: 8px;
+  letter-spacing: 1px;
+  text-align: left;
+}
+.folder-open-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-top: 12px;
+  display: block;
+}
+.source-photo-link {
+  border: 1px solid #bdab85;
+  padding: 14px 17px;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.source-photo-link span {
+  display: block;
+  font-size: 10px;
+  color: #6b6253;
+  margin-top: 7px;
+}
+.file-evidence summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 13px 0;
+  color: #6a4e2d;
+  font-weight: 600;
+}
+.file-photo img {
+  object-fit: contain;
+  background: #d8d1c1;
+}
+.music-dialog {
+  background: #101f2a;
+  color: #e2e8eb;
+  border: 1px solid #526876;
+  padding: 35px;
+  width: min(850px, 93vw);
+  max-height: 88vh;
+}
+.music-dialog::backdrop {
+  background: #02070be8;
+}
+.music-dialog h2 {
+  font-size: 42px;
+  margin: 17px 0;
+}
+.music-dialog p {
+  color: #afc0cd;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.music-close {
+  float: right;
+  min-width: 44px;
+  min-height: 44px;
+  background: #1a303e;
+  border: 1px solid #6c8493;
+  color: white;
+}
+.music-dialog iframe {
+  display: block;
+  width: 100%;
+  height: 240px;
+  border: 0;
+  background: #0b1520;
+}
+.music-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+.music-actions button {
+  min-height: 44px;
+  padding: 12px 20px;
+  background: #983d36;
+  border: 1px solid #bd7469;
+  color: white;
+}
+.music-dialog a {
+  color: #e0c599;
+  text-decoration: underline;
+}
+.music-credit {
+  font-size: 10px !important;
+}
+@media (max-width: 760px) {
+  .selects label {
+    min-width: 130px;
+    flex: 1;
+  }
+  .music-dialog {
+    padding: 22px;
+  }
+  .music-dialog h2 {
+    font-size: 33px;
+  }
+  .research-progress {
+    padding: 17px;
+    font-size: 11px;
+  }
+}
+nav button {
+  min-height: 44px;
+}

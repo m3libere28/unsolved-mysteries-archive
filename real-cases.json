@@ -109,5 +109,36 @@
       }
     ],
     "reviewed": "2026-12-20"
+  },
+  {
+    "id": "05",
+    "title": "Oliver Munson",
+    "category": "Missing persons",
+    "place": "Baltimore area, Maryland",
+    "year": "1984",
+    "status": "Unresolved",
+    "art": "",
+    "x": 78,
+    "y": 42,
+    "summary": "A Maryland teacher vanished before scheduled testimony. The source accounts contain differing dates.",
+    "intro": "Oliver Munson disappeared in Maryland in February 1984. The official series account and the Charley Project describe his absence from work and the later discovery of his vehicle.",
+    "timeline": [
+      "February 1984 — Munson disappears before scheduled court testimony.",
+      "Later that month — His vehicle is found nearby.",
+      "2013 — The Charley Project last updates its account."
+    ],
+    "evidence": "The series account gives February 16 as the disappearance date; the Charley Project lists February 13. This archive flags that discrepancy rather than silently choosing one.",
+    "theories": "These historical accounts do not establish his present whereabouts. No new investigative conclusion is asserted here.",
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — Oliver Munson",
+        "url": "https://unsolved.com/gallery/oliver-munson/"
+      },
+      {
+        "title": "The Charley Project — Oliver Wendell Munson (last updated 2013)",
+        "url": "https://charleyproject.org/case/oliver-wendell-munson"
+      }
+    ],
+    "reviewed": "2026-12-20"
   }
 ]

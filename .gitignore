@@ -4,3 +4,11 @@ mobile.png
 design-*.png
 mobile-hero.png
 __pycache__/
+
+assets/references/
+
+*-desktop.png
+*-mobile.png
+map-*.png
+folder-*.png
+source-image-audit.json

@@ -1,0 +1,13 @@
+{
+  "catalog": 411,
+  "sourceReviewed": 46,
+  "awaitingReview": 365,
+  "independentlyUnconfirmedAfterReview": 7,
+  "methodology": [
+    "Official gallery labels are kept separate from independent findings.",
+    "Each independent finding records source date and date checked. Historical findings do not certify present-day status.",
+    "Live undated notices record check date and disclose they are not new announcements.",
+    "No update found does not mean unresolved. Unreviewed cases retain no inferred current status.",
+    "Research prioritizes source-supported changed statuses, active official notices and later court developments; all remaining catalog entries stay in the review queue."
+  ]
+}

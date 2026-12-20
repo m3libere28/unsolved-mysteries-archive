@@ -11,6 +11,9 @@ const esc = (value) =>
 let cases = [],
   featured = [],
   coverage = {},
+  reviews = [],
+  caseImages = [],
+  caseLocations = [],
   category = "All cases",
   page = 1,
   filtered = [];
@@ -39,14 +42,21 @@ const safeUrl = (url) => {
 async function init() {
   try {
     const responses = await Promise.all(
-      ["catalog.json", "real-cases.json", "coverage.json"].map((url) =>
-        fetch(url).then((r) => {
+      [
+        "catalog.json",
+        "real-cases.json",
+        "coverage.json",
+        "current-reviews.json",
+        "case-images.json",
+        "locations.json",
+      ].map((url) =>
+        fetch(url, { cache: "no-cache" }).then((r) => {
           if (!r.ok) throw Error("Catalog unavailable");
           return r.json();
         }),
       ),
     );
-    [cases, featured, coverage] = responses;
+    [cases, featured, coverage, reviews, caseImages, caseLocations] = responses;
     cases = cases.map((c) => {
       const detail = featured.find((f) =>
         f.sources.some((s) => s.url === c.url),
@@ -54,7 +64,15 @@ async function init() {
       return {
         ...c,
         detail,
-        location: detail?.place || c.location || "",
+        review: reviews.find((r) => r.id === c.id),
+        location:
+          caseLocations.find((l) => l.id === c.id)?.place ||
+          detail?.place ||
+          c.location ||
+          "",
+        currentStatus:
+          reviews.find((r) => r.id === c.id)?.status ||
+          "Not independently reviewed",
         category:
           detail?.category === "Solved cases"
             ? c.category
@@ -95,11 +113,18 @@ async function init() {
         $("#status-filter").append(option);
       });
     $("#coverage-note").textContent =
-      `${cases.length} case pages indexed from the official public gallery. This is coverage of that online catalog, not a verified list of every segment ever broadcast. Four files include expanded research. Other files provide source metadata and a direct link to the original case. Historical labels may not reflect current investigations.`;
+      `${cases.length} case pages indexed from the official public gallery. This is coverage of that online catalog, not a verified list of every segment ever broadcast. ${featured.length} files include expanded research. Other files provide source metadata and a direct link to the original case. Historical labels may not reflect current investigations.`;
     $("#catalog-total").textContent = cases.length;
+    $("#review-total").textContent = reviews.length;
+    $("#mapped-total").textContent = caseLocations.length;
+    $("#review-progress").textContent =
+      `${reviews.length} of ${cases.length} files independently source-reviewed · ${cases.length - reviews.length} awaiting review. Status findings are dated; absence of an update never means a case is unresolved.`;
     readDiscoveryState();
     render();
-    renderMarkers();
+    window.archiveCases = cases;
+    window.archiveOpenCase = openCase;
+    window.archiveCaseImage = caseImage;
+    window.dispatchEvent(new CustomEvent("archive-ready"));
     const initial = new URLSearchParams(location.search).get("case");
     if (initial && cases.some((c) => String(c.id) === initial))
       openCase(initial);
@@ -117,31 +142,43 @@ function render() {
       .toLowerCase()
       .split(/\s+/)
       .filter(Boolean),
-    status = $("#status-filter").value;
+    status = $("#status-filter").value,
+    reviewFilter = $("#review-filter").value;
   filtered = cases.filter(
     (c) =>
       (category === "All cases" || c.category === category) &&
+      matchesReview(c, reviewFilter) &&
       (status === "all" || (c.status || "Not recorded") === status) &&
       q.every((term) =>
-        `${c.title} ${c.summary || ""} ${c.location || ""} ${c.category} ${statusLabel(c)}`
+        `${c.title} ${c.summary || ""} ${c.location || ""} ${c.category} ${statusLabel(c)} ${c.review?.status || ""} ${(c.review?.developments || []).map((d) => d.title + " " + d.text).join(" ")}`
           .toLowerCase()
           .includes(term),
       ),
   );
   const sort = $("#sort-filter").value;
   filtered.sort((a, b) =>
-    sort === "za"
-      ? b.title.localeCompare(a.title)
-      : sort === "az"
-        ? a.title.localeCompare(b.title)
-        : Number(!!b.detail) - Number(!!a.detail) ||
-          a.title.localeCompare(b.title),
+    sort === "updates"
+      ? latestUpdate(b).localeCompare(latestUpdate(a)) ||
+        a.title.localeCompare(b.title)
+      : sort === "za"
+        ? b.title.localeCompare(a.title)
+        : sort === "az"
+          ? a.title.localeCompare(b.title)
+          : Number(!!b.review) - Number(!!a.review) ||
+            Number(!!b.detail) - Number(!!a.detail) ||
+            Number(caseImages.some((image) => image.id === b.id)) -
+              Number(caseImages.some((image) => image.id === a.id)) ||
+            a.title.localeCompare(b.title),
+  );
+  window.dispatchEvent(
+    new CustomEvent("case-results", { detail: { cases: filtered } }),
   );
   const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
   page = Math.min(page, pages);
   const start = (page - 1) * pageSize;
   writeDiscoveryState();
   const activeFilters =
+    Number(reviewFilter !== "all") +
     Number(category !== "All cases") +
     Number(status !== "all") +
     Number(sort !== "featured");
@@ -159,12 +196,12 @@ function render() {
     .slice(start, start + pageSize)
     .map(
       (c) =>
-        `<button class="card" data-id="${esc(c.id)}" aria-label="Open case: ${esc(c.title)}"><div class="art"><img src="assets/${imageFor(c)}.webp" alt="" loading="lazy" width="768" height="512"><span class="art-label">${c.detail ? "EXPANDED CASE FILE" : "OFFICIAL CATALOG"} / ${esc(c.id)}</span></div><div class="card-body"><div class="meta"><span>${esc(c.category)}</span><span class="status ${resolved(c) ? "resolved" : ""}">● ${esc(statusLabel(c))}</span></div><h3>${esc(c.title)}</h3><p>${esc(c.detail?.summary || c.summary || "Explore the original case record in the official series archive.")}</p><div class="card-bottom"><span>${esc(c.location || "Location not indexed")}${c.detail ? " / " + esc(c.detail.year) : ""}</span><span>OPEN FILE ↗</span></div></div></button>`,
+        `<button class="card folder" data-id="${esc(c.id)}" aria-label="Open folder: ${esc(c.title)}. ${esc(c.review?.status || "Current status not independently reviewed")}" aria-haspopup="dialog"><span class="folder-tab">${esc(c.category)}</span><span class="folder-cover"><span class="folder-stamp" data-tone="${reviewTone(c.review)}">${esc(c.review ? c.review.status : "CURRENT STATUS NOT REVIEWED")}</span><span class="folder-title">${esc(c.title)}</span><span class="folder-preview"><img data-case-id="${esc(c.id)}" src="${esc(caseImage(c).url)}" alt="" loading="lazy" width="768" height="512"><small>${esc(caseImage(c).kind)}</small></span><span class="folder-meta"><span>FILE / ${esc(c.id)}</span><span>${esc(c.review ? "SOURCE CHECKED " + c.review.checked : "SERIES LABEL: " + statusLabel(c))}</span></span><span class="folder-open-label">OPEN CASE FILE ↗</span></span></button>`,
     )
     .join("");
   document
     .querySelectorAll(".card")
-    .forEach((b) => (b.onclick = () => openCase(b.dataset.id)));
+    .forEach((b) => (b.onclick = () => openFolder(b)));
   $("#pagination").innerHTML = filtered.length
     ? `<button id="previous" ${page === 1 ? "disabled" : ""}>← Previous</button><span>Page ${page} of ${pages}</span><button id="next" ${page === pages ? "disabled" : ""}>Next →</button>`
     : "";
@@ -195,8 +232,31 @@ function openCase(id, recordHistory = true) {
     history.pushState(null, "", url);
   }
   const d = c.detail;
+  const r = c.review,
+    picture = caseImage(c);
+  const sources = [
+    ...(d?.sources || [
+      { title: "Official Unsolved Mysteries series record", url: c.url },
+    ]),
+    ...(r?.sources || []),
+  ];
   $("#detail-body").innerHTML =
-    `<p class="eyebrow">${esc(c.category)} / ${esc(statusLabel(c))}</p><h2 id="case-title">${esc(c.title)}</h2><figure class="detail-art"><img src="assets/${imageFor(c)}.webp" alt=""><figcaption>Original AI category illustration · Not a photograph of this case</figcaption></figure><p class="case-note">${d ? "Expanded source-based case file" : "Catalog entry · Short official metadata; full narrative available at the source"}. Status is a historical series-archive label, not live police confirmation. ${d ? "Reviewed " + esc(d.reviewed) + "." : ""}</p>${d ? `<p>${esc(d.intro)}</p><h3>Timeline</h3><ol>${d.timeline.map((t) => `<li>${esc(t)}</li>`).join("")}</ol><h3>What the record shows</h3><p>${esc(d.evidence)}</p><h3>What remains uncertain</h3><p>${esc(d.theories)}</p>` : `<p>${esc(c.summary || "This case is included in the official Unsolved Mysteries public gallery.")}</p><p>We have indexed this case for discovery. Its complete narrative has not been independently summarized here. Read the original record for the series account, updates and context.</p>`}<h3>Sources & further reading</h3><ul class="sources">${(d?.sources || [{ title: "Official Unsolved Mysteries case record", url: c.url }]).map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a></li>`).join("")}</ul><div class="detail-actions"><button id="copy-case">Copy case link</button><button id="related-case">Explore another ${esc(c.category.toLowerCase())} case →</button></div><p class="eyebrow">${esc(c.location || "LOCATION NOT INDEXED")}</p>`;
+    `<article class="case-file"><div class="file-heading"><p class="eyebrow">CASE FILE / ${esc(c.id)} · ${esc(c.category)}</p><h2 id="case-title">${esc(c.title)}</h2></div><section class="status-panel" data-tone="${reviewTone(r)}" aria-label="Current status review"><p class="status-kicker">CURRENT STATUS REVIEW</p><h3 class="status-title">${esc(r?.status || "Awaiting independent review")}</h3><p class="status-summary">${esc(r?.statusSummary || "This file has not yet been checked against independent current sources. The historical show label below does not establish its present investigative status.")}</p><p class="status-dates">${r ? "SOURCE FINDING AS OF " + esc(r.statusAsOf) + " · CHECKED " + esc(r.checked) : "NOT YET SOURCE-REVIEWED"}</p></section><p class="official-status">Historical series label: <strong>${esc(statusLabel(c))}</strong> · Imported ${esc(c.reviewed || "2026-12-20")}. This is separate from the independent finding above.</p><figure class="file-photo"><img data-case-id="${esc(c.id)}" src="${esc(picture.url)}" alt="${esc(picture.alt)}"><figcaption>${esc(picture.caption)}${picture.sourceUrl ? ' · <a href="' + esc(safeUrl(picture.sourceUrl)) + '" target="_blank" rel="noopener noreferrer">Image source ↗</a>' : ""}${picture.licenseUrl ? ' · <a href="' + esc(safeUrl(picture.licenseUrl)) + '" target="_blank" rel="noopener noreferrer">License ↗</a>' : ""}</figcaption></figure><p class="source-photo-link">${c.imageUrl ? `<a href="${esc(safeUrl(c.imageUrl))}" target="_blank" rel="noopener noreferrer">Open actual case image at its original source ↗</a><br>` : ""}<a href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer">View original photographs and case record ↗</a><span>Third-party source photos remain with their rights holders; no general reuse license is assumed.</span></p><h3>Case synopsis</h3><p>${esc(d?.intro || c.summary || "See the original series account for the available case narrative.")}</p>${!d ? '<p class="review-note">Short catalog synopsis from the official series archive; the full narrative has not been independently summarized here.</p>' : ""}<section class="developments"><h3>Developments since the original story</h3>${
+      r?.developments?.length
+        ? r.developments
+            .slice()
+            .sort((a, b) => b.date.localeCompare(a.date))
+            .map(
+              (update) =>
+                `<article class="development"><time>${esc(update.date)}</time><h4>${esc(update.title)}</h4><p>${esc(update.text)}</p><a href="${esc(safeUrl(update.url))}" target="_blank" rel="noopener noreferrer">${esc(update.source)} ↗</a></article>`,
+            )
+            .join("")
+        : '<p class="review-note">' +
+          (r
+            ? "No separately verified later development is recorded in this review. This does not establish that no developments occurred."
+            : "Later developments have not yet been independently reviewed for this file. No current status should be inferred.") +
+          "</p>"
+    }</section>${d ? `<details class="file-evidence"><summary>Original timeline & evidence notes</summary><ol>${d.timeline.map((t) => "<li>" + esc(t) + "</li>").join("")}</ol><h3>What the record shows</h3><p>${esc(d.evidence)}</p><h3>Limits of the original account</h3><p>${esc(d.theories)}</p></details>` : ""}<h3>Sources & further reading</h3><ul class="sources">${sources.map((source) => '<li><a href="' + esc(safeUrl(source.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(source.title) + " ↗</a></li>").join("")}</ul><div class="detail-actions"><button id="copy-case">Copy case link</button><button id="related-case">Explore another ${esc(c.category.toLowerCase())} file →</button></div><p class="eyebrow">${esc(c.location || "LOCATION NOT INDEXED")}</p></article>`;
   $("#copy-case").onclick = async () => {
     const url = new URL(location.href);
     url.searchParams.set("case", c.id);
@@ -238,20 +298,6 @@ dialog.addEventListener("click", (e) => {
       dialog.close();
   }
 });
-function renderMarkers() {
-  featured.forEach((f) => {
-    const c = cases.find((c) => c.detail === f);
-    if (!c) return;
-    const b = document.createElement("button");
-    b.className = "pin" + (resolved(c) ? " resolved" : "");
-    b.style.left = f.x + "%";
-    b.style.top = f.y + "%";
-    b.textContent = f.id;
-    b.setAttribute("aria-label", `Open ${f.title}`);
-    b.onclick = () => openCase(c.id);
-    $("#markers").append(b);
-  });
-}
 function readDiscoveryState() {
   const p = new URLSearchParams(location.search);
   $("#search").value = p.get("q") || "";
@@ -260,6 +306,7 @@ function readDiscoveryState() {
     : "All cases";
   for (const [selector, key, fallback] of [
     ["#status-filter", "status", "all"],
+    ["#review-filter", "review", "all"],
     ["#sort-filter", "sort", "featured"],
   ]) {
     const control = $(selector);
@@ -281,6 +328,8 @@ function writeDiscoveryState() {
         $("#status-filter").value === "all" ? "" : $("#status-filter").value,
       sort:
         $("#sort-filter").value === "featured" ? "" : $("#sort-filter").value,
+      review:
+        $("#review-filter").value === "all" ? "" : $("#review-filter").value,
       page: page === 1 ? "" : String(page),
     };
     for (const [key, value] of Object.entries(values)) {
@@ -308,7 +357,7 @@ $("#search").addEventListener("input", () => {
   page = 1;
   render();
 });
-["#status-filter", "#sort-filter"].forEach((s) =>
+["#status-filter", "#sort-filter", "#review-filter"].forEach((s) =>
   $(s).addEventListener("change", () => {
     page = 1;
     render();
@@ -319,6 +368,7 @@ $("#reset").onclick = () => {
   page = 1;
   $("#search").value = "";
   $("#status-filter").value = "all";
+  $("#review-filter").value = "all";
   $("#sort-filter").value = "featured";
   render();
 };
@@ -334,4 +384,107 @@ $("#copy-search").onclick = async () => {
     $("#copy-search").textContent = "Copy this page URL to share";
   }
 };
+let openingTimer;
+function openFolder(button) {
+  clearTimeout(openingTimer);
+  document.querySelectorAll(".folder.opening").forEach((el) => {
+    el.classList.remove("opening");
+    el.removeAttribute("aria-busy");
+  });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    openCase(button.dataset.id);
+    return;
+  }
+  button.classList.add("opening");
+  button.setAttribute("aria-busy", "true");
+  openingTimer = setTimeout(() => {
+    if (button.isConnected) openCase(button.dataset.id);
+    button.classList.remove("opening");
+    button.removeAttribute("aria-busy");
+  }, 350);
+}
+function reviewTone(r) {
+  return !r || r.status === "Not independently verified"
+    ? "unreviewed"
+    : /solved|located/i.test(r.status)
+      ? "solved"
+      : /court|pending/i.test(r.status)
+        ? "pending"
+        : "open";
+}
+function matchesReview(c, f) {
+  if (f === "all") return true;
+  if (f === "reviewed") return !!c.review;
+  if (f === "unreviewed") return !c.review;
+  if (f === "developments") return !!c.review?.developments?.length;
+  return reviewTone(c.review) === f;
+}
+function latestUpdate(c) {
+  return (
+    (c.review?.developments || [])
+      .map((d) => d.date)
+      .sort()
+      .at(-1) || ""
+  );
+}
+const failedImages = new Set();
+function indexArtwork(c) {
+  return {
+    url: "assets/case-index/" + c.id + ".svg",
+    alt: "Original typographic case index for " + c.title,
+    caption:
+      "Original case-specific index artwork · Not a case photograph or evidence",
+    kind: "CASE INDEX ARTWORK",
+  };
+}
+function caseImage(c) {
+  const image =
+    c.review?.image || caseImages.find((image) => image.id === c.id);
+  if (!image || failedImages.has(c.id)) return indexArtwork(c);
+  return {
+    url: safeUrl(image.url),
+    alt: image.alt || c.title,
+    caption:
+      (image.kind || "Authentic archival case image") +
+      " · " +
+      image.credit +
+      " · " +
+      image.rights,
+    sourceUrl: image.sourceUrl,
+    licenseUrl: image.licenseUrl,
+    kind: image.kind || "Authentic archival image",
+  };
+}
+document.addEventListener(
+  "error",
+  (event) => {
+    const image = event.target;
+    if (
+      !(image instanceof HTMLImageElement) ||
+      !image.dataset.caseId ||
+      image.src.includes("/case-index/")
+    )
+      return;
+    const c = cases.find((c) => c.id === image.dataset.caseId);
+    if (!c) return;
+    failedImages.add(c.id);
+    image.src = indexArtwork(c).url;
+    image.alt = indexArtwork(c).alt;
+    const label = image.closest(".folder-preview")?.querySelector("small");
+    if (label) label.textContent = "SOURCE PHOTO UNAVAILABLE · INDEX ARTWORK";
+    const caption = image.closest("figure")?.querySelector("figcaption");
+    if (caption) {
+      caption.textContent =
+        "The source photo could not load. Showing original case index artwork, not a photograph. ";
+      const link = document.createElement("a");
+      link.href = safeUrl(c.url);
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "View original case photographs at source ↗";
+      caption.append(link);
+    }
+  },
+  true,
+);
+
 init();

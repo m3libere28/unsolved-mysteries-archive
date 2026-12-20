@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#101c22" />
     <title>Unsolved Mysteries — The Fan Case Archive</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=folder-04" />
+    <link rel="stylesheet" href="map.css?v=folder-04" />
   </head>
   <body>
     <header>
@@ -22,7 +23,7 @@
       <section class="hero">
         <img
           class="hero-image"
-          src="assets/robert-stack-hero.webp"
+          src="assets/robert-stack-hero-v2.webp"
           alt="Original AI-created tribute portrait of Robert Stack in a dark trench coat amid nighttime fog"
           fetchpriority="high"
         />
@@ -54,8 +55,14 @@
             <strong id="catalog-total">—</strong
             ><span>PUBLIC CASE RECORDS</span>
           </div>
-          <div><strong>4</strong><span>EXPANDED CASE FILES</span></div>
-          <div><strong>1987</strong><span>THE FIRST BROADCAST</span></div>
+          <div>
+            <strong id="review-total">—</strong
+            ><span>SOURCE-REVIEWED FILES</span>
+          </div>
+          <div>
+            <strong id="mapped-total">—</strong
+            ><span>PUBLIC CITY REFERENCES</span>
+          </div>
         </div>
         <div class="section-top">
           <div>
@@ -92,14 +99,26 @@
             ></div>
             <div class="selects">
               <label
-                >Status
+                >Independent review<select id="review-filter">
+                  <option value="all">All review states</option>
+                  <option value="reviewed">Source-reviewed files</option>
+                  <option value="unreviewed">Awaiting review</option>
+                  <option value="developments">With developments</option>
+                  <option value="solved">Solved / person located</option>
+                  <option value="open">Open / fugitive sought</option>
+                  <option value="pending">Court proceedings</option>
+                </select></label
+              >
+              <label
+                >Series label
                 <select id="status-filter">
                   <option value="all">All statuses</option>
                 </select></label
               ><label
                 >Sort
                 <select id="sort-filter">
-                  <option value="featured">Featured first</option>
+                  <option value="featured">Reviewed &amp; featured</option>
+                  <option value="updates">Newest sourced development</option>
                   <option value="az">Title A–Z</option>
                   <option value="za">Title Z–A</option>
                 </select></label
@@ -107,6 +126,16 @@
             </div>
           </div>
         </details>
+        <div class="research-progress">
+          <p class="eyebrow">BEYOND THE ORIGINAL BROADCAST</p>
+          <p id="review-progress" role="status">
+            Loading independent review coverage…
+          </p>
+          <p>
+            Open a folder for the source-dated status finding, synopsis and
+            later developments. Brown folders await your investigation.
+          </p>
+        </div>
         <div class="catalog-count">
           <span id="result-count" role="status" aria-live="polite"
             >Loading case catalog…</span
@@ -133,33 +162,35 @@
           aria-label="Case result pages"
         ></div>
       </section>
-      <section id="atlas" class="atlas">
-        <div>
-          <p class="eyebrow">PATTERNS ACROSS THE LANDSCAPE</p>
-          <h2>Four cases.<br />Four places.</h2>
-          <p>
-            Select a marker to open an expanded case file.<br />Four researched
-            locations, shown approximately. Search the full catalog above.
-          </p>
-          <div class="legend">
-            ● Unresolved &nbsp; <span>● Solved / explained</span>
+      <section id="atlas" class="atlas-real">
+        <div class="map-heading">
+          <div>
+            <p class="eyebrow">FOLLOW THE GEOGRAPHY</p>
+            <h2>Every place holds a story.</h2>
           </div>
+          <p>
+            Explore real geography. Source-backed public city references connect
+            the cases, with approximate accuracy disclosed. Search and filters
+            above also refine the map.
+          </p>
         </div>
-        <div class="map" aria-label="Interactive schematic case map">
-          <svg viewBox="0 0 600 330" aria-hidden="true">
-            <path
-              d="M50 72 103 40 170 62 224 53 273 78 330 61 378 93 465 66 532 101 510 155 550 190 489 218 458 270 402 250 360 293 315 230 246 245 215 210 151 207 112 158 76 150Z"
-            />
-            <path
-              class="lines"
-              d="M103 40 151 207M170 62 215 210M224 53 246 245M273 78 315 230M330 61 360 293M378 93 402 250M465 66 458 270M76 150 510 155M112 190 489 218"
-            />
-          </svg>
-          <div id="markers"></div>
-          <span class="map-caption"
-            >ILLUSTRATIVE GEOGRAPHY / NOT FOR NAVIGATION</span
-          >
+        <div class="map-toolbar">
+          <button id="map-fit" type="button">Fit matching cases</button
+          ><button id="map-reset" type="button">Reset map view</button
+          ><span id="map-count">Loading sourced locations…</span>
         </div>
+        <div id="case-map"></div>
+        <div class="map-status-key" aria-label="Map finding legend">
+          <span class="solved">Dated solved / located finding</span
+          ><span class="open">Official open / sought notice</span
+          ><span class="pending">Dated court proceedings</span
+          ><span class="unreviewed">Current finding unverified</span>
+        </div>
+        <details class="map-list-panel">
+          <summary>Browse mapped cases as an accessible list</summary>
+          <div id="map-list"></div>
+        </details>
+        <p id="map-note">Loading location provenance…</p>
       </section>
       <section class="closing">
         <p class="eyebrow">CURIOSITY IS ONLY THE BEGINNING.</p>
@@ -181,13 +212,14 @@
         Mysteries.<br />Original AI tribute artwork and synthesized atmosphere.
         Illustrations are not case evidence. Sources in every file.
       </p>
-      <span>EST. 2026</span>
+      <span>EDITION 04 · FOLDER ARCHIVE<br />BUILD 2026.12.20</span>
     </footer>
     <dialog id="detail" aria-labelledby="case-title">
       <button id="close" aria-label="Close case">✕</button>
       <div id="detail-body"></div>
     </dialog>
-    <script src="app.js"></script>
-    <script src="audio.js"></script>
+    <script src="app.js?v=folder-04"></script>
+    <script src="audio.js?v=folder-04"></script>
+    <script src="map.js?v=folder-04"></script>
   </body>
 </html>

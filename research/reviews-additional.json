@@ -1,0 +1,277 @@
+[
+  {
+    "id": "mike-emert",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2012-11-23",
+    "statusSummary": "FOX 13 reported that the King County cold-case unit solved Mike Emertâ€™s murder, identifying Gary Krueger. This is a dated police-resolution report, not a conviction; the original series page still uses an open label. Later official case status was not independently confirmed.",
+    "developments": [
+      {
+        "date": "2012-11-23",
+        "title": "Police resolution reported",
+        "text": "FOX 13 reported that the King County cold-case unit solved Mike Emertâ€™s murder, identifying Gary Krueger. This is a dated police-resolution report, not a conviction; the original series page still uses an open label. Later official case status was not independently confirmed.",
+        "url": "https://www.fox13seattle.com/news/king-county-sheriffs-cold-case-squad-coming-to-an-end.amp",
+        "source": "FOX 13 Seattle"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FOX 13 Seattle â€” Police resolution reported",
+        "url": "https://www.fox13seattle.com/news/king-county-sheriffs-cold-case-squad-coming-to-an-end.amp"
+      }
+    ]
+  },
+  {
+    "id": "kristen-modafferi",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2026-12-20",
+    "statusSummary": "The FBIâ€™s live missing-person listing continues to seek information about Kristen Modafferi. The listing says she has not been heard from since June 23, 1997. This checks an undated public appeal rather than announcing a new lead.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "FBI missing-person appeal checked",
+        "text": "The FBIâ€™s live missing-person listing continues to seek information about Kristen Modafferi. The listing says she has not been heard from since June 23, 1997. This checks an undated public appeal rather than announcing a new lead.",
+        "url": "https://www.fbi.gov/wanted/kidnap/kristen-modafferi/view/",
+        "source": "FBI"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI â€” FBI missing-person appeal checked",
+        "url": "https://www.fbi.gov/wanted/kidnap/kristen-modafferi/view/"
+      }
+    ]
+  },
+  {
+    "id": "john-and-linda-sohus",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2013-06-26",
+    "statusSummary": "Partial resolution; later developments were not verified.",
+    "developments": [
+      {
+        "date": "2013-06-26",
+        "title": "Partial resolution",
+        "text": "Gerhartsreiter was convicted of killing John; Linda remained missing in that report.",
+        "url": "https://www.cbsnews.com/losangeles/news/family-and-friends-gather-to-remember-man-murdered-by-rockefeller-impostor/",
+        "source": "CBS Los Angeles / Associated Press"
+      }
+    ],
+    "sources": [
+      {
+        "title": "CBS Los Angeles / Associated Press â€” John Sohus conviction; Linda still missing in report",
+        "url": "https://www.cbsnews.com/losangeles/news/family-and-friends-gather-to-remember-man-murdered-by-rockefeller-impostor/"
+      }
+    ]
+  },
+  {
+    "id": "mahfuz-huq",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2014-03-24",
+    "statusSummary": "AP reported that Mahfuz Huq received a 40-year sentence after pleading guilty to voluntary manslaughter in Todd Kelleyâ€™s death. This is a historical court outcome, not verification of his present custody or release eligibility.",
+    "developments": [
+      {
+        "date": "2014-03-24",
+        "title": "Voluntary-manslaughter sentence",
+        "text": "AP reported that Mahfuz Huq received a 40-year sentence after pleading guilty to voluntary manslaughter in Todd Kelleyâ€™s death. This is a historical court outcome, not verification of his present custody or release eligibility.",
+        "url": "https://www.ksl.com/article/29196367",
+        "source": "Associated Press via KSL"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Associated Press via KSL â€” Voluntary-manslaughter sentence",
+        "url": "https://www.ksl.com/article/29196367"
+      }
+    ]
+  },
+  {
+    "id": "ira-einhorn",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2020-04-04",
+    "statusSummary": "AP, citing Pennsylvania corrections officials, reported Ira Einhorn died April 3, 2020 while serving a life sentence for Holly Madduxâ€™s murder. He was convicted again in 2002 following extradition and retrial.",
+    "developments": [
+      {
+        "date": "2020-04-04",
+        "title": "Death in custody reported",
+        "text": "AP, citing Pennsylvania corrections officials, reported Ira Einhorn died April 3, 2020 while serving a life sentence for Holly Madduxâ€™s murder. He was convicted again in 2002 following extradition and retrial.",
+        "url": "https://whyy.org/articles/ex-guru-ira-einhorn-dies-in-prison-at-79-fled-after-slaying/",
+        "source": "Associated Press via WHYY"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Associated Press via WHYY â€” Death in custody reported",
+        "url": "https://whyy.org/articles/ex-guru-ira-einhorn-dies-in-prison-at-79-fled-after-slaying/"
+      }
+    ]
+  },
+  {
+    "id": "edward-harold-bell",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2019-04-20",
+    "statusSummary": "The Houston Chronicle reported Edward Harold Bell died in prison. His unproven claims concerning other killings remain distinct from established convictions.",
+    "developments": [
+      {
+        "date": "2019-04-20",
+        "title": "Convicted killer dies in prison",
+        "text": "The Houston Chronicle reported Edward Harold Bell died in prison. His unproven claims concerning other killings remain distinct from established convictions.",
+        "url": "https://www.houstonchronicle.com/news/houston-texas/houston/article/Texas-killer-s-death-leaves-unanswered-13783107.php",
+        "source": "Houston Chronicle"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Houston Chronicle â€” Convicted killer dies in prison",
+        "url": "https://www.houstonchronicle.com/news/houston-texas/houston/article/Texas-killer-s-death-leaves-unanswered-13783107.php"
+      }
+    ]
+  },
+  {
+    "id": "leah-roberts",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2026-12-20",
+    "statusSummary": "Whatcom County Sheriffâ€™s Office still publishes a missing-person appeal for Leah Roberts and asks for information. The undated page recounts discovery of her abandoned vehicle in March 2000; it does not announce a new confirmed lead.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sheriffâ€™s missing-person appeal checked",
+        "text": "Whatcom County Sheriffâ€™s Office still publishes a missing-person appeal for Leah Roberts and asks for information. The undated page recounts discovery of her abandoned vehicle in March 2000; it does not announce a new confirmed lead.",
+        "url": "https://www.whatcomcounty.us/292/Missing-Leah-Roberts",
+        "source": "Whatcom County Sheriffâ€™s Office"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Whatcom County Sheriffâ€™s Office â€” Sheriffâ€™s missing-person appeal checked",
+        "url": "https://www.whatcomcounty.us/292/Missing-Leah-Roberts"
+      }
+    ]
+  },
+  {
+    "id": "kimberly-pandelios",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2006-03-31",
+    "statusSummary": "Historical conviction; present custody was not verified.",
+    "developments": [
+      {
+        "date": "2006-03-31",
+        "title": "Sentencing outcome",
+        "text": "Rademaker received life without parole for Pandelios’s murder.",
+        "url": "https://www.latimes.com/archives/la-xpm-2006-mar-31-me-model31-story.html",
+        "source": "Los Angeles Times"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Los Angeles Times â€” Murder sentence reported",
+        "url": "https://www.latimes.com/archives/la-xpm-2006-mar-31-me-model31-story.html"
+      }
+    ]
+  },
+  {
+    "id": "mickey-trudy-thompson",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2007-03-02",
+    "statusSummary": "The Philadelphia Inquirer reported Michael Goodwin received two life-without-parole terms for the Thompsonsâ€™ killings. Prosecutors said the case remained open concerning the shooters. This historical conviction does not establish that every participant has been identified.",
+    "developments": [
+      {
+        "date": "2007-03-02",
+        "title": "Life sentences; shooters remained unidentified",
+        "text": "The Philadelphia Inquirer reported Michael Goodwin received two life-without-parole terms for the Thompsonsâ€™ killings. Prosecutors said the case remained open concerning the shooters. This historical conviction does not establish that every participant has been identified.",
+        "url": "https://www.inquirer.com/philly/sports/20070302_Life_in_prison_is_verdict_in_murder_of_car_racer.html",
+        "source": "The Philadelphia Inquirer"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Philadelphia Inquirer â€” Life sentences; shooters remained unidentified",
+        "url": "https://www.inquirer.com/philly/sports/20070302_Life_in_prison_is_verdict_in_murder_of_car_racer.html"
+      }
+    ]
+  },
+  {
+    "id": "molly-bish",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2026-06-25",
+    "statusSummary": "Western Mass News reported a new State Police lead detective described Molly Bishâ€™s case as active, 26 years after her disappearance. This dated interview supports ongoing investigation, not identification or conviction of a perpetrator.",
+    "developments": [
+      {
+        "date": "2026-06-25",
+        "title": "New lead detective describes active investigation",
+        "text": "Western Mass News reported a new State Police lead detective described Molly Bishâ€™s case as active, 26 years after her disappearance. This dated interview supports ongoing investigation, not identification or conviction of a perpetrator.",
+        "url": "https://www.westernmassnews.com/2026/06/25/officials-family-speak-about-molly-bishs-killing-20-years-later/",
+        "source": "Western Mass News / WGGB-WSHM"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Western Mass News / WGGB-WSHM â€” New lead detective describes active investigation",
+        "url": "https://www.westernmassnews.com/2026/06/25/officials-family-speak-about-molly-bishs-killing-20-years-later/"
+      }
+    ]
+  },
+  {
+    "id": "jodi-huisentruit",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2025-06-27",
+    "statusSummary": "KCRG reported that the search for Jodi Huisentruit continued and Mason City police said a partially unsealed 2017 warrant had not produced useful information. This dated account does not establish a solved case or justify accusing a person of interest.",
+    "developments": [
+      {
+        "date": "2025-06-27",
+        "title": "Thirty-year anniversary reporting",
+        "text": "KCRG reported that the search for Jodi Huisentruit continued and Mason City police said a partially unsealed 2017 warrant had not produced useful information. This dated account does not establish a solved case or justify accusing a person of interest.",
+        "url": "https://www.wgem.com/2025/06/27/search-continues-iowa-news-anchor-jodi-huisentruit-30th-anniversary-her-disappearance/",
+        "source": "KCRG via WGEM"
+      }
+    ],
+    "sources": [
+      {
+        "title": "KCRG via WGEM â€” Thirty-year anniversary reporting",
+        "url": "https://www.wgem.com/2025/06/27/search-continues-iowa-news-anchor-jodi-huisentruit-30th-anniversary-her-disappearance/"
+      }
+    ]
+  },
+  {
+    "id": "margo-freshwater",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2025-10-28",
+    "statusSummary": "Action News 5â€™s 2025 retrospective records Margo Freshwaterâ€™s 2011 guilty plea after her capture in 2002. The plea resolved the fugitive prosecution; it is not a new arrest or present-day custody confirmation.",
+    "developments": [
+      {
+        "date": "2025-10-28",
+        "title": "Retrospective confirms 2011 plea",
+        "text": "Action News 5â€™s 2025 retrospective records Margo Freshwaterâ€™s 2011 guilty plea after her capture in 2002. The plea resolved the fugitive prosecution; it is not a new arrest or present-day custody confirmation.",
+        "url": "https://www.actionnews5.com/2025/10/28/this-day-history-margo-freshwater-pleads-guilty-1966-murder-2011/",
+        "source": "Action News 5"
+      },
+      {
+        "date": "2011-11",
+        "title": "Alford plea and release explained",
+        "text": "A&E reports that the original conviction was overturned, followed by an Alford plea that did not admit guilt and release in November 2011. The plea must not be described as a factual confession.",
+        "url": "https://www.aetv.com/articles/prison-escapee-margo-freshwater-secret-life-decades",
+        "source": "A&E"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Action News 5 â€” Retrospective confirms 2011 plea",
+        "url": "https://www.actionnews5.com/2025/10/28/this-day-history-margo-freshwater-pleads-guilty-1966-murder-2011/"
+      },
+      {
+        "title": "A&E â€” overturned conviction, Alford plea and November 2011 release",
+        "url": "https://www.aetv.com/articles/prison-escapee-margo-freshwater-secret-life-decades"
+      }
+    ]
+  }
+]
