@@ -2,6 +2,10 @@
 (async () => {
   if (!document.querySelector("#scene.transmission")) return;
   const nativeDemo = new URLSearchParams(location.search).get("crt") === "demo";
+  const nativeGemini =
+    new URLSearchParams(location.search).get("crt") === "gemini";
+  const nativeMuse = !new URLSearchParams(location.search).has("crt") || new URLSearchParams(location.search).get("crt") === "muse";
+  const nativeMode = nativeDemo || nativeGemini || nativeMuse;
   const clips = ["NGXBJIMqU7g", "9OxpKTCAXCM", "-VkFEKiCCQY"];
   // Begin after the distributor slate/disclaimer; these are show previews,
   // not claimed timestamps for an individual archive case.
@@ -21,7 +25,7 @@
   try {
     await window.registerArchiveScene(
       "assets/intro-scene/scene.json?v=dressed-2",
-      { curved: nativeDemo },
+      { curved: nativeMode },
     );
   } catch (error) {
     console.warn("Room projection unavailable", error);
@@ -41,39 +45,90 @@
       ? "Resume effects"
       : "Pause effects";
   }
-  if (nativeDemo) {
+  if (nativeMode) {
     box.setAttribute(
       "aria-label",
-      "Television showing original CRT calibration animation",
+      nativeMuse ? "Television showing an original Muse mystery montage" : nativeGemini
+        ? "Television showing Gemini's original mystery montage"
+        : "Television showing original CRT calibration animation",
     );
     const glass = box.querySelector(".crt-glass");
     glass.replaceChildren();
     try {
       const { createCRT, createOriginalDemoSource } =
         await import("./crt-native.js?v=1");
-      const source = createOriginalDemoSource();
-      const effect = createCRT(source.canvas, {
+      let video;
+      const source = (nativeGemini || nativeMuse) ? null : createOriginalDemoSource();
+      if (nativeGemini || nativeMuse) {
+        video = document.createElement("video");
+        video.muted = true;
+        video.loop = true;
+        video.playsInline = true;
+        video.preload = "auto";
+        video.src = nativeMuse ? "assets/video/muse-montage-loop.mp4" : "assets/video/gemini-montage-preview.mp4";
+        await new Promise((resolve, reject) => {
+          video.addEventListener("loadeddata", resolve, { once: true });
+          video.addEventListener(
+            "error",
+            () => reject(new Error("Montage file unavailable")),
+            { once: true },
+          );
+          video.load();
+        });
+      }
+      const effect = createCRT(video || source.canvas, {
         mount: glass,
-        drawSource: source.draw,
-        label: "CRT-curved original calibration animation",
+        drawSource: source?.draw,
+        label: nativeMuse ? "CRT-curved original Muse mystery montage" : nativeGemini
+          ? "CRT-curved Gemini mystery montage"
+          : "CRT-curved original calibration animation",
       });
       effect.canvas.setAttribute("role", "img");
-      effect.setPaused?.(document.body.classList.contains("paused"));
-      new MutationObserver(() =>
-        effect.setPaused?.(document.body.classList.contains("paused")),
-      ).observe(document.body, {
+      let visible = true;
+      const syncNative = () => {
+        const paused =
+          document.body.classList.contains("paused") ||
+          document.hidden ||
+          !visible;
+        effect.setPaused?.(paused);
+        if (video) {
+          if (paused) video.pause();
+          else
+            video
+              .play()
+              .then(() => (status.textContent = ""))
+              .catch(
+                () =>
+                  (status.textContent =
+                    "Tap the page to start the montage preview."),
+              );
+        }
+      };
+      syncNative();
+      new IntersectionObserver(
+        ([entry]) => {
+          visible = entry.intersectionRatio > 0.5;
+          syncNative();
+        },
+        { threshold: [0, 0.5, 1] },
+      ).observe(box);
+      document.addEventListener("visibilitychange", syncNative);
+      document.addEventListener("pointerdown", syncNative, { once: true });
+      new MutationObserver(syncNative).observe(document.body, {
         attributes: true,
         attributeFilter: ["class"],
       });
       window.archiveCRTPreview = {
         supported: effect.supported,
         canvas: effect.canvas,
+        video,
       };
       status.textContent = effect.supported
         ? ""
-        : "CRT unavailable on this device · Original calibration image";
-      document.querySelector("footer small").textContent =
-        "Independent fan archive · Original test animation · MIT Serenity Shader";
+        : "CRT unavailable on this device · Original media shown";
+      document.querySelector("footer small").textContent = nativeMuse ? "Independent fan archive / Original AI-generated Muse montage" : nativeGemini
+        ? "Independent fan archive · Gemini AI-generated montage candidate"
+        : "Independent fan archive · Original test animation · MIT Serenity Shader";
     } catch (error) {
       console.warn("CRT preview unavailable", error);
       status.textContent =
