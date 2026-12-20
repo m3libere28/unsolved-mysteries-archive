@@ -1,0 +1,314 @@
+[
+  {
+    "id": "13-minutes",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/13-minutes/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/13-minutes/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "aileen-conway",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/aileen-conway/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/aileen-conway/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "alicia-showalter",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2026-03-02",
+    "statusSummary": "March 2026 reporting quotes Virginia State Police describing active investigative work and renewing the appeal. No conviction established.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "March 2026 reporting quotes Virginia State Police describing active investigative work and renewing the appeal. No conviction established.",
+        "url": "https://cvillerightnow.com/news/208802-state-police-put-out-showalter-reynolds-suspect-appeal-on-30th-anniversary-of-rt-29-abduction/",
+        "source": "Cville Right Now — Virginia State Police anniversary appeal",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/alicia-showalter/"
+      },
+      {
+        "title": "Cville Right Now — Virginia State Police anniversary appeal",
+        "url": "https://cvillerightnow.com/news/208802-state-police-put-out-showalter-reynolds-suspect-appeal-on-30th-anniversary-of-rt-29-abduction/"
+      }
+    ],
+    "findingDate": "2026-03-02"
+  },
+  {
+    "id": "blair-adams",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Knox County Sheriff continues to publish an identity-matched homicide cold-case appeal; no new lead or disposition announced by that page.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Knox County Sheriff continues to publish an identity-matched homicide cold-case appeal; no new lead or disposition announced by that page.",
+        "url": "https://knoxsheriff.org/investigations-cold-case-homicides/",
+        "source": "Knox County Sheriff — homicide cold cases",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/blair-adams/"
+      },
+      {
+        "title": "Knox County Sheriff — homicide cold cases",
+        "url": "https://knoxsheriff.org/investigations-cold-case-homicides/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "bobby-fuller",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/bobby-fuller/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/bobby-fuller/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "chaim-weiss",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/chaim-weiss/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/chaim-weiss/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "chance-wackerhagen",
+    "checked": "2026-12-20",
+    "status": "Missing person appeal",
+    "statusAsOf": "2016-05-17",
+    "statusSummary": "NCMEC publishes a missing-child appeal. Texas DPS’s 2016 release says evidence indicates both father and son were victims of foul play, revising an older abduction framing.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "NCMEC publishes a missing-child appeal. Texas DPS’s 2016 release says evidence indicates both father and son were victims of foul play, revising an older abduction framing.",
+        "url": "https://www.dps.texas.gov/news/dps-seeks-leads-1993-murder-missing-persons-case-caldwell-county",
+        "source": "Texas DPS — revised foul-play assessment",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/chance-wackerhagen/"
+      },
+      {
+        "title": "Texas DPS — revised foul-play assessment",
+        "url": "https://www.dps.texas.gov/news/dps-seeks-leads-1993-murder-missing-persons-case-caldwell-county"
+      },
+      {
+        "title": "NCMEC — Chance Lee Wackerhagen missing-child poster",
+        "url": "https://www.missingkids.org/poster/NCMC/788061/1"
+      }
+    ],
+    "findingDate": "2016-05-17"
+  },
+  {
+    "id": "charlotte-pollis",
+    "checked": "2026-12-20",
+    "status": "Missing person appeal",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Ohio Attorney General publishes an identity-matched missing-person appeal under Charlotteal Pollis. No resolution announced by the poster.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Ohio Attorney General publishes an identity-matched missing-person appeal under Charlotteal Pollis. No resolution announced by the poster.",
+        "url": "https://www.ohioattorneygeneral.gov/MissingPersonsPoster.aspx?classname=Custom.MissingPersonsDatabase&printpath=%2FFiles%2FLaw-Enforcement%2FInvestigator%2FOhio-Missing-Persons%2FMissing-Adults-1%2FPollis",
+        "source": "Ohio Attorney General — Charlotteal Pollis",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/charlotte-pollis/"
+      },
+      {
+        "title": "Ohio Attorney General — Charlotteal Pollis",
+        "url": "https://www.ohioattorneygeneral.gov/MissingPersonsPoster.aspx?classname=Custom.MissingPersonsDatabase&printpath=%2FFiles%2FLaw-Enforcement%2FInvestigator%2FOhio-Missing-Persons%2FMissing-Adults-1%2FPollis"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "christi-jo-nichols",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/christi-jo-nichols/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/christi-jo-nichols/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "cindy-james",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/cindy-james/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/cindy-james/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "crystal-spencer",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/crystal-spencer/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/crystal-spencer/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "dave-bocks",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://www.energy.gov/ig/articles/audit-report-ig-0555",
+        "source": "Department of Energy — Fernald production context",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/dave-bocks/"
+      },
+      {
+        "title": "Department of Energy — Fernald production context",
+        "url": "https://www.energy.gov/ig/articles/audit-report-ig-0555"
+      }
+    ],
+    "findingDate": null
+  }
+]

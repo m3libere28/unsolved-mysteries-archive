@@ -113,6 +113,8 @@
         const canvas = await h2c(paper, {
           scale: Math.min(devicePixelRatio, 1.25),
           useCORS: true,
+          scrollX: 0, scrollY: 0,
+
           allowTaint: false,
           backgroundColor: null,
           imageTimeout: 1200,
@@ -149,6 +151,7 @@
             host.append(copy);
             wrapper.append(host);
             doc.body.replaceChildren(wrapper);
+            doc.defaultView.scrollTo(0, 0);
             const clean = doc.createElement("style");
             clean.textContent =
               ".snapshot-host::before,.snapshot-host::after{display:none!important}";
@@ -163,6 +166,7 @@
             copy.style.boxSizing = "border-box";
             copy.style.flex = "none";
             copy.style.transform = "none";
+
             copy.style.backgroundColor = stockColor;
             copy.style.backgroundImage = stockBackground;
             copy.style.backgroundSize = stockSize;
@@ -976,7 +980,19 @@
     a.element.dataset.snapshotWaitMs = String(
       Math.round(performance.now() - begin),
     );
-    a.element.dataset.pageTexture = outgoing ? "dom-snapshot" : "text-fallback";
+    // Never print invented fallback content on a case sheet. If either genuine
+    // bitmap misses the budget, reveal the accessible DOM chapter immediately.
+    if (!outgoing || !incoming) {
+      a.element.dataset.pageTexture = "dom-only";
+      a.element.dataset.state = "dom";
+      a.element.style.opacity = "0";
+      a.busy = false;
+      callbacks(a.data, "onFlipReveal");
+      callbacks(a.data, "onFlipComplete");
+      flush(a);
+      return;
+    }
+    a.element.dataset.pageTexture = "dom-snapshot";
     const setFront = (canvas, index) => {
       const oldMaterial = a.pageMesh.material;
       const map = pageMap(a, canvas, index);
@@ -1042,6 +1058,7 @@
     a.raf = requestAnimationFrame(tick);
   }
   window.archiveFolder3D = {
+    diagnostic:()=>active?{state:{...active.element.dataset},front:active.pageMesh?.material.uniforms?.uPage?.value?.image,back:active.backMesh?.material.uniforms?.uPage?.value?.image,material:active.pageMesh?.material.type}:null,
     open,
     flip,
     dispose,

@@ -13,7 +13,7 @@ valid={c['id'] for c in cat}
 for r in reviews:
  assert r['id'] in valid, r['id']
  assert r['id'] not in index, 'Duplicate review '+r['id']
- assert r['sources'] and r['checked'] and r['statusAsOf'],r['id']
+ assert r['sources'] and r['checked'] and 'statusAsOf' in r,r['id']
  assert all(s['url'].startswith('https://') for s in r['sources'])
  index[r['id']]=r
 (root/'current-reviews.json').write_text(json.dumps(reviews,ensure_ascii=False,indent=2),encoding='utf8')

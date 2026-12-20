@@ -8,7 +8,8 @@ reviews=load('current-reviews.json');assert len({r['id'] for r in reviews})==len
 for r in reviews:
  assert r['id'] in ids and r['sources']
  datetime.date.fromisoformat(r['checked'])
- finding=r['statusAsOf'];datetime.date.fromisoformat(finding + ('-01' if len(finding)==7 else '-01-01' if len(finding)==4 else ''))
+ finding=r['statusAsOf']
+ if finding:datetime.date.fromisoformat(finding + ('-01' if len(finding)==7 else '-01-01' if len(finding)==4 else ''))
  for u in r['developments']:
   datetime.date.fromisoformat(u['date'] + ('-01' if len(u['date'])==7 else '-01-01' if len(u['date'])==4 else ''));assert u['url'].startswith('https://')
 queue=load('review-queue.json');assert len(queue)==411
@@ -30,18 +31,35 @@ for d in rich:
  for related in d.get('relatedIds', d.get('related',[])):
   assert (related if isinstance(related,str) else related['id']) in ids, (d['id'],related)
 for i in ids:assert (root/'assets/case-index'/f'{i}.svg').exists()
+(root/'dossiers.json').write_text(json.dumps(rich,ensure_ascii=False,indent=2),encoding='utf8')
 visual_ids={i['id'] for i in images}|{r['id'] for r in reviews if r.get('image')}
 watch=load('watch-links.json') if (root/'watch-links.json').exists() else []
 assert len({w['id'] for w in watch})==len(watch)
 for w in watch:
- assert w['id'] in ids and w['videoUrl'].startswith('https://www.youtube.com/watch?v=') and w['matchEvidence'] and w['sourceUrl'] and w['channel']
+ assert w['id'] in ids and w['videoUrl'].startswith('https://www.youtube.com/watch?v=') and w['matchEvidence'] and w['sourceUrl'].startswith('https://')
+ assert w['verificationType'] in ('upload-metadata','official-case-link')
+ if w['verificationType']=='upload-metadata':assert w['channel'] and w['title']
+ else:assert w['sourceUrl']==next(c['url'] for c in catalog if c['id']==w['id'])
  datetime.date.fromisoformat(w['checked'])
  if 'timestampSeconds' in w:assert isinstance(w['timestampSeconds'],(int,float)) and w['timestampSeconds']>=0
 coverage={'catalogPages':len(catalog),'independentlyReviewed':len(reviews),'awaitingReview':len(catalog)-len(reviews),'inDepthDossiers':len(rich),'awaitingInDepthDossier':len(catalog)-len(rich),'mappedCityReferences':len(locations),'withoutCoordinates':len(catalog)-len(locations),'filesWithSourcedImagery':len(visual_ids),'indexArtworkFallback':len(catalog)-len(visual_ids),'scope':'Official public-gallery records, not a verified list of every broadcast segment.'}
-coverage['verifiedYouTubeMatches']=len(watch)
+coverage['caseLinkedYouTubeReferences']=len(watch)
+coverage['uploadMetadataReviewedYouTubeMatches']=sum(w['verificationType']=='upload-metadata' for w in watch)
+coverage['publisherOnlyYouTubeLinks']=sum(w['verificationType']=='official-case-link' for w in watch)
+coverage['awaitingYouTubeMatch']=len(catalog)-len(watch)
 watch_ids={w['id']:w for w in watch}
-(root/'watch-queue.json').write_text(json.dumps([{'id':c['id'],'title':c['title'],'state':'metadata-verified-match' if c['id'] in watch_ids else 'awaiting-match','checked':watch_ids[c['id']]['checked'] if c['id'] in watch_ids else None} for c in catalog],indent=2),encoding='utf8')
+(root/'watch-queue.json').write_text(json.dumps([{'id':c['id'],'title':c['title'],'state':('upload-metadata-reviewed' if watch_ids[c['id']]['verificationType']=='upload-metadata' else 'official-case-linked') if c['id'] in watch_ids else 'awaiting-match','checked':watch_ids[c['id']]['checked'] if c['id'] in watch_ids else None} for c in catalog],indent=2),encoding='utf8')
 coverage['outcomesUnconfirmedAfterReview']=sum(r['status']=='Not independently verified' for r in reviews)
+context=load('case-context-art.json') if (root/'case-context-art.json').exists() else []
+context_ids={c['id'] for c in context}
+assert len(context_ids)==len(context)
+for c in context:
+ assert c['id'] in ids and c['kind']=='Original context illustration' and c['contextFact'] and c['contextSourceUrl'].startswith('https://') and c['rights']
+ assert c['url'].startswith('assets/case-context/') and '..' not in c['url'] and (root/c['url']).is_file()
+coverage['originalContextIllustrations']=len(context_ids-visual_ids)
+coverage['indexArtworkFallback']=len(catalog)-len(visual_ids|context_ids)
+coverage['sourceDerivedChapterDiagrams']=len(catalog)*4
+coverage['chapterVisualSurfaces']=len(catalog)*5
 if (root/'research/broadcast-segments.json').exists():
  broadcast=load('research/broadcast-segments.json')
  for b in broadcast:

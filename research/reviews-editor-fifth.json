@@ -1,0 +1,94 @@
+[
+  {
+    "id": "john-anthony-quinn",
+    "checked": "2026-12-20",
+    "status": "Deceased fugitive identified",
+    "statusAsOf": "2026-03-25",
+    "sourceAsOf": "2026-03-25",
+    "statusSummary": "Authorities identified John Anthony Quinn after his death in Asheville; the old fugitive appeal no longer describes the full outcome. Identification does not establish a trial conviction.",
+    "developments": [
+      {
+        "date": "2026-03-25",
+        "title": "Deceased fugitive identity confirmed",
+        "text": "Authorities identified John Anthony Quinn after his death in Asheville; the old fugitive appeal no longer describes the full outcome. Identification does not establish a trial conviction.",
+        "url": "https://spectrumlocalnews.com/nc/triad/news/2026/03/25/federal-fugitive-on-the-run-for-over-30-years-identified-after-his-death-in-asheville",
+        "source": "Spectrum News — SBI identification announcement"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Spectrum News — SBI identification announcement",
+        "url": "https://spectrumlocalnews.com/nc/triad/news/2026/03/25/federal-fugitive-on-the-run-for-over-30-years-identified-after-his-death-in-asheville"
+      }
+    ]
+  },
+  {
+    "id": "jeanne-tovrea",
+    "checked": "2026-12-20",
+    "status": "Conviction affirmed; resentencing history",
+    "statusAsOf": "2007-12-11",
+    "sourceAsOf": "2007-12-11",
+    "statusSummary": "The Arizona Supreme Court’s case summary records Harrod’s murder conviction and subsequent penalty-phase proceedings. The conviction and sentencing history must be distinguished; this dated record is not a verified 2026 execution or custody update.",
+    "developments": [
+      {
+        "date": "2007-12-11",
+        "title": "Conviction and resentencing history documented",
+        "text": "The Arizona Supreme Court’s case summary records Harrod’s murder conviction and subsequent penalty-phase proceedings. The conviction and sentencing history must be distinguished; this dated record is not a verified 2026 execution or custody update.",
+        "url": "https://www.azcourts.gov/Portals/0/45/07Summaries/Dec11CR-05-0461-AP.pdf",
+        "source": "Arizona Supreme Court — State v Harrod case summary"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Arizona Supreme Court — State v Harrod case summary",
+        "url": "https://www.azcourts.gov/Portals/0/45/07Summaries/Dec11CR-05-0461-AP.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kevin-poulsen",
+    "checked": "2026-12-20",
+    "status": "Sentence and supervision completed",
+    "statusAsOf": "1999-06",
+    "sourceAsOf": "1999-06",
+    "statusSummary": "A Federal Judicial Center publication records completion of supervised release in June 1999 and his subsequent journalism career. The historical wanted-person presentation is obsolete.",
+    "developments": [
+      {
+        "date": "1999-06",
+        "title": "Federal record confirms supervision completed",
+        "text": "A Federal Judicial Center publication records completion of supervised release in June 1999 and his subsequent journalism career. The historical wanted-person presentation is obsolete.",
+        "url": "https://www.fjc.gov/sites/default/files/2012/SNOBull5.pdf",
+        "source": "Federal Judicial Center — Cyber Crime Supervision"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Federal Judicial Center — Cyber Crime Supervision",
+        "url": "https://www.fjc.gov/sites/default/files/2012/SNOBull5.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jessica-keen",
+    "checked": "2026-12-20",
+    "status": "Convicted; prison sentence",
+    "statusAsOf": "2021",
+    "sourceAsOf": "2021",
+    "statusSummary": "Ohio’s Bureau of Criminal Investigation centennial publication records Marvin Lee Smith’s admission and a sentence of thirty years to life. This is a retrospective official outcome, not a newly imposed 2026 sentence. The source’s contradictory DNA-match year is not repeated.",
+    "developments": [
+      {
+        "date": "2021",
+        "title": "Official retrospective records conviction and sentence",
+        "text": "Ohio’s Bureau of Criminal Investigation centennial publication records Marvin Lee Smith’s admission and a sentence of thirty years to life. This is a retrospective official outcome, not a newly imposed 2026 sentence. The source’s contradictory DNA-match year is not repeated.",
+        "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Background-Check-Publications/100-Years_-A-Century-of-Excellence-and-Advancement",
+        "source": "Ohio Attorney General — BCI centennial history"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ohio Attorney General — BCI centennial history",
+        "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Background-Check-Publications/100-Years_-A-Century-of-Excellence-and-Advancement"
+      }
+    ]
+  }
+]

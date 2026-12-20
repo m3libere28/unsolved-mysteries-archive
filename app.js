@@ -13,6 +13,7 @@ let cases = [],
   coverage = {},
   reviews = [],
   caseImages = [],
+  caseContextArt = [],
   caseLocations = [],
   richDossiers = [],
   watchLinks = [],
@@ -52,11 +53,7 @@ async function init() {
         "current-reviews.json",
         "case-images.json",
         "locations.json",
-        "rich-dossiers.json",
-        "rich-additional.json",
-        "rich-editor.json",
-        "rich-editor-next.json",
-        "rich-editor-depth.json",
+        "dossiers.json",
       ].map((url) =>
         fetch(url, { cache: "no-cache" }).then((r) => {
           if (!r.ok) throw Error("Catalog unavailable");
@@ -67,6 +64,9 @@ async function init() {
     [cases, featured, coverage, reviews, caseImages, caseLocations] = responses;
     richDossiers = responses.slice(6).flat();
     watchLinks = await fetch("watch-links.json", { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : []))
+      .catch(() => []);
+    caseContextArt = await fetch("case-context-art.json", { cache: "no-cache" })
       .then((r) => (r.ok ? r.json() : []))
       .catch(() => []);
     cases = cases.map((c) => {
@@ -227,7 +227,7 @@ function render() {
     .slice(start, start + pageSize)
     .map(
       (c) =>
-        `<button class="card folder wear-${folderHash(c.id) % 6}" style="--paper-x:${folderHash(c.id) % 100}%;--paper-y:${Math.floor(folderHash(c.id) / 100) % 100}%;--ink-tilt:${((folderHash(c.id) % 9) - 4) * 0.45}deg" data-id="${esc(c.id)}" aria-label="Open folder: ${esc(c.title)}. ${esc(c.review?.status || "Current status not independently reviewed")}" aria-haspopup="dialog"><span class="folder-tab">${esc(c.category === "Solved cases" ? "SERIES / SOLVED CASES" : c.category)}</span><span class="folder-cover"><span class="folder-stamp" data-tone="${reviewTone(c.review)}">${esc(c.review ? c.review.status : "CURRENT STATUS NOT REVIEWED")}</span><span class="folder-title">${esc(c.title)}</span><span class="folder-preview"><img class="${/Authentic/.test(caseImage(c).kind) ? "subject-photo" : "context-photo"}" data-case-id="${esc(c.id)}" src="${esc(caseImage(c).url)}" alt="" loading="lazy" width="768" height="512"><small>${esc(caseImage(c).kind)}</small></span><span class="folder-meta"><span>FILE / ${esc(c.id)}</span><span>${esc(c.review ? "FINDING AS OF " + c.review.statusAsOf : "SERIES LABEL: " + statusLabel(c))}</span></span><span class="folder-annotation">${esc(folderNote(c))}</span><span class="folder-open-label">OPEN CASE FILE ↗</span></span></button>`,
+        `<button class="card folder wear-${folderHash(c.id) % 6}" style="--paper-x:${folderHash(c.id) % 100}%;--paper-y:${Math.floor(folderHash(c.id) / 100) % 100}%;--ink-tilt:${((folderHash(c.id) % 9) - 4) * 0.45}deg" data-id="${esc(c.id)}" aria-label="Open folder: ${esc(c.title)}. ${esc(c.review?.status || "Current status not independently reviewed")}" aria-haspopup="dialog"><span class="folder-tab">${esc(c.category === "Solved cases" ? "SERIES / SOLVED CASES" : c.category)}</span><span class="folder-cover"><span class="folder-stamp" data-tone="${reviewTone(c.review)}">${esc(c.review ? c.review.status : "CURRENT STATUS NOT REVIEWED")}</span><span class="folder-title">${esc(c.title)}</span><span class="folder-preview"><img class="${/Authentic/.test(caseImage(c).kind) ? "subject-photo" : "context-photo"}" data-case-id="${esc(c.id)}" src="${esc(caseImage(c).url)}" alt="" loading="lazy" width="768" height="512"><small>${esc(caseImage(c).kind)}</small></span><span class="folder-meta"><span>FILE / ${esc(c.id)}</span><span>${esc(c.review ? (c.review.statusAsOf ? "FINDING AS OF " + c.review.statusAsOf : "FINDING DATE NOT ESTABLISHED") : "SERIES LABEL: " + statusLabel(c))}</span></span><span class="folder-annotation">${esc(folderNote(c))}</span><span class="folder-open-label">OPEN CASE FILE ↗</span></span></button>`,
     )
     .join("");
   document
@@ -285,21 +285,40 @@ function openCase(id, recordHistory = true, originRect = null) {
     const heading = document.createElement("h4");
     heading.textContent = "Watch the broadcast";
     const episode = document.createElement("p");
-    episode.textContent = watch.episode + " · " + watch.channel;
+    episode.textContent = [watch.episode, watch.channel].filter(Boolean).join(" · ");
     const anchor = document.createElement("a");
     anchor.href = url.href;
     anchor.target = "_blank";
     anchor.rel = "noopener noreferrer";
-    anchor.textContent = "Watch episode containing this case on YouTube ↗";
+    anchor.textContent = "Watch the linked case video on YouTube ↗";
     const note = document.createElement("p");
     note.className = "watch-note";
-    note.textContent =
+    note.textContent = watch.verificationType === "official-case-link"
+      ? "Linked by the official series case record; checked " + watch.checked + ". Playback availability, upload metadata and segment timing have not been independently checked."
+      :
       "Case match checked " +
       watch.checked +
       ". Full episode; no segment timestamp verified. Regional availability may vary. Historical broadcast findings may differ from the dated developments here.";
-    card.append(heading, episode, anchor, note);
-    const watchTab=anchor.cloneNode(false);watchTab.className='watch-here-tab';watchTab.setAttribute('aria-label','Watch the episode containing '+c.title+' on YouTube. '+watch.episode+'. Opens in a new tab.');watchTab.title=watch.episode+' · '+watch.channel;watchTab.innerHTML='<svg viewBox="0 0 24 18" aria-hidden="true"><rect x="0" y="1" width="24" height="16" rx="4" fill="#b44036"/><path d="M10 5.2 16 9 10 12.8Z" fill="#fff"/></svg><span>Watch here</span>';
-    document.querySelector('.opening-story .file-photo')?.append(watchTab);
+    const provenance = document.createElement("a");
+    provenance.href = watch.sourceUrl;
+    provenance.target = "_blank";
+    provenance.rel = "noopener noreferrer";
+    provenance.textContent = "Verify the case-to-video reference ↗";
+    card.append(heading, episode, anchor, note, provenance);
+    const watchTab = anchor.cloneNode(false);
+    watchTab.className = "watch-here-tab";
+    watchTab.setAttribute(
+      "aria-label",
+      "Watch " +
+        c.title +
+        " on YouTube. " +
+        watch.episode +
+        ". Opens in a new tab.",
+    );
+    watchTab.title = [watch.episode, watch.channel].filter(Boolean).join(" · ");
+    watchTab.innerHTML =
+      '<svg viewBox="0 0 24 18" aria-hidden="true"><rect x="0" y="1" width="24" height="16" rx="4" fill="#b44036"/><path d="M10 5.2 16 9 10 12.8Z" fill="#fff"/></svg><span>Watch here</span>';
+    document.querySelector(".opening-story .file-photo")?.append(watchTab);
     document
       .querySelector("#page-sources .page-inner")
       ?.append(card.cloneNode(true));
@@ -501,7 +520,7 @@ function folderNote(c) {
   const choice = folderHash(c.id) % 3;
   if (c.review)
     return choice === 0
-      ? "finding as of " + c.review.statusAsOf
+      ? (c.review.statusAsOf ? "finding as of " + c.review.statusAsOf : "finding date not established")
       : choice === 1
         ? "sources linked inside"
         : "checked " + c.review.checked;
@@ -548,6 +567,15 @@ function reviewTone(r) {
     return "explained";
   if (r?.status === "Victim identified") return "identified";
   if (r?.status === "Exonerated") return "solved";
+  if (r?.status === "Deceased fugitive identified") return "identified";
+  if (
+    [
+      "Conviction affirmed; resentencing history",
+      "Sentence and supervision completed",
+      "Convicted; prison sentence",
+    ].includes(r?.status)
+  )
+    return "solved";
   if (["Conviction upheld", "Convicted; life sentence"].includes(r?.status))
     return "solved";
   if (
@@ -601,10 +629,14 @@ function indexArtwork(c) {
 }
 function caseImage(c) {
   const image =
-    c.review?.image || caseImages.find((image) => image.id === c.id);
+    c.review?.image ||
+    caseImages.find((image) => image.id === c.id) ||
+    caseContextArt.find((image) => image.id === c.id);
   if (!image || failedImages.has(c.id)) return indexArtwork(c);
   return {
-    url: safeUrl(image.url),
+    url: image.url.startsWith("assets/case-context/")
+      ? image.url
+      : safeUrl(image.url),
     alt: image.alt || c.title,
     caption:
       (image.kind || "Authentic archival case image") +
@@ -612,7 +644,9 @@ function caseImage(c) {
       image.credit +
       " · " +
       image.rights +
-      (image.captionNote ? " · " + image.captionNote : ""),
+      (image.captionNote || image.caption
+        ? " · " + (image.captionNote || image.caption)
+        : ""),
     sourceUrl: image.sourceUrl,
     licenseUrl: image.licenseUrl,
     kind: image.kind || "Authentic archival image",

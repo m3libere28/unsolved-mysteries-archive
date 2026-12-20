@@ -1,0 +1,479 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Libre+Caslon+Display&display=swap");
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0a0c0c;
+  color: #f2ead8;
+  font-family: "DM Sans", sans-serif;
+}
+a {
+  color: inherit;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+#scene {
+  position: relative;
+  min-height: 100svh;
+  overflow: hidden;
+  isolation: isolate;
+}
+.scene-art,
+.shade,
+.atmosphere,
+.practical {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.scene-art {
+  background: center/cover no-repeat;
+  animation: arrival 2s ease-out both;
+}
+.transmission .scene-art {
+  background-image: url("assets/splash-concepts/transmission.webp");
+}
+.file .scene-art {
+  background-image: url("assets/splash-concepts/file.webp");
+}
+.inside .scene-art {
+  background-image: url("assets/splash-concepts/inside.webp");
+}
+.shade {
+  background:
+    linear-gradient(
+      90deg,
+      #080b0cf5 0%,
+      #080b0cdd 30%,
+      #080b0c65 56%,
+      transparent 80%
+    ),
+    linear-gradient(
+      0deg,
+      #070908d9,
+      transparent 25%,
+      transparent 80%,
+      #0709089c
+    );
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 4.5vw;
+  gap: 25px;
+}
+.brand {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  gap: 6px;
+}
+nav a {
+  font-size: 11px;
+  text-decoration: none;
+  padding: 12px;
+  border: 1px solid transparent;
+}
+nav a[aria-current] {
+  border-color: #b895535e;
+  color: #e8bc73;
+}
+nav a:hover {
+  background: #e8bc7315;
+}
+.invitation {
+  padding: 9vh 5vw 12vh;
+  max-width: 760px;
+}
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  max-width: 450px;
+  line-height: 1.9;
+  color: #dbc798;
+}
+.eyebrow:after {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 1px;
+  background: #d7a348;
+  margin-top: 24px;
+}
+h1 {
+  font-family: "Libre Caslon Display", Georgia, serif;
+  text-transform: uppercase;
+  font-size: clamp(65px, 7vw, 126px);
+  line-height: 0.91;
+  font-weight: 400;
+  letter-spacing: -3px;
+  margin: 29px 0;
+}
+.hook {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: clamp(22px, 2.1vw, 33px);
+  line-height: 1.4;
+  margin: 25px 0 15px;
+}
+.description {
+  max-width: 380px;
+  color: #c7c0b1;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  margin-top: 35px;
+}
+.enter {
+  border: 1px solid #d5a248;
+  background: #8b581724;
+  box-shadow: 0 0 25px #b66b1315;
+  padding: 18px 24px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 2px;
+  display: flex;
+  gap: 25px;
+}
+.enter:hover {
+  background: #bc852938;
+}
+.search {
+  font-size: 13px;
+  text-underline-offset: 7px;
+}
+.case-tease {
+  border-left: 1px solid #bba16c66;
+  padding-left: 14px;
+  font-size: 10px;
+  line-height: 1.8;
+  color: #b9b09d;
+  max-width: 350px;
+  margin-top: 45px;
+}
+footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 4.5vw;
+  gap: 14px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #c1b6a0;
+}
+footer button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  padding: 12px;
+  cursor: pointer;
+  font:
+    10px "DM Sans",
+    sans-serif;
+}
+footer small {
+  font-size: 8px;
+}
+.practical {
+  background: radial-gradient(ellipse at 82% 31%, #eda34323, transparent 26%);
+  animation: glimmer 11s linear infinite;
+}
+.atmosphere {
+  opacity: 0.17;
+  background: repeating-linear-gradient(0deg, transparent 0 3px, #c9e6d00c 4px);
+  mask-image: linear-gradient(90deg, transparent 42%, black 75%);
+  animation: signal 8s steps(1) infinite;
+}
+.inside .atmosphere {
+  background: radial-gradient(ellipse at 80% 75%, #c7dce150, transparent 45%);
+  filter: blur(20px);
+  animation: drift 20s ease-in-out infinite alternate;
+}
+.file .atmosphere {
+  background: linear-gradient(
+    120deg,
+    transparent 55%,
+    #f4ce8912 70%,
+    transparent 85%
+  );
+  animation: drift 14s ease-in-out infinite alternate;
+}
+.paused * {
+  animation-play-state: paused !important;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #e8bc73;
+  outline-offset: 5px;
+}
+@keyframes arrival {
+  from {
+    transform: scale(1.035);
+    opacity: 0.2;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes signal {
+  0%,
+  91%,
+  95%,
+  100% {
+    transform: translateY(0);
+  }
+  92% {
+    transform: translateY(5px);
+  }
+  94% {
+    transform: translateY(-3px);
+  }
+}
+@keyframes glimmer {
+  0%,
+  29%,
+  35%,
+  71%,
+  100% {
+    opacity: 0.8;
+  }
+  31% {
+    opacity: 0.34;
+  }
+  33% {
+    opacity: 0.65;
+  }
+  74% {
+    opacity: 0.45;
+  }
+  79% {
+    opacity: 0.9;
+  }
+}
+@keyframes drift {
+  from {
+    transform: translateX(-4%);
+  }
+  to {
+    transform: translateX(5%);
+  }
+}
+@media (max-width: 700px) {
+  header {
+    padding: 19px 20px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+  nav {
+    width: 100%;
+    justify-content: space-between;
+  }
+  nav a {
+    font-size: 10px;
+    padding: 10px 8px;
+  }
+  .scene-art {
+    background-position: 66% center;
+  }
+  .shade {
+    background:
+      linear-gradient(90deg, #080b0ce8, #080b0c75),
+      linear-gradient(0deg, #080b0c, transparent 80%);
+  }
+  .invitation {
+    padding: 9vh 25px 170px;
+    max-width: 100%;
+  }
+  h1 {
+    font-size: clamp(58px, 15vw, 98px);
+    letter-spacing: -2px;
+  }
+  .hook {
+    font-size: 25px;
+  }
+  .description {
+    font-size: 13px;
+    max-width: 300px;
+  }
+  .actions {
+    gap: 20px;
+  }
+  .enter {
+    padding: 16px;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+  .case-tease {
+    margin-top: 30px;
+  }
+  footer {
+    flex-wrap: wrap;
+    padding: 16px 20px;
+  }
+  footer small {
+    width: 100%;
+  }
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+/* Scene-local motion: the painted world remains anchored. */
+.scene-detail {
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+}
+.transmission .scene-detail {
+  left: 49%;
+  top: 20%;
+  width: 41%;
+  height: 55%;
+  border-radius: 15%;
+  clip-path: polygon(5% 7%, 94% 0, 100% 92%, 0 100%);
+  background: repeating-linear-gradient(0deg, transparent 0 3px, #c3e6dc16 4px);
+  mix-blend-mode: screen;
+  animation: screen-drift 7s linear infinite;
+}
+.file .scene-detail {
+  right: 7%;
+  top: 35%;
+  width: 24%;
+  height: 21%;
+  border: 1px solid #d5c7a138;
+  background: linear-gradient(130deg, #f6ecc51a, transparent 60%);
+  box-shadow: -8px 12px 20px #0003;
+  transform-origin: top right;
+  animation: paper-settle 2.5s cubic-bezier(0.15, 0.7, 0.25, 1) both;
+}
+.inside .scene-detail {
+  inset: 30% -15% 0 25%;
+  background: url("assets/fog-wisps-v1.webp") center/contain no-repeat;
+  opacity: 0.24;
+  animation: natural-fog 24s ease-in-out infinite alternate;
+  mix-blend-mode: screen;
+}
+.transmission .atmosphere {
+  display: none;
+}
+.inside .practical {
+  background:
+    radial-gradient(ellipse at 82% 25%, #efb35c34, transparent 17%),
+    radial-gradient(ellipse at 60% 70%, #e6a84824, transparent 10%);
+}
+@keyframes screen-drift {
+  0%,
+  88%,
+  94%,
+  100% {
+    opacity: 0.5;
+    transform: translateY(0);
+  }
+  89% {
+    opacity: 0.8;
+    transform: translateY(2px);
+  }
+  92% {
+    opacity: 0.3;
+    transform: translateY(-2px);
+  }
+}
+@keyframes paper-settle {
+  from {
+    opacity: 0;
+    transform: perspective(900px) rotateX(7deg) translateY(-8px);
+  }
+  to {
+    opacity: 0.8;
+    transform: perspective(900px) rotateX(0) translateY(0);
+  }
+}
+@keyframes natural-fog {
+  from {
+    transform: translate(-3%, 4%) scale(1.04);
+    opacity: 0.2;
+  }
+  to {
+    transform: translate(8%, -2%) scale(1.12);
+    opacity: 0.32;
+  }
+}
+@media (max-width: 700px) {
+  .transmission .scene-detail {
+    left: 30%;
+    top: 23%;
+    width: 69%;
+    height: 40%;
+    opacity: 0.3;
+  }
+  .inside .scene-detail {
+    inset: 35% -35% 0 0;
+  }
+  .file .scene-detail {
+    right: 3%;
+    top: 45%;
+    width: 45%;
+    height: 18%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-detail {
+    animation: none !important;
+  }
+}
+
+/* Light belongs to the photographed paper; avoid an artificial floating rectangle. */
+.file .scene-detail {
+  border: 0;
+  box-shadow: none;
+  background: radial-gradient(ellipse at 70% 20%, #f3d9a418, transparent 65%);
+  right: 0;
+  top: 15%;
+  width: 60%;
+  height: 65%;
+  animation: paper-settle 2.5s ease-out both;
+  pointer-events: none;
+}
+
+.inside .scene-detail {
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black 20%,
+    black 85%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    black 20%,
+    black 85%,
+    transparent
+  );
+}

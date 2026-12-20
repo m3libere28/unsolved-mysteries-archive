@@ -1,0 +1,58 @@
+# Isolated milestone audit — December 20, 2026
+
+This is a checkpoint, not full project completion. Preview http://localhost:8081/index.html . Branch codex/folder-atlas; shared main/root Pages publication prohibited. This report is part of the checkpoint commit; use git rev-parse HEAD for its exact commit rather than a self-referential embedded hash.
+
+## Exact coverage
+
+{
+  "catalogPages": 411,
+  "independentlyReviewed": 102,
+  "awaitingReview": 309,
+  "inDepthDossiers": 105,
+  "awaitingInDepthDossier": 306,
+  "mappedCityReferences": 79,
+  "withoutCoordinates": 332,
+  "filesWithSourcedImagery": 57,
+  "indexArtworkFallback": 346,
+  "scope": "Official public-gallery records, not a verified list of every broadcast segment.",
+  "caseLinkedYouTubeReferences": 380,
+  "uploadMetadataReviewedYouTubeMatches": 7,
+  "publisherOnlyYouTubeLinks": 373,
+  "awaitingYouTubeMatch": 31,
+  "outcomesUnconfirmedAfterReview": 36,
+  "originalContextIllustrations": 8,
+  "sourceDerivedChapterDiagrams": 1644,
+  "chapterVisualSurfaces": 2055,
+  "broadcastCandidateOccurrences": 1774,
+  "broadcastIndexScope": "Secondary subject groups, including repeats and aliases; not independently verified unique case files."
+}
+
+411 is the official public-gallery record count, not a verified all-broadcast unique case census. The 1,774 supplementary occurrences include repeats, aliases and grouped subjects. 57 sourced images =29 case/archival/composite +28 context photos; 8 generated context illustrations remain labeled. Diagrams/visual surfaces are not authentic photos or research-complete dossiers. 79 public city references occupy76 coordinate points, never exact private addresses.
+
+## Implemented and checked
+
+Responsive cinematic main Stack tribute hero preserved; organic fog, bounded irregular background/floor light, actual title glyph displacement; pause/reduced-motion; native user MP3 with mute/stop/volume. No Suno card or hum. Discovery search/filter/shareable Folder/Map state and geographic Leaflet/OSM map with clusters and sourced approximate-location list remain.
+
+Grid folder lifts into portrait overlay; top-hinged cover, real readable HTML chapters and snapshot-textured physical sheet turns; direct tabs, previous/next, per-file memory, Escape/focus return. First-use tan snapshot origin corrected without scrolling live archive; slow/blocked captures now expose real DOM instead of decorative fabricated text. Mobile framing compacted. Image hover preview plus touch/keyboard zoom retains captions/provenance. Story has compact Watch here only with concrete source-linked video reference; Sources distinguishes metadata-reviewed vs publisher-linked. Unknown finding dates are explicitly not established.
+
+Chapter visuals and varied aged-paper textures exist for every gallery file, but346 Story images remain typographic index art. Documentary content is still partial. Roswell includes deeper original synthesis and official explanations; blocked PDF acquisition was not fabricated.
+
+User explicitly requested fully rendered working versions of all three splash concepts. concepts.html?concept=transmission/file/inside provides semantic DOM text, separate illustrated scenes, motion, audio and actual Enter/Search links. Current intro and main unchanged; final splash direction awaits selection.
+
+## Verification and rating
+
+Data compiler assertions pass; modified JS syntax and git diff whitespace checked. Three prototype routes checked1440/390 with no overflow/pageerrors; audio playback, pause/resume, Stop reset and main-entry navigation passed. Publisher-only watch record and known/unknown-date dossiers tested390 reduced-motion without null/undefined leaks. Folder normal/reduced/blocked-library tested320/390 plus desktop with keyboard Next/Escape/focus return. Independent bounded score8.7/10, target9 unmet; research/INDEPENDENT_FOLDER_CURRENT.md. Reviewer withheld full temporal endorsement because recordings were not watched fully.
+
+Remaining folder quality gaps:390 Story columns still narrow and persistent status/header dominates; repeated distress appears theatrical. Real-device Safari, screen-reader speech, sustained low-end GPU/network testing remain incomplete. Tree-sway prototype remains disabled/unaccepted due seams/ghosting. Final splash selection pending. Research309 unreviewed,306 unexpanded;332 unmapped;346 index-art fallbacks;31 unmatched YouTube. No universal9/10 or comprehensive archive claim.
+
+## Current proof artifacts (absolute paths)
+
+C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive/folder-grid-desktop.png
+C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive/folder-popup-open-desktop.png
+C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive/artifacts/independent-390-normal-open.png
+C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive/artifacts/independent-1440-normal-curl.png
+C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive/artifacts/splash-transmission-1440.png
+C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive/artifacts/splash-file-1440.png
+C:/Users/m3lib/Documents/ChatGPT/Unsolved Mysteries - Codex Archive/artifacts/splash-inside-1440.png
+
+Root canonical folder captures predate latest compact-phone tweaks; independent artifacts reflect those tweaks. Splash working clips predate small feathering/rectangle cleanup, still describe interaction; final screenshots updated. User Downloads/source audio preserved, active copied MP3 previously committed at2e753a2 by explicit request. No new personal audio or unrelated files staged.

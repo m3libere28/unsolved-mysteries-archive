@@ -279,7 +279,7 @@
     el("map-fit").onclick = fit;
     el("map-reset").onclick = () => map && map.setView([39, -98], 4);
     try {
-      const r = await fetch("locations.json");
+      const r = await fetch("locations.json",{cache:'no-cache'});
       if (!r.ok) throw Error("Locations unavailable");
       const data = await r.json();
       locations = Array.isArray(data) ? data : data.locations || [];

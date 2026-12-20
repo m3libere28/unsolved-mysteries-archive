@@ -1,3 +1,11 @@
+# Current watch-reference coverage
+
+380 of 411 official gallery records now have concrete case-to-video references. Seven are upload-metadata-reviewed; 373 additional references are extracted from explicit watch paragraphs on the corresponding official series case page. There are 31 unmatched records. No segment timestamps are invented. The publisher establishes association, not current playback availability, upload ownership or edition numbering.
+
+The full-gallery importer respects robots, paces requests globally at 350ms and stops on 403/429; no video/audio downloads or extraction. research/watch-import-coverage.json records retrieval evidence; watch-links.json preserves the original seven metadata-reviewed records. Compact Watch here appears on Story; limitations and source provenance remain on Sources.
+
+## Historical initial subset notes (superseded counts)
+
 # Verified watch-link subset
 
 Checked 2026-12-20; tool clock confirmed this date (13:56 UTC). Six catalog cases matched to actual full-episode uploads from verified FilmRise True Crime / Unsolved Mysteries - Full Episodes channels. Metadata and descriptions were read through current web search results; direct YouTube opening sometimes returned unavailable to the tool. Playback, regional access and future availability are not guaranteed. No downloads or media extraction performed.

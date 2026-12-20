@@ -1,0 +1,202 @@
+[
+  {
+    "id": "socorro-ufo",
+    "lat": 34.05139,
+    "lng": -106.88833,
+    "place": "Socorro, New Mexico",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/socorro-ufo/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Socorro,_New_Mexico",
+    "locationNote": "Reported encounter town. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "no-ride-home",
+    "lat": 38.34694,
+    "lng": -94.76222,
+    "place": "La Cygne, Kansas",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/no-ride-home/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/La_Cygne,_Kansas",
+    "locationNote": "Town near party and disappearance. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "tracey-kirkpatrick",
+    "lat": 39.43111,
+    "lng": -77.39722,
+    "place": "Frederick, Maryland",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/tracey-kirkpatrick/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Frederick,_Maryland",
+    "locationNote": "City of homicide. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "robert-fisher",
+    "lat": 33.49306,
+    "lng": -111.92611,
+    "place": "Scottsdale, Arizona",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/robert-fisher/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Scottsdale,_Arizona",
+    "locationNote": "City associated with family deaths investigation. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "tara-breckenridge",
+    "lat": 29.75667,
+    "lng": -95.36528,
+    "place": "Houston, Texas",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/tara-breckenridge/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Houston",
+    "locationNote": "Work and disappearance city. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "gloria-schulze",
+    "lat": 33.49306,
+    "lng": -111.92611,
+    "place": "Scottsdale, Arizona",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/gloria-schulze/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Scottsdale,_Arizona",
+    "locationNote": "Angela Maher hometown and original collision narrative, not later Canadian fugitive location. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "alcatraz-escape",
+    "lat": 37.7775,
+    "lng": -122.41639,
+    "place": "San Francisco, California",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/alcatraz-escape/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/San_Francisco",
+    "locationNote": "Mainland municipality orientation for island prison, not prison or claimed landing site. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "shroud-of-turin",
+    "lat": 45.07917,
+    "lng": 7.67611,
+    "place": "Turin, Italy",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/shroud-of-turin/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Turin",
+    "locationNote": "City associated with cloth, not asserted manufacture location. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "victor-gerena",
+    "lat": 41.76778,
+    "lng": -72.75389,
+    "place": "West Hartford, Connecticut",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/victor-gerena/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/West_Hartford,_Connecticut",
+    "locationNote": "Armored-car terminal robbery municipality. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "scott-johnson",
+    "lat": 35.11556,
+    "lng": -114.58861,
+    "place": "Bullhead City, Arizona",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/scott-johnson/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Bullhead_City,_Arizona",
+    "locationNote": "Fatal1974 childhood fire municipality, not unrelated Australian case. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "su-taraskiewicz",
+    "lat": 42.36028,
+    "lng": -71.05778,
+    "place": "Boston, Massachusetts",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/su-taraskiewicz/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Boston",
+    "locationNote": "Logan Airport workplace city, not body-recovery location. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "randy-mark-yager",
+    "lat": 41.59056,
+    "lng": -87.34694,
+    "place": "Gary, Indiana",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/randy-mark-yager/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Gary,_Indiana",
+    "locationNote": "Margie Jelovcic historical home and work city, not later capture location. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "timothy-coombs",
+    "lat": 36.64222,
+    "lng": -94.43528,
+    "place": "Anderson, Missouri",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/timothy-coombs/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Anderson,_Missouri",
+    "locationNote": "Alleged shooting town named in case narrative, not inconsistent Arkansas headline. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "rhonda-hinson",
+    "lat": 35.74417,
+    "lng": -81.54833,
+    "place": "Valdese, North Carolina",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/rhonda-hinson/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Valdese,_North_Carolina",
+    "locationNote": "Victim hometown and drive-home narrative reference, not roadway site. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "sally-mcnelly-shane-stewart",
+    "lat": 31.44278,
+    "lng": -100.45028,
+    "place": "San Angelo, Texas",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/sally-mcnelly-shane-stewart/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/San_Angelo,_Texas",
+    "locationNote": "Hometown reunion reference, not lake or remains site. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "mahfuz-huq",
+    "lat": 41.54083,
+    "lng": -84.92028,
+    "place": "Hamilton, Indiana",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/mahfuz-huq/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Hamilton,_Indiana",
+    "locationNote": "Todd Kelley homicide town. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "edward-harold-bell",
+    "lat": 29.67611,
+    "lng": -95.17389,
+    "place": "Pasadena, Texas",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/edward-harold-bell/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Pasadena,_Texas",
+    "locationNote": "Larry Dickens homicide city. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "mickey-trudy-thompson",
+    "lat": 34.14944,
+    "lng": -117.97444,
+    "place": "Bradbury, California",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/mickey-trudy-thompson/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Bradbury,_California",
+    "locationNote": "Couple homicide municipality. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "sabrina-aisenberg",
+    "lat": 27.945,
+    "lng": -82.45833,
+    "place": "Tampa area, Florida",
+    "accuracy": "Approximate metropolitan reference",
+    "sourceUrl": "https://unsolved.com/gallery/sabrina-aisenberg/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Tampa,_Florida",
+    "locationNote": "Metropolitan orientation only: source says Tampa suburb, not claim home was inside city limits. Public municipality reference only; not a precise home, incident or search-site coordinate."
+  },
+  {
+    "id": "cindy-song",
+    "lat": 40.79365111,
+    "lng": -77.86265639,
+    "place": "State College, Pennsylvania",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://www.statecollege.com/articles/local-news/vanished-the-story-of-hyun-jong-cindy-song/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/State_College,_Pennsylvania",
+    "locationNote": "Public municipality orientation for disappearance and college community, supported by local reporting quoting Ferguson Township police. Not apartment, nightclub or search-site coordinate."
+  }
+]

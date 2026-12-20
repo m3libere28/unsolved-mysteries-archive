@@ -9,10 +9,11 @@ Run `python -m http.server 8081`. The site is static, with no build dependencies
 ## Honest coverage
 
 - 411 official public-gallery records, matching that gallery's sitemap/listing at retrieval on December 20, 2026. Some pages discuss overlapping events. This is NOT a verified list of every broadcast segment, season or podcast episode.
-- 74 source-reviewed records; 337 await review. Eighteen reviewed files still have no independently verified disposition, including ten additional source checks that establish no new outcome. A checked date is separate from the dated finding; no update found never means unresolved. Live/secondary listing checks are excluded from development sorting and the new-development feed.
-- 33 expanded on-site dossiers with original factual synthesis, sources and chronology. Most expanded profiles contain about 150–250 words of narrative plus facts/chronology; Roswell is a substantially deeper flagship. The remaining 378 still need expansion. Sparse files are explicitly labeled research in progress, rather than filled with invented detail.
-- 59 sourced public city references across 57 coordinate references. Coordinates are approximate public references, never exact private addresses. 352 records remain unmapped.
-- 57 files have sourced imagery: 29 archival subjects/composites and 28 location-context photos. Credits, image type and usage basis appear in each file. The other 354 use distinct factual typographic index art, clearly not evidence. All 411 retain links to original official image sources; uncertain reuse permission means link rather than copy. Remote-image failures disclose the fallback.
+- 102 source-reviewed records; 309 await review. 36 reviewed outcomes remain unconfirmed. Unknown finding dates remain unknown; checked dates are separate. No-update findings never establish an open case.
+- 105 expanded original on-site dossiers; 306 need expansion. Most have roughly 190–280 words plus facts/chronology; Roswell is deeper. This is substantial partial coverage, not archive-wide completion.
+- 79 sourced public city references at 76 unique coordinate points; 332 unmapped. Public city references never certify exact incident/private address precision.
+- 57 sourced Story images (29 case/archival/composite, 28 location-context), plus 8 explicitly labeled original context illustrations. 346 use index artwork. Four source-derived diagrams per record provide chapter visuals, not authentic evidence or additional case photography.
+- 380 case-linked YouTube references: 7 upload-metadata-reviewed; 373 directly publisher-linked, with playback/upload metadata/timing not independently checked. 31 unmatched.
 
 `editorial-coverage.json` and `editorial-queue.json` track depth, review, imagery and map gaps for every record. These are progress reports, not a claim that the archive-wide work is finished.
 
@@ -26,7 +27,7 @@ Search is available in the hero and compact discovery controls. Folder/Map view 
 
 Files remember their chapter locally and provide direct chapter tabs as well as turns. Source-backed timeline events expand, a dated What changed section links to developments, and images can be inspected/zoomed with provenance. Authentic document/clipping acquisition remains incomplete: two official Roswell PDFs returned 403; no substitute document image was fabricated. Three curated development cards use actual dated events, not live-notice check dates.
 
-Six files link to metadata-verified authorized YouTube uploads of episodes containing the case. No unverified timestamps or playback claims. A lazy supplemental episode guide indexes 1,774 candidate subject-group occurrences (1,311 normalized labels) from dated pre-2008 secondary-source rows. It includes updates/repeats/joint subjects; 320 ambiguous groups are quarantined. These are not 1,774 unique verified cases and do not establish complete broadcast coverage. See research/broadcast-scope-audit.json and research/WATCH_LINKS.md.
+380 files carry case-to-video references with verification levels described above. No unverified timestamps or playback claims. A lazy supplemental episode guide indexes 1,774 candidate subject-group occurrences (1,311 normalized labels) from dated pre-2008 secondary-source rows. It includes updates/repeats/joint subjects; 320 ambiguous groups are quarantined. These are not 1,774 unique verified cases and do not establish complete broadcast coverage. See research/broadcast-scope-audit.json and research/WATCH_LINKS.md.
 
 Each of the 411 files has four additional source-derived editorial diagrams, one per non-Story chapter (1,644 diagrams). Story retains the 57 sourced images or 354 original index illustrations. This supplies 2,055 renderable chapter visual surfaces, not 2,055 photographs or fully researched narratives. Missing events/coordinates/developments are explicit gaps, not invented content. Generated aged-paper materials add fibers/creases/edge wear with deterministic variations; the reading text remains selectable.
 
@@ -54,3 +55,7 @@ Shareable state: https://developer.mozilla.org/en-US/docs/Web/API/History/replac
 Touch targets: https://www.w3.org/WAI/WCAG22/Techniques/css/C44
 
 Specialists actually used: visual/material/3D, factual case editing, imagery sourcing, UI research, performance/accessibility testing, and independent quality review, coordinated by the implementation lead. This fan project is not affiliated with the series or host's estate.
+
+## Interactive entrance comparison
+
+User requested working versions of all three concepts after reviewing mockups. Visit concepts.html?concept=transmission, concepts.html?concept=file, or concepts.html?concept=inside. These prototypes do not replace intro.html or the main Stack hero. Final concept selection is pending.

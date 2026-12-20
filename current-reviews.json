@@ -680,6 +680,410 @@
     ]
   },
   {
+    "id": "13-minutes",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/13-minutes/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/13-minutes/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "aileen-conway",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/aileen-conway/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/aileen-conway/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "alicia-showalter",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2026-03-02",
+    "statusSummary": "March 2026 reporting quotes Virginia State Police describing active investigative work and renewing the appeal. No conviction established.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "March 2026 reporting quotes Virginia State Police describing active investigative work and renewing the appeal. No conviction established.",
+        "url": "https://cvillerightnow.com/news/208802-state-police-put-out-showalter-reynolds-suspect-appeal-on-30th-anniversary-of-rt-29-abduction/",
+        "source": "Cville Right Now — Virginia State Police anniversary appeal",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/alicia-showalter/"
+      },
+      {
+        "title": "Cville Right Now — Virginia State Police anniversary appeal",
+        "url": "https://cvillerightnow.com/news/208802-state-police-put-out-showalter-reynolds-suspect-appeal-on-30th-anniversary-of-rt-29-abduction/"
+      }
+    ],
+    "findingDate": "2026-03-02"
+  },
+  {
+    "id": "blair-adams",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Knox County Sheriff continues to publish an identity-matched homicide cold-case appeal; no new lead or disposition announced by that page.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Knox County Sheriff continues to publish an identity-matched homicide cold-case appeal; no new lead or disposition announced by that page.",
+        "url": "https://knoxsheriff.org/investigations-cold-case-homicides/",
+        "source": "Knox County Sheriff — homicide cold cases",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/blair-adams/"
+      },
+      {
+        "title": "Knox County Sheriff — homicide cold cases",
+        "url": "https://knoxsheriff.org/investigations-cold-case-homicides/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "bobby-fuller",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/bobby-fuller/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/bobby-fuller/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "chaim-weiss",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/chaim-weiss/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/chaim-weiss/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "chance-wackerhagen",
+    "checked": "2026-12-20",
+    "status": "Missing person appeal",
+    "statusAsOf": "2016-05-17",
+    "statusSummary": "NCMEC publishes a missing-child appeal. Texas DPS’s 2016 release says evidence indicates both father and son were victims of foul play, revising an older abduction framing.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "NCMEC publishes a missing-child appeal. Texas DPS’s 2016 release says evidence indicates both father and son were victims of foul play, revising an older abduction framing.",
+        "url": "https://www.dps.texas.gov/news/dps-seeks-leads-1993-murder-missing-persons-case-caldwell-county",
+        "source": "Texas DPS — revised foul-play assessment",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/chance-wackerhagen/"
+      },
+      {
+        "title": "Texas DPS — revised foul-play assessment",
+        "url": "https://www.dps.texas.gov/news/dps-seeks-leads-1993-murder-missing-persons-case-caldwell-county"
+      },
+      {
+        "title": "NCMEC — Chance Lee Wackerhagen missing-child poster",
+        "url": "https://www.missingkids.org/poster/NCMC/788061/1"
+      }
+    ],
+    "findingDate": "2016-05-17"
+  },
+  {
+    "id": "charlotte-pollis",
+    "checked": "2026-12-20",
+    "status": "Missing person appeal",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Ohio Attorney General publishes an identity-matched missing-person appeal under Charlotteal Pollis. No resolution announced by the poster.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Ohio Attorney General publishes an identity-matched missing-person appeal under Charlotteal Pollis. No resolution announced by the poster.",
+        "url": "https://www.ohioattorneygeneral.gov/MissingPersonsPoster.aspx?classname=Custom.MissingPersonsDatabase&printpath=%2FFiles%2FLaw-Enforcement%2FInvestigator%2FOhio-Missing-Persons%2FMissing-Adults-1%2FPollis",
+        "source": "Ohio Attorney General — Charlotteal Pollis",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/charlotte-pollis/"
+      },
+      {
+        "title": "Ohio Attorney General — Charlotteal Pollis",
+        "url": "https://www.ohioattorneygeneral.gov/MissingPersonsPoster.aspx?classname=Custom.MissingPersonsDatabase&printpath=%2FFiles%2FLaw-Enforcement%2FInvestigator%2FOhio-Missing-Persons%2FMissing-Adults-1%2FPollis"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "christi-jo-nichols",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/christi-jo-nichols/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/christi-jo-nichols/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "cindy-james",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/cindy-james/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/cindy-james/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "crystal-spencer",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://unsolved.com/gallery/crystal-spencer/",
+        "source": "Unsolved Mysteries — historical case account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/crystal-spencer/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "dave-bocks",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Sources checked; not a new case event",
+        "text": "Historical series account checked; no independently verified later case-specific disposition established in this batch.",
+        "url": "https://www.energy.gov/ig/articles/audit-report-ig-0555",
+        "source": "Department of Energy — Fernald production context",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/dave-bocks/"
+      },
+      {
+        "title": "Department of Energy — Fernald production context",
+        "url": "https://www.energy.gov/ig/articles/audit-report-ig-0555"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "john-anthony-quinn",
+    "checked": "2026-12-20",
+    "status": "Deceased fugitive identified",
+    "statusAsOf": "2026-03-25",
+    "sourceAsOf": "2026-03-25",
+    "statusSummary": "Authorities identified John Anthony Quinn after his death in Asheville; the old fugitive appeal no longer describes the full outcome. Identification does not establish a trial conviction.",
+    "developments": [
+      {
+        "date": "2026-03-25",
+        "title": "Deceased fugitive identity confirmed",
+        "text": "Authorities identified John Anthony Quinn after his death in Asheville; the old fugitive appeal no longer describes the full outcome. Identification does not establish a trial conviction.",
+        "url": "https://spectrumlocalnews.com/nc/triad/news/2026/03/25/federal-fugitive-on-the-run-for-over-30-years-identified-after-his-death-in-asheville",
+        "source": "Spectrum News — SBI identification announcement"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Spectrum News — SBI identification announcement",
+        "url": "https://spectrumlocalnews.com/nc/triad/news/2026/03/25/federal-fugitive-on-the-run-for-over-30-years-identified-after-his-death-in-asheville"
+      }
+    ]
+  },
+  {
+    "id": "jeanne-tovrea",
+    "checked": "2026-12-20",
+    "status": "Conviction affirmed; resentencing history",
+    "statusAsOf": "2007-12-11",
+    "sourceAsOf": "2007-12-11",
+    "statusSummary": "The Arizona Supreme Court’s case summary records Harrod’s murder conviction and subsequent penalty-phase proceedings. The conviction and sentencing history must be distinguished; this dated record is not a verified 2026 execution or custody update.",
+    "developments": [
+      {
+        "date": "2007-12-11",
+        "title": "Conviction and resentencing history documented",
+        "text": "The Arizona Supreme Court’s case summary records Harrod’s murder conviction and subsequent penalty-phase proceedings. The conviction and sentencing history must be distinguished; this dated record is not a verified 2026 execution or custody update.",
+        "url": "https://www.azcourts.gov/Portals/0/45/07Summaries/Dec11CR-05-0461-AP.pdf",
+        "source": "Arizona Supreme Court — State v Harrod case summary"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Arizona Supreme Court — State v Harrod case summary",
+        "url": "https://www.azcourts.gov/Portals/0/45/07Summaries/Dec11CR-05-0461-AP.pdf"
+      }
+    ]
+  },
+  {
+    "id": "kevin-poulsen",
+    "checked": "2026-12-20",
+    "status": "Sentence and supervision completed",
+    "statusAsOf": "1999-06",
+    "sourceAsOf": "1999-06",
+    "statusSummary": "A Federal Judicial Center publication records completion of supervised release in June 1999 and his subsequent journalism career. The historical wanted-person presentation is obsolete.",
+    "developments": [
+      {
+        "date": "1999-06",
+        "title": "Federal record confirms supervision completed",
+        "text": "A Federal Judicial Center publication records completion of supervised release in June 1999 and his subsequent journalism career. The historical wanted-person presentation is obsolete.",
+        "url": "https://www.fjc.gov/sites/default/files/2012/SNOBull5.pdf",
+        "source": "Federal Judicial Center — Cyber Crime Supervision"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Federal Judicial Center — Cyber Crime Supervision",
+        "url": "https://www.fjc.gov/sites/default/files/2012/SNOBull5.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jessica-keen",
+    "checked": "2026-12-20",
+    "status": "Convicted; prison sentence",
+    "statusAsOf": "2021",
+    "sourceAsOf": "2021",
+    "statusSummary": "Ohio’s Bureau of Criminal Investigation centennial publication records Marvin Lee Smith’s admission and a sentence of thirty years to life. This is a retrospective official outcome, not a newly imposed 2026 sentence. The source’s contradictory DNA-match year is not repeated.",
+    "developments": [
+      {
+        "date": "2021",
+        "title": "Official retrospective records conviction and sentence",
+        "text": "Ohio’s Bureau of Criminal Investigation centennial publication records Marvin Lee Smith’s admission and a sentence of thirty years to life. This is a retrospective official outcome, not a newly imposed 2026 sentence. The source’s contradictory DNA-match year is not repeated.",
+        "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Background-Check-Publications/100-Years_-A-Century-of-Excellence-and-Advancement",
+        "source": "Ohio Attorney General — BCI centennial history"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Ohio Attorney General — BCI centennial history",
+        "url": "https://www.ohioattorneygeneral.gov/Files/Publications-Files/Background-Check-Publications/100-Years_-A-Century-of-Excellence-and-Advancement"
+      }
+    ]
+  },
+  {
     "id": "adam-hecht",
     "checked": "2026-12-20",
     "status": "Not independently verified",
@@ -1124,6 +1528,326 @@
     ]
   },
   {
+    "id": "agatha-christie",
+    "checked": "2026-12-20",
+    "status": "Person located",
+    "statusAsOf": "1926-12-14",
+    "statusSummary": "National Archives documents recovery alive at Harrogate on December14,1926; motive and psychological explanations are not established by that recovery.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "National Archives documents recovery alive at Harrogate on December 14, 1926; motive and psychological explanations are not established by that recovery.",
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/police-report-disappearance-agatha-christie/",
+        "source": "National Archives — police report",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/agatha-christie/"
+      },
+      {
+        "title": "National Archives — police report",
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/police-report-disappearance-agatha-christie/"
+      }
+    ],
+    "findingDate": "1926-12-14"
+  },
+  {
+    "id": "airliner-crash-at-gander",
+    "checked": "2026-12-20",
+    "status": "Official accident finding; dissent recorded",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Transport Canada discusses the accident in aircraft contamination guidance; competing broadcast theories are not established sabotage.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Transport Canada discusses the accident in aircraft contamination guidance; competing broadcast theories are not established sabotage.",
+        "url": "https://tc.canada.ca/en/aviation/publications/when-doubtsmall-large-aircraft-aircraft-critical-surface-contamination-training-tp-10643/part-1-aircrew-groundcrew-training",
+        "source": "Transport Canada — contamination training",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/airliner-crash-at-gander/"
+      },
+      {
+        "title": "Transport Canada — contamination training",
+        "url": "https://tc.canada.ca/en/aviation/publications/when-doubtsmall-large-aircraft-aircraft-critical-surface-contamination-training-tp-10643/part-1-aircrew-groundcrew-training"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "allagash-abductees",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later resolution established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Historical series account checked; no independently verified later resolution established in this review.",
+        "url": "https://www.apa.org/monitor/2011/01/hypnosis",
+        "source": "American Psychological Association — hypnosis and memory",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/allagash-abductees/"
+      },
+      {
+        "title": "American Psychological Association — hypnosis and memory",
+        "url": "https://www.apa.org/monitor/2011/01/hypnosis"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "belgian-ufo",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later resolution established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Historical series account checked; no independently verified later resolution established in this review.",
+        "url": "https://unsolved.com/gallery/belgian-ufo/",
+        "source": "Unsolved Mysteries — historical witness accounts",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/belgian-ufo/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "bigfoot",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later resolution established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Historical series account checked; no independently verified later resolution established in this review.",
+        "url": "https://abcnews.com/US/fbi-unveils-documents-related-1970s-bigfoot-investigation/story?id=63511477",
+        "source": "ABC News — FBI hair examination",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/bigfoot/"
+      },
+      {
+        "title": "ABC News — FBI hair examination",
+        "url": "https://abcnews.com/US/fbi-unveils-documents-related-1970s-bigfoot-investigation/story?id=63511477"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "canadian-ufo",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later resolution established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Historical series account checked; no independently verified later resolution established in this review.",
+        "url": "https://unsolved.com/gallery/canadian-ufo/",
+        "source": "Unsolved Mysteries — historical account",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/canadian-ufo/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "falcon-lake-ufo",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later resolution established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Historical series account checked; no independently verified later resolution established in this review.",
+        "url": "https://www.canada.ca/en/library-archives/collection/engage-learn/podcasts/discover/episode-054.html",
+        "source": "Library and Archives Canada — Falcon Lake",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/falcon-lake-ufo/"
+      },
+      {
+        "title": "Library and Archives Canada — Falcon Lake",
+        "url": "https://www.canada.ca/en/library-archives/collection/engage-learn/podcasts/discover/episode-054.html"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "ghost-blimp",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later resolution established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Historical series account checked; no independently verified later resolution established in this review.",
+        "url": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/l/l-8-ghost-ship.html",
+        "source": "National Naval Aviation Museum — L-8",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/ghost-blimp/"
+      },
+      {
+        "title": "National Naval Aviation Museum — L-8",
+        "url": "https://www.history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/l/l-8-ghost-ship.html"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "hudson-valley-ufo",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later resolution established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Historical series account checked; no independently verified later resolution established in this review.",
+        "url": "https://unsolved.com/gallery/hudson-valley-ufo/",
+        "source": "Unsolved Mysteries — testimony and pilot explanation",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/hudson-valley-ufo/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "kecksburg-ufo",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later resolution established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Historical series account checked; no independently verified later resolution established in this review.",
+        "url": "https://www.axios.com/local/pittsburgh/2026/07/02/pittsburgh-ufo-sightings-kecksburg",
+        "source": "Axios — Kecksburg and records inquiry",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/kecksburg-ufo/"
+      },
+      {
+        "title": "Axios — Kecksburg and records inquiry",
+        "url": "https://www.axios.com/local/pittsburgh/2026/07/02/pittsburgh-ufo-sightings-kecksburg"
+      }
+    ],
+    "findingDate": null
+  },
+  {
+    "id": "nazca-lines",
+    "checked": "2026-12-20",
+    "status": "Archaeological interpretation",
+    "statusAsOf": "1994",
+    "statusSummary": "UNESCO documents human archaeological heritage and1994 inscription; no claim that every figure’s purpose is established.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "UNESCO documents human archaeological heritage and1994 inscription; no claim that every figure’s purpose is established.",
+        "url": "https://whc.unesco.org/en/list/700/",
+        "source": "UNESCO — Lines and Geoglyphs of Nasca and Palpa",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/nazca-lines/"
+      },
+      {
+        "title": "UNESCO — Lines and Geoglyphs of Nasca and Palpa",
+        "url": "https://whc.unesco.org/en/list/700/"
+      }
+    ],
+    "findingDate": "1994"
+  },
+  {
+    "id": "phoenix-mystery-lights",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": null,
+    "statusSummary": "Undated or contextual source review checked 2026-12-20; this is not a new case event. Historical series account checked; no independently verified later resolution established in this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Historical and contextual sources reviewed",
+        "text": "Historical series account checked; no independently verified later resolution established in this review.",
+        "url": "https://unsolved.com/gallery/phoenix-mystery-lights/",
+        "source": "Unsolved Mysteries — witness accounts and military explanation",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/phoenix-mystery-lights/"
+      }
+    ],
+    "findingDate": null
+  },
+  {
     "id": "gloria-schulze",
     "checked": "2026-12-20",
     "status": "Person located",
@@ -1555,24 +2279,17 @@
   {
     "id": "scott-johnson",
     "checked": "2026-12-20",
-    "status": "Solved",
-    "statusAsOf": "2023-06-08",
-    "statusSummary": "Scott White was sentenced for manslaughter in June 2023, after his earlier murder conviction was overturned. Custody status is not independently updated here.",
-    "developments": [
-      {
-        "date": "2023-06-08",
-        "title": "Manslaughter sentence replaces earlier conviction",
-        "text": "ABC reported a nine-year maximum sentence following White’s manslaughter plea. The sentencing judge did not find an anti-gay motive proved beyond reasonable doubt.",
-        "url": "https://www.abc.net.au/news/2023-06-08/scott-white-sentenced-manslaughter-scott-johnson/102454438",
-        "source": "ABC News Australia"
-      }
-    ],
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "statusSummary": "This file concerns the April 1974 Bullhead City, Arizona, fire that killed two boys. No independently matched present-day investigative outcome is established in this review. A previous Australian same-name case match was incorrect and has been removed.",
+    "developments": [],
     "sources": [
       {
-        "title": "ABC News Australia — Manslaughter sentence replaces earlier conviction",
-        "url": "https://www.abc.net.au/news/2023-06-08/scott-white-sentenced-manslaughter-scott-johnson/102454438"
+        "title": "Official series record — Scott Johnson, Bullhead City, Arizona",
+        "url": "https://unsolved.com/gallery/scott-johnson/"
       }
-    ]
+    ],
+    "reviewLimit": "Case identity checked against the original series account. Agency confirmation of the Arizona case disposition remains required; unrelated Australian court reporting is excluded."
   },
   {
     "id": "tupac-shakur",

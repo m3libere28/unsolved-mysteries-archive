@@ -136,24 +136,17 @@
   {
     "id": "scott-johnson",
     "checked": "2026-12-20",
-    "status": "Solved",
-    "statusAsOf": "2023-06-08",
-    "statusSummary": "Scott White was sentenced for manslaughter in June 2023, after his earlier murder conviction was overturned. Custody status is not independently updated here.",
-    "developments": [
-      {
-        "date": "2023-06-08",
-        "title": "Manslaughter sentence replaces earlier conviction",
-        "text": "ABC reported a nine-year maximum sentence following White’s manslaughter plea. The sentencing judge did not find an anti-gay motive proved beyond reasonable doubt.",
-        "url": "https://www.abc.net.au/news/2023-06-08/scott-white-sentenced-manslaughter-scott-johnson/102454438",
-        "source": "ABC News Australia"
-      }
-    ],
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "statusSummary": "This file concerns the April 1974 Bullhead City, Arizona, fire that killed two boys. No independently matched present-day investigative outcome is established in this review. A previous Australian same-name case match was incorrect and has been removed.",
+    "developments": [],
     "sources": [
       {
-        "title": "ABC News Australia — Manslaughter sentence replaces earlier conviction",
-        "url": "https://www.abc.net.au/news/2023-06-08/scott-white-sentenced-manslaughter-scott-johnson/102454438"
+        "title": "Official series record — Scott Johnson, Bullhead City, Arizona",
+        "url": "https://unsolved.com/gallery/scott-johnson/"
       }
-    ]
+    ],
+    "reviewLimit": "Case identity checked against the original series account. Agency confirmation of the Arizona case disposition remains required; unrelated Australian court reporting is excluded."
   },
   {
     "id": "tupac-shakur",

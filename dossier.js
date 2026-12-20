@@ -63,7 +63,7 @@ window.archiveDossierMarkup = (c, helpers) => {
         )
         .join("")
     : '<p class="review-note">Later developments have not yet been independently verified for this file. Lack of a recorded update does not establish that the case remains unresolved.</p>';
-  const statusHtml = `<section class="status-panel compact-status" data-tone="${reviewTone(r)}" aria-label="Current status review"><p class="status-kicker">SOURCE-DATED STATUS FINDING</p><h3 class="status-title">${e(r?.status || "Awaiting independent review")}</h3><div class="status-dates">${r ? '<span>Finding: <time datetime="' + e(r.statusAsOf) + '">' + e(r.statusAsOf) + '</time></span><span>Checked: <time datetime="' + e(r.checked) + '">' + e(r.checked) + "</time></span>" : "<span>Not yet independently source-reviewed</span>"}</div><details class="status-rationale"><summary>Finding details & limits</summary><p>${e(r?.statusSummary || "This file has not yet been checked against independent current sources. The show label does not establish present status.")}</p></details></section><p class="official-status">Historical series label: <strong>${e(c.status)}</strong> · Independent finding above.</p>`;
+  const statusHtml = `<section class="status-panel compact-status" data-tone="${reviewTone(r)}" aria-label="Current status review"><p class="status-kicker">SOURCE-DATED STATUS FINDING</p><h3 class="status-title">${e(r?.status || "Awaiting independent review")}</h3><div class="status-dates">${r ? '<span>Finding: <time datetime="' + e(r.statusAsOf) + '">' + e(r.statusAsOf || 'Not established') + '</time></span><span>Checked: <time datetime="' + e(r.checked) + '">' + e(r.checked) + "</time></span>" : "<span>Not yet independently source-reviewed</span>"}</div><details class="status-rationale"><summary>Finding details & limits</summary><p>${e(r?.statusSummary || "This file has not yet been checked against independent current sources. The show label does not establish present status.")}</p></details></section><p class="official-status">Historical series label: <strong>${e(c.status)}</strong> · Independent finding above.</p>`;
   const openingLead = rich?.lede || overview[0],
     remainingOverview = rich?.lede ? overview : overview.slice(1);
 
@@ -79,7 +79,7 @@ window.archiveDossierMarkup = (c, helpers) => {
                 .slice()
                 .sort((a, b) => b.date.localeCompare(a.date))[0]?.title ||
                 "No new development established",
-            )}</p><span>Finding ${e(r.statusAsOf)} · checked ${e(r.checked)}</span><button type="button" class="jump-developments">Read the dated findings →</button></aside>`
+            )}</p><span>Finding ${e(r.statusAsOf || "date not established")} · checked ${e(r.checked)}</span><button type="button" class="jump-developments">Read the dated findings →</button></aside>`
           : ""
       }${remainingOverview.map((p) => "<p>" + e(p) + "</p>").join("")}${!rich ? '<p class="review-note">' + (d ? "Expanded historical synopsis" : "Brief catalog synopsis") + " · A full in-depth reading file is still being researched.</p>" : ""}<dl class="case-facts">${facts.map((f) => "<div><dt>" + e(f.label) + "</dt><dd>" + e(f.value) + "</dd></div>").join("")}</dl>`,
     },
@@ -319,7 +319,9 @@ window.bindArchiveDossier = (c) => {
           .querySelector("img")
           .src.includes("/case-index/")
           ? "Inspect the index artwork"
-          : "Inspect the source image";
+          : photo.querySelector("img").src.includes("/case-context/")
+            ? "Inspect the original context illustration"
+            : "Inspect the source image";
         const close = document.createElement("button");
         close.type = "button";
         close.className = "inspection-close";

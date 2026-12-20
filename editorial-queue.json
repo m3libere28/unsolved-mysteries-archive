@@ -2,8 +2,8 @@
   {
     "id": "13-minutes",
     "title": "13 Minutes",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -50,7 +50,7 @@
   {
     "id": "adam-hecht",
     "title": "Adam Hecht",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -58,24 +58,24 @@
   {
     "id": "agatha-christie",
     "title": "Agatha Christie",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
   {
     "id": "aileen-conway",
     "title": "Aileen Conway",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
   },
   {
     "id": "airliner-crash-at-gander",
     "title": "Airliner Crash at Gander",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
@@ -101,20 +101,20 @@
     "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "alicia-showalter",
     "title": "Alicia Showalter",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
   {
     "id": "alie-berrelez",
     "title": "Alie Berrelez",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -122,8 +122,8 @@
   {
     "id": "allagash-abductees",
     "title": "Allagash Abductees",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
@@ -202,7 +202,7 @@
   {
     "id": "anthrax-murder",
     "title": "Anthrax Murder",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -266,8 +266,8 @@
   {
     "id": "belgian-ufo",
     "title": "Belgian UFO",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -306,8 +306,8 @@
   {
     "id": "bigfoot",
     "title": "Bigfoot",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -346,15 +346,15 @@
   {
     "id": "blair-adams",
     "title": "Blair Adams",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
   },
   {
     "id": "bobbie-jo-oberholzer-annette-kay-schnee",
     "title": "Bobbie Jo Oberholzer & Annette Kay Schnee",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -362,8 +362,8 @@
   {
     "id": "bobby-fuller",
     "title": "Bobby Fuller",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -394,7 +394,7 @@
   {
     "id": "bonnie-haim",
     "title": "Bonnie Haim",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -402,7 +402,7 @@
   {
     "id": "boston-strangler",
     "title": "Boston Strangler",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
     "mapped": true
@@ -458,8 +458,8 @@
   {
     "id": "canadian-ufo",
     "title": "Canadian UFO",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -522,8 +522,8 @@
   {
     "id": "chaim-weiss",
     "title": "Chaim Weiss",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -538,8 +538,8 @@
   {
     "id": "chance-wackerhagen",
     "title": "Chance Wackerhagen",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -570,8 +570,8 @@
   {
     "id": "charlotte-pollis",
     "title": "Charlotte Pollis",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -586,8 +586,8 @@
   {
     "id": "christi-jo-nichols",
     "title": "Christi Jo Nichols",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -602,18 +602,18 @@
   {
     "id": "cindy-james",
     "title": "Cindy James",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
   {
     "id": "cindy-song",
     "title": "Cindy Song",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "civil-war-ghosts",
@@ -650,8 +650,8 @@
   {
     "id": "crystal-spencer",
     "title": "Crystal Spencer",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -666,7 +666,7 @@
   {
     "id": "cynthia-anderson",
     "title": "Cynthia Anderson",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -682,7 +682,7 @@
   {
     "id": "dale-kerstetter",
     "title": "Dale Kerstetter",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -746,8 +746,8 @@
   {
     "id": "dave-bocks",
     "title": "Dave Bocks",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -946,10 +946,10 @@
   {
     "id": "edward-harold-bell",
     "title": "Edward Harold Bell",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "eliot-ness",
@@ -962,7 +962,7 @@
   {
     "id": "elizabeth-campbell",
     "title": "Elizabeth Campbell",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -986,7 +986,7 @@
   {
     "id": "eric-rudolph",
     "title": "Eric Rudolph",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
     "mapped": true
@@ -1002,8 +1002,8 @@
   {
     "id": "falcon-lake-ufo",
     "title": "Falcon Lake UFO",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
@@ -1098,8 +1098,8 @@
   {
     "id": "ghost-blimp",
     "title": "Ghost Blimp",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -1125,7 +1125,7 @@
     "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "gordon-jackie-mcallister",
@@ -1146,7 +1146,7 @@
   {
     "id": "gordon-page-jr",
     "title": "Gordon Page, Jr.",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -1154,7 +1154,7 @@
   {
     "id": "green-river-killings",
     "title": "Green River Killings",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -1194,8 +1194,8 @@
   {
     "id": "hudson-valley-ufo",
     "title": "Hudson Valley UFO",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
@@ -1226,7 +1226,7 @@
   {
     "id": "i-70-serial-killer",
     "title": "I-70 Serial Killer",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -1250,7 +1250,7 @@
   {
     "id": "ira-einhorn",
     "title": "Ira Einhorn",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
     "mapped": true
@@ -1322,7 +1322,7 @@
   {
     "id": "jay-cook-and-tanya-van-cuylenborg",
     "title": "Jay Cook and Tanya Van Cuylenborg",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -1362,8 +1362,8 @@
   {
     "id": "jeanne-tovrea",
     "title": "Jeanne Tovrea",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -1394,7 +1394,7 @@
   {
     "id": "jeremy-bright",
     "title": "Jeremy Bright",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -1402,7 +1402,7 @@
   {
     "id": "jesse-james-hollywood",
     "title": "Jesse James Hollywood",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
     "mapped": true
@@ -1410,8 +1410,8 @@
   {
     "id": "jessica-keen",
     "title": "Jessica Keen",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
   },
@@ -1458,7 +1458,7 @@
   {
     "id": "jodi-huisentruit",
     "title": "Jodi Huisentruit",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
     "mapped": true
@@ -1490,7 +1490,7 @@
   {
     "id": "john-and-linda-sohus",
     "title": "John and Linda Sohus",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -1498,8 +1498,8 @@
   {
     "id": "john-anthony-quinn",
     "title": "John Anthony Quinn",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -1554,7 +1554,7 @@
   {
     "id": "joyce-chiang",
     "title": "Joyce Chiang",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -1562,7 +1562,7 @@
   {
     "id": "joyce-mclain",
     "title": "Joyce McLain",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -1634,8 +1634,8 @@
   {
     "id": "kecksburg-ufo",
     "title": "Kecksburg UFO",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
@@ -1682,8 +1682,8 @@
   {
     "id": "kevin-poulsen",
     "title": "Kevin Poulsen",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
@@ -1698,7 +1698,7 @@
   {
     "id": "kimberly-pandelios",
     "title": "Kimberly Pandelios",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -1786,7 +1786,7 @@
   {
     "id": "lauria-bible-ashley-freeman",
     "title": "Lauria Bible & Ashley Freeman",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -1794,7 +1794,7 @@
   {
     "id": "leah-roberts",
     "title": "Leah Roberts",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -1890,7 +1890,7 @@
   {
     "id": "lisa-ziegert",
     "title": "Lisa Ziegert",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -1930,15 +1930,15 @@
   {
     "id": "mahfuz-huq",
     "title": "Mahfuz Huq",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "margo-freshwater",
     "title": "Margo Freshwater",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -2114,10 +2114,10 @@
   {
     "id": "mickey-trudy-thompson",
     "title": "Mickey & Trudy Thompson",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "mike-emert",
@@ -2162,7 +2162,7 @@
   {
     "id": "molly-bish",
     "title": "Molly Bish",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -2186,7 +2186,7 @@
   {
     "id": "morgan-nick",
     "title": "Morgan Nick",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -2274,8 +2274,8 @@
   {
     "id": "nazca-lines",
     "title": "Nazca Lines",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
@@ -2301,7 +2301,7 @@
     "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "noahs-ark-2",
@@ -2346,7 +2346,7 @@
   {
     "id": "oneal-moore",
     "title": "O\u2019Neal Moore",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -2394,7 +2394,7 @@
   {
     "id": "patricia-meehan",
     "title": "Patricia Meehan",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
     "mapped": true
@@ -2474,8 +2474,8 @@
   {
     "id": "phoenix-mystery-lights",
     "title": "Phoenix Mystery Lights",
-    "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "readingState": "in-depth",
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
   },
@@ -2546,7 +2546,7 @@
   {
     "id": "ralph-probst",
     "title": "Ralph Probst",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -2562,10 +2562,10 @@
   {
     "id": "randy-mark-yager",
     "title": "Randy Mark Yager",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "ray-hickenbotham",
@@ -2594,10 +2594,10 @@
   {
     "id": "rhonda-hinson",
     "title": "Rhonda Hinson",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "richard-bare",
@@ -2637,7 +2637,7 @@
     "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "robert-hamrick",
@@ -2698,10 +2698,10 @@
   {
     "id": "sabrina-aisenberg",
     "title": "Sabrina Aisenberg",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "sacramento-serial-rapist",
@@ -2730,10 +2730,10 @@
   {
     "id": "sally-mcnelly-shane-stewart",
     "title": "Sally McNelly & Shane Stewart",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "salvatore-caruana",
@@ -2746,10 +2746,10 @@
   {
     "id": "scott-johnson",
     "title": "Scott Johnson",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "scott-merz",
@@ -2805,7 +2805,7 @@
     "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "skeleton-canyon-treasure",
@@ -2837,7 +2837,7 @@
     "readingState": "in-depth",
     "reviewed": false,
     "hasSourcedImage": true,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "something-in-the-sky",
@@ -2938,10 +2938,10 @@
   {
     "id": "su-taraskiewicz",
     "title": "Su Taraskiewicz",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "su-ya-kim",
@@ -2986,10 +2986,10 @@
   {
     "id": "tara-breckenridge",
     "title": "Tara Breckenridge",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "tatum-family-ghost",
@@ -3074,10 +3074,10 @@
   {
     "id": "timothy-coombs",
     "title": "Timothy Coombs",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "tom-dixon",
@@ -3125,7 +3125,7 @@
     "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "tsunami-spirits",
@@ -3162,10 +3162,10 @@
   {
     "id": "victor-gerena",
     "title": "Victor Gerena",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "victorios-peak-treasure",

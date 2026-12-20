@@ -857,3 +857,30 @@ body:has(#detail[open]) {
 .physical-reader.wear-3 .reader-closed-cover {
   background-image: url("assets/3d/folder-cover-surface-xy.webp");
 }
+
+/* Compact phone frame: preserve generous type and touch targets, reserve height
+   for the actual scrollable documentary rather than permanent chrome. */
+@media (max-width: 520px) {
+  .physical-reader .file-heading { padding-bottom: 5px; }
+  .physical-reader .file-heading .eyebrow { margin-bottom: 5px; }
+  .physical-reader .file-heading h2 { font-size: 32px; }
+  .physical-reader .dossier-tabs {
+    margin-bottom: 6px;
+    padding-top: 2px;
+    padding-bottom: 3px;
+  }
+  .physical-reader .dossier-tabs button { min-height: 44px; padding-block: 8px; }
+  .physical-reader .chapter-controls { padding-top: 6px; padding-bottom: 0; }
+  .physical-reader .chapter-controls button { min-height: 44px; }
+  .physical-reader .detail-actions { gap: 8px; }
+  .physical-reader .detail-actions button { min-height: 44px; }
+  .physical-reader .reader-art-note { line-height: 1.25 !important; }
+  .physical-reader .page-inner .compact-status { padding: 8px 10px; margin-bottom: 8px; }
+  .physical-reader .page-inner .compact-status .status-title { font-size: 21px; }
+  .physical-reader .page-inner .official-status { margin-bottom: 8px; }
+}
+@media (max-width: 360px) {
+  .physical-reader .opening-story { grid-template-columns: 1fr; }
+  .physical-reader .opening-story .file-photo { width: 100%; max-width: 190px; margin-inline: auto; }
+  .physical-reader .opening-story .file-photo img { height: 150px; object-fit: contain; }
+}
