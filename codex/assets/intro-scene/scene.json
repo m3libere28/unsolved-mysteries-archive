@@ -2,12 +2,32 @@
   "pipeline": "Blender scene assembly, Unreal Engine offline rendering, browser-projected official player",
   "resources": "docs/INTRO_SCENE_RESOURCES.md",
   "desktop": {
-    "image": "assets/intro-scene/room-desktop.webp",
+    "image": "assets/intro-scene/room-desktop.webp?v=room-scale-dust-4",
+    "mask": "assets/intro-scene/glass-desktop.webp?v=room-scale-dust-4",
+    "airMask": "assets/intro-scene/air-desktop.webp?v=room-scale-dust-4",
     "resolution": [
       2560,
       1440
     ],
     "screenPixelCorners": [
+      [
+        1019.8088845617582,
+        241.406654997728
+      ],
+      [
+        2012.4719788719003,
+        253.54965676521905
+      ],
+      [
+        1989.9557133775008,
+        997.6236264935184
+      ],
+      [
+        1028.2339780215432,
+        1025.5771467058526
+      ]
+    ],
+    "flatPlayerCorners": [
       [
         1064.8377658609386,
         278.79505750501625
@@ -27,12 +47,32 @@
     ]
   },
   "mobile": {
-    "image": "assets/intro-scene/room-phone.webp",
+    "image": "assets/intro-scene/room-phone.webp?v=room-scale-dust-4",
+    "mask": "assets/intro-scene/glass-phone.webp?v=room-scale-dust-4",
+    "airMask": "assets/intro-scene/air-phone.webp?v=room-scale-dust-4",
     "resolution": [
       1080,
       1600
     ],
     "screenPixelCorners": [
+      [
+        -1.3052519647346372,
+        380.4339217245579
+      ],
+      [
+        1080.9248952604742,
+        380.4339217245579
+      ],
+      [
+        1080.9248952604742,
+        1214.3631228208542
+      ],
+      [
+        -1.3052519647346372,
+        1214.3631228208542
+      ]
+    ],
+    "flatPlayerCorners": [
       [
         40.37893441361484,
         425.5980798058565

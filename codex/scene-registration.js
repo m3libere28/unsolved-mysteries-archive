@@ -1,6 +1,9 @@
 /* Project the official player into the exact screen exported by the render camera.
    This module is activated only after an approved scene manifest is supplied. */
-window.registerArchiveScene = async function registerArchiveScene(manifestUrl) {
+window.registerArchiveScene = async function registerArchiveScene(
+  manifestUrl,
+  options = {},
+) {
   const scene = document.querySelector("#scene");
   const player = document.querySelector(".television-episodes");
   if (!scene || !player) return;
@@ -12,6 +15,7 @@ window.registerArchiveScene = async function registerArchiveScene(manifestUrl) {
   plate.setAttribute("aria-hidden", "true");
   scene.prepend(plate);
   const small = matchMedia("(max-width: 1100px), (max-aspect-ratio: 6/5)");
+  const phone = matchMedia("(max-width: 700px)");
   const matrix = (q, width, height) => {
     const [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = q;
     const dx1 = x1 - x2,
@@ -44,6 +48,8 @@ window.registerArchiveScene = async function registerArchiveScene(manifestUrl) {
     ].join(",")})`;
   };
   let version = 0;
+  let atmosphere;
+  const atmosphereModule = import("./room-atmosphere.js?v=1");
   const images = new Map();
   const imageFor = (src) => {
     if (!images.has(src)) {
@@ -58,26 +64,53 @@ window.registerArchiveScene = async function registerArchiveScene(manifestUrl) {
   };
   const layout = async () => {
     const current = ++version;
-    const data = small.matches ? manifest.mobile : manifest.desktop;
+    const data = phone.matches ? manifest.mobile : manifest.desktop;
     if (!data || !Array.isArray(data.screenPixelCorners)) return;
     const image = await imageFor(data.image);
+    const mask = options.curved && data.mask ? await imageFor(data.mask) : null;
+    const air = data.airMask ? await imageFor(data.airMask) : null;
     if (current !== version) return;
     const [w, h] = data.resolution;
     const vw = scene.clientWidth,
       vh = scene.clientHeight;
+    document.body.classList.add("has-rendered-room");
+    const flowEnd =
+      scene.querySelector(".hook").getBoundingClientRect().bottom -
+      scene.getBoundingClientRect().top;
     const scale = small.matches
-      ? Math.min(vw, 640) / w
+      ? Math.min(vw, phone.matches ? 640 : 1100) / w
       : Math.min(vw / w, vh / h);
     const ox = (vw - w * scale) / 2;
-    const oy = small.matches ? 170 : (vh - h * scale) / 2;
+    const oy = phone.matches
+      ? 170
+      : small.matches
+        ? flowEnd + 24
+        : (vh - h * scale) / 2;
     plate.style.cssText = `width:${w}px;height:${h}px;background-image:url("${image.src}");transform:translate(${ox}px,${oy}px) scale(${scale});`;
-    const q = data.screenPixelCorners.map(([x, y]) => [
-      x * scale + ox,
-      y * scale + oy,
-    ]);
-    player.style.transform = matrix(q, 640, 480);
+    const viewport = scene.querySelector(".tv-episode-plane");
+    if (mask) {
+      viewport.style.maskImage = `url("${mask.src}")`;
+      viewport.style.maskSize = `${w * scale}px ${h * scale}px`;
+      viewport.style.maskPosition = `${ox}px ${oy}px`;
+      viewport.style.maskRepeat = "no-repeat";
+    }
+    const q = (
+      options.curved
+        ? data.screenPixelCorners
+        : data.flatPlayerCorners || data.screenPixelCorners
+    ).map(([x, y]) => [x * scale + ox, y * scale + oy]);
+    if (options.curved) player.style.transform = matrix(q, 640, 480);
+    else {
+      // A third-party player remains an ordinary, undistorted 4:3 rectangle.
+      const left = Math.max(q[0][0], q[3][0]),
+        right = Math.min(q[1][0], q[2][0]);
+      const top = Math.max(q[0][1], q[1][1]),
+        bottom = Math.min(q[2][1], q[3][1]);
+      const width = Math.min(right - left, ((bottom - top) * 4) / 3),
+        height = (width * 3) / 4;
+      player.style.transform = `translate(${(left + right - width) / 2}px,${(top + bottom - height) / 2}px) scale(${width / 640})`;
+    }
     scene.style.setProperty("--room-bottom", `${oy + h * scale}px`);
-    document.body.classList.add("has-rendered-room");
     if (small.matches) {
       const heading = scene.querySelector(".hook");
       const end =
@@ -88,9 +121,21 @@ window.registerArchiveScene = async function registerArchiveScene(manifestUrl) {
         `${Math.max(24, oy + h * scale - end + 16)}px`,
       );
     }
+    if (air) {
+      const { createRoomAtmosphere } = await atmosphereModule;
+      if (current !== version) return;
+      atmosphere ||= createRoomAtmosphere(plate);
+      atmosphere.update({
+        width: w,
+        height: h,
+        mask: air.src,
+        phone: phone.matches,
+      });
+    }
   };
   new ResizeObserver(layout).observe(scene);
   small.addEventListener("change", layout);
+  phone.addEventListener("change", layout);
   document.fonts.ready.then(layout);
   await layout();
 };

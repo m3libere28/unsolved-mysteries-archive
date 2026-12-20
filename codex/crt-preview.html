@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8" /><meta
+  name="viewport"
+  content="width=device-width"
+/><title>CRT curvature comparison</title
+><link rel="stylesheet" href="crt-preview.css" />
+<main>
+  <h1>CRT effect comparison</h1>
+  <p>
+    Original calibration animation—not show episodes. The grid and moving circle
+    reveal actual pixel curvature, not only rounded corners.
+  </p>
+  <div class="comparison">
+    <section>
+      <h2>Original</h2>
+      <div id="original"></div>
+    </section>
+    <section>
+      <h2>Curved CRT</h2>
+      <div id="curved"></div>
+    </section>
+  </div>
+  <button id="pause">Pause demonstration</button>
+  <p id="status"></p>
+  <p><a href="intro.html">Return to entrance</a></p>
+</main>
+<script type="module">
+  import { createCRT, createOriginalDemoSource } from "./crt-native.js";
+  const s = createOriginalDemoSource();
+  document.querySelector("#original").append(s.canvas);
+  const fx = createCRT(s.canvas, {
+    mount: document.querySelector("#curved"),
+    drawSource: s.draw,
+  });
+  document.querySelector("#status").textContent = fx.supported
+    ? "GPU curvature active · MIT Serenity Shader"
+    : "WebGL unavailable; original image remains available";
+  document.querySelector("#pause").onclick = (e) => {
+    fx.stop();
+    e.target.disabled = true;
+    e.target.textContent = "Demonstration paused";
+  };
+</script>

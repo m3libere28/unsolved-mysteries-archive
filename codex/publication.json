@@ -1,6 +1,6 @@
 {
   "sourceBranch": "codex/folder-atlas",
-  "sourceCommit": "56e298aed07563ea02a33f8d1cc929b4f6dfb1c9",
+  "sourceCommit": "5d6b1b39622f0a0cc99e74f9f14ca03bbe704a95",
   "galleryRecords": 411,
   "sourceReviewed": 102,
   "expandedDossiers": 105,
@@ -8,5 +8,7 @@
   "originalContextIllustrations": 349,
   "imageCoverage": 411,
   "scope": "Isolated Codex archive; root design preserved",
-  "splashPipeline": "Blender scene + Unreal5.8.3 SM6 RTX/Lumen offline plates; exact camera-projected official YouTube player"
+  "splashPipeline": "Blender scene + Unreal5.8.3 SM6 RTX/Lumen offline plates; exact camera-projected official YouTube player",
+  "roomRevision": "Common-scale furnishings, somber volumetric lighting, TV-occluded drifting dust",
+  "crtPreview": "intro.html?crt=demo: MIT shader on original calibration animation; episodes require authorized native media"
 }
