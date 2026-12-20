@@ -42,10 +42,6 @@
   const controls = document.createElement("div");
   controls.className = "music-native-controls";
   controls.setAttribute("aria-label", "Site audio controls");
-  const stop = document.createElement("button");
-  stop.id = "archive-stop-sound";
-  stop.type = "button";
-  stop.textContent = "■ Stop sound";
   const label = document.createElement("label");
   label.textContent = "Volume ";
   const volume = document.createElement("input");
@@ -59,7 +55,7 @@
   const state = document.createElement("span");
   state.setAttribute("role", "status");
   state.setAttribute("aria-live", "polite");
-  controls.append(stop, label, state);
+  controls.append(label, state);
   document.querySelector(".hero").after(controls);
   document.body.append(audio);
   button.hidden = false;
@@ -68,7 +64,6 @@
     const playing = !audio.paused && !muted;
     button.textContent = muted ? "Unmute sound" : "Mute sound";
     button.hidden = audio.paused && !muted;
-    stop.hidden = audio.paused;
     button.setAttribute(
       "aria-label",
       muted ? "Unmute site soundtrack" : "Mute site soundtrack",
@@ -115,7 +110,7 @@
       play();
     }
   };
-  stop.onclick = () => {
+  const stopSound = () => {
     setMute(true);
     audio.pause();
     audio.currentTime = 0;
@@ -139,11 +134,6 @@
     toggle.type = "button";
     toggle.id = "reader-sound";
     toggle.onclick = () => button.click();
-    const halt = document.createElement("button");
-    halt.id = "reader-stop-sound";
-    halt.type = "button";
-    halt.textContent = "Stop sound";
-    halt.onclick = () => stop.click();
     const readerLabel = document.createElement("label");
     readerLabel.textContent = "Volume ";
     const slider = document.createElement("input");
@@ -159,7 +149,7 @@
       volume.oninput();
     };
     readerLabel.append(slider);
-    group.append(toggle, halt, readerLabel);
+    group.append(toggle, readerLabel);
     footer.append(group);
     reflect();
   };
@@ -170,7 +160,7 @@
   mountReaderControls();
   const naturalStart = (event) => {
     if (muted || !awaitingGesture || event.ctrlKey || event.metaKey || event.altKey) return;
-    if (event.target.closest("#sound, #reader-sound, #archive-stop-sound, #reader-stop-sound")) return;
+    if (event.target.closest("#sound, #reader-sound")) return;
     if (event.type === "keydown" && ["Shift", "Control", "Alt", "Meta", "Escape"].includes(event.key)) return;
     play();
   };
@@ -187,7 +177,6 @@
     state.textContent = "Soundtrack unavailable.";
     button.textContent = "Sound unavailable";
     button.disabled = true;
-    stop.disabled = true;
     volume.disabled = true;
   });
   document.addEventListener("visibilitychange", () => {
@@ -198,5 +187,5 @@
   reflect();
   if (!muted) play();
   else state.textContent = "Sound muted — saved preference";
-  window.archiveAudio = { mode: "native", audio, stop: () => stop.click() };
+  window.archiveAudio = { mode: "native", audio, stop: stopSound };
 })();

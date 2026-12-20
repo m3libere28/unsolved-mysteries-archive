@@ -4,6 +4,7 @@
   top: 0;
   transform-origin: 0 0;
   background-size: 100% 100%;
+  filter: brightness(.79) contrast(1.075) saturate(.9);
   pointer-events: none;
   z-index: -1;
   mask-image: linear-gradient(transparent, #000 3%, #000 97%, transparent);
@@ -136,4 +137,13 @@
   .has-rendered-room .rendered-room {
     mask-image: linear-gradient(transparent, #000 10%, #000 92%, transparent);
   }
+}
+
+/* Deep perimeter shadows retain the practical lamp and television as focal lights. */
+.rendered-room::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 55% 48%, transparent 36%, #02050930 72%, #0103059c 100%), linear-gradient(0deg,#02030636,transparent 23%);
 }
