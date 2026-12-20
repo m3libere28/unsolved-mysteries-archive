@@ -1,8 +1,11 @@
 {
   "sourceBranch": "codex/folder-atlas",
-  "sourceCommit": "1a5f391085b870ceac2ebcb9095604e8e446d908",
-  "scope": "Isolated Codex archive; root design preserved",
+  "sourceCommit": "3f6b70a11d7f688ba358843326eef1a9a6164b31",
   "galleryRecords": 411,
   "sourceReviewed": 102,
-  "expandedDossiers": 105
+  "expandedDossiers": 105,
+  "sourcedImages": 62,
+  "originalContextIllustrations": 349,
+  "imageCoverage": 411,
+  "scope": "Isolated Codex archive; root design preserved"
 }

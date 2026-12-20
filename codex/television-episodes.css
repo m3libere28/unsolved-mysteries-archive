@@ -1,0 +1,138 @@
+/* Provider controls and branding remain unobscured. */
+.tv-episode-plane {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1672px;
+  height: 941px;
+  transform-origin: 0 0;
+  pointer-events: none;
+}
+.television-episodes {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 640px;
+  height: 480px;
+  transform-origin: 0 0;
+  pointer-events: auto;
+  background: transparent;
+  box-shadow: 0 0 15px #8bd1bd22;
+}
+.television-episodes iframe {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: saturate(0.78) contrast(1.03);
+}
+.television-episodes button {
+  position: absolute;
+  top: calc(100% + 24px);
+  left: 0;
+  min-height: 44px;
+  background: #ddc697;
+  color: #151c1e;
+  border: 1px solid #977b48;
+  padding: 8px 14px;
+  font: 14px/1.3 sans-serif;
+  cursor: pointer;
+}
+.television-episodes p {
+  position: absolute;
+  top: calc(100% + 75px);
+  left: 0;
+  width: 640px;
+  font: 13px/1.5 sans-serif;
+  color: #eee5d3;
+  text-shadow: 0 1px 3px #000;
+}
+.episode-playing .television-film {
+  visibility: hidden;
+}
+.television-episodes.is-unavailable iframe {
+  visibility: hidden;
+  pointer-events: none;
+}
+.television-episodes.is-unavailable {
+  background: transparent;
+  box-shadow: none;
+}
+.has-episode-player .transmission .scene-detail {
+  display: none;
+}
+@media (max-width: 700px) {
+  .has-episode-player .transmission .scene-art {
+    inset: auto;
+    left: calc(50% - 547px);
+    top: 190px;
+    width: 802px;
+    height: 452px;
+    background-size: 100% 100%;
+    background-position: center;
+    animation: none;
+  }
+  .has-episode-player .transmission .shade {
+    background: linear-gradient(
+      0deg,
+      #080b0c 0%,
+      transparent 35%,
+      transparent 70%,
+      #080b0c 100%
+    );
+  }
+  .has-episode-player .invitation {
+    padding: 20px 25px 140px;
+  }
+  .has-episode-player .invitation .eyebrow,
+  .has-episode-player .description,
+  .has-episode-player .case-tease {
+    display: none;
+  }
+  .has-episode-player h1 {
+    font-size: 58px;
+    margin: 10px 0;
+  }
+  .has-episode-player .hook {
+    margin-top: 310px;
+    font-size: 22px;
+  }
+  .has-episode-player .actions {
+    margin-top: 20px;
+  }
+  .television-episodes p {
+    font-size: 18px;
+  }
+  .television-episodes button {
+    font-size: 20px;
+    min-height: 88px;
+  }
+  .has-episode-player .television-film {
+    object-position: center;
+  }
+}
+
+.crt-glass {
+  position: absolute;
+  inset: 0;
+  background: #020606;
+  clip-path: url(#crt-actual-glass);
+}
+.episode-play-action {
+  min-height: 44px !important;
+  border: 1px solid #ad8b494d !important;
+  cursor: pointer;
+}
+.episode-status {
+  font: 10px/1.5 sans-serif;
+  max-width: 320px;
+  letter-spacing: 0;
+  color: #d7cdb8;
+  margin: 0;
+}
+.episode-playing .episode-status {
+  display: none;
+}
