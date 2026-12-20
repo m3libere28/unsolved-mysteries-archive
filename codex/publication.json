@@ -1,6 +1,6 @@
 {
   "sourceBranch": "codex/folder-atlas",
-  "sourceCommit": "10d41ac58f858722294586232202f64b6dbf1ad5",
+  "sourceCommit": "56e298aed07563ea02a33f8d1cc929b4f6dfb1c9",
   "galleryRecords": 411,
   "sourceReviewed": 102,
   "expandedDossiers": 105,
@@ -8,5 +8,5 @@
   "originalContextIllustrations": 349,
   "imageCoverage": 411,
   "scope": "Isolated Codex archive; root design preserved",
-  "tvGlassMask": "Bowed top/bottom contour applied to playing video"
+  "splashPipeline": "Blender scene + Unreal5.8.3 SM6 RTX/Lumen offline plates; exact camera-projected official YouTube player"
 }

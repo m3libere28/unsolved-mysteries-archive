@@ -430,3 +430,40 @@
 body[data-discovery-view="map"] .mobile-search-shortcut {
   display: none;
 }
+/* Match the archive's readable interface scale. */
+.map-toolbar button,
+.geo-preview button,
+.geo-list-case {
+  font-size: 14px;
+}
+#map-count,
+.map-heading p,
+.geo-category,
+.geo-preview .geo-accuracy,
+.geo-list-case span,
+#map-note,
+.geo-photo figcaption,
+.geo-preview .geo-finding,
+.map-status-key {
+  font-size: 12px;
+}
+.geo-preview p {
+  font-size: 14px;
+  line-height: 1.65;
+}
+.geo-sources a {
+  font-size: 12px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+#case-map .leaflet-control-attribution {
+  font-size: 12px;
+}
+@media (max-width: 760px) {
+  #case-map .leaflet-control-zoom a {
+    width: 44px;
+    height: 44px;
+    line-height: 44px;
+  }
+}

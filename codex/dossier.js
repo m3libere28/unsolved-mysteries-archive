@@ -25,7 +25,8 @@ window.archiveDossierMarkup = (c, helpers) => {
       value: r ? "Checked " + r.checked : "Awaiting independent review",
     },
   ];
-  const image = `<figure class="file-photo"><img data-case-id="${e(c.id)}" src="${e(picture.url)}" alt="${e(picture.alt)}"><figcaption><details class="photo-credit"><summary>${e(picture.kind)} · credit & license</summary>${e(picture.caption)}${picture.sourceUrl ? " · " + link({ title: "Image source", url: picture.sourceUrl }) : ""}${picture.licenseUrl ? " · " + link({ title: "License", url: picture.licenseUrl }) : ""}</details></figcaption></figure>`;
+  const imageLabel = picture.kind.startsWith("AI illustration") ? "AI illustration · details" : /Location/.test(picture.kind) ? "Location photo · details" : /artifact/i.test(picture.kind) ? "Archive artifact · details" : /Authentic/.test(picture.kind) ? "Archive photo · details" : "Illustration · details";
+  const image = `<figure class="file-photo"><img data-case-id="${e(c.id)}" src="${e(picture.url)}" alt="${e(picture.alt)}"><figcaption><details class="photo-credit"><summary>${e(imageLabel)}</summary>${e(picture.caption)}${picture.sourceUrl ? " · " + link({ title: "Image source", url: picture.sourceUrl }) : ""}${picture.licenseUrl ? " · " + link({ title: "License", url: picture.licenseUrl }) : ""}</details></figcaption></figure>`;
   const overview = rich?.overview || [
     d?.intro || c.summary || "The official series archive includes this case.",
   ];
@@ -63,7 +64,10 @@ window.archiveDossierMarkup = (c, helpers) => {
         )
         .join("")
     : '<p class="review-note">Later developments have not yet been independently verified for this file. Lack of a recorded update does not establish that the case remains unresolved.</p>';
-  const statusHtml = `<section class="status-panel compact-status" data-tone="${reviewTone(r)}" aria-label="Current status review"><p class="status-kicker">SOURCE-DATED STATUS FINDING</p><h3 class="status-title">${e(r?.status || "Awaiting independent review")}</h3><div class="status-dates">${r ? '<span>Finding: <time datetime="' + e(r.statusAsOf) + '">' + e(r.statusAsOf || 'Not established') + '</time></span><span>Checked: <time datetime="' + e(r.checked) + '">' + e(r.checked) + "</time></span>" : "<span>Not yet independently source-reviewed</span>"}</div><details class="status-rationale"><summary>Finding details & limits</summary><p>${e(r?.statusSummary || "This file has not yet been checked against independent current sources. The show label does not establish present status.")}</p></details></section><p class="official-status">Historical series label: <strong>${e(c.status)}</strong> · Independent finding above.</p>`;
+  const findingDate = r?.statusAsOf
+    ? `<time datetime="${e(r.statusAsOf)}">${e(r.statusAsOf)}</time>`
+    : "Date not established";
+  const statusHtml = `<section class="status-panel compact-status" data-tone="${reviewTone(r)}" aria-label="Current status review"><div class="status-heading"><p class="status-kicker">CURRENT FINDING</p><h3 class="status-title">${e(r?.status || "Awaiting independent review")}</h3></div><details class="status-rationale"><summary aria-label="Status finding details">Details</summary><div class="status-expanded"><div class="status-dates">${r ? `<span>Finding: ${findingDate}</span><span>Checked: <time datetime="${e(r.checked)}">${e(r.checked)}</time></span>` : "<span>Not yet independently source-reviewed</span>"}</div><p>${e(r?.statusSummary || "This file has not yet been checked against independent current sources. The show label does not establish present status.")}</p><p class="official-status">Historical series label: <strong>${e(c.status)}</strong>. Independent finding shown above.</p></div></details></section>`;
   const openingLead = rich?.lede || overview[0],
     remainingOverview = rich?.lede ? overview : overview.slice(1);
 

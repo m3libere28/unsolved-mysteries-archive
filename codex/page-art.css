@@ -105,56 +105,26 @@
 .plate-mobile {
   display: none;
 }
+/* Keep handling marks, with quieter stock behind sustained reading. */
 .physical-reader .reader-content {
+  --reader-paper: url("assets/generated-materials/ivory-archive-paper.webp");
   background-color: #f5efdf;
-  background-image:
-    linear-gradient(
-      90deg,
-      #95816518,
-      transparent 5%,
-      transparent 95%,
-      #a38b6120
-    ),
-    url("assets/generated-materials/ivory-archive-paper.webp");
+  background-image: linear-gradient(#fbf6e54d, #fbf6e533), var(--reader-paper);
   background-size:
     100% 100%,
     100% 100%;
-  background-blend-mode: multiply, normal;
+  background-blend-mode: normal;
 }
 .physical-reader.wear-1 .reader-content,
 .physical-reader.wear-4 .reader-content {
-  background-image:
-    linear-gradient(
-      90deg,
-      #95816518,
-      transparent 5%,
-      transparent 95%,
-      #a38b6120
-    ),
-    url("assets/generated-materials/ivory-archive-paper-x.webp");
+  --reader-paper: url("assets/generated-materials/ivory-archive-paper-x.webp");
 }
 .physical-reader.wear-2 .reader-content,
 .physical-reader.wear-5 .reader-content {
-  background-image:
-    linear-gradient(
-      90deg,
-      #95816518,
-      transparent 5%,
-      transparent 95%,
-      #a38b6120
-    ),
-    url("assets/generated-materials/ivory-archive-paper-y.webp");
+  --reader-paper: url("assets/generated-materials/ivory-archive-paper-y.webp");
 }
 .physical-reader.wear-3 .reader-content {
-  background-image:
-    linear-gradient(
-      90deg,
-      #95816518,
-      transparent 5%,
-      transparent 95%,
-      #a38b6120
-    ),
-    url("assets/generated-materials/ivory-archive-paper-xy.webp");
+  --reader-paper: url("assets/generated-materials/ivory-archive-paper-xy.webp");
 }
 .physical-reader .dossier-page {
   position: relative;
