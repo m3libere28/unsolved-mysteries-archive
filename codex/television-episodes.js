@@ -48,7 +48,7 @@
   if (nativeMode) {
     box.setAttribute(
       "aria-label",
-      nativeMuse ? "Television showing an original Muse mystery montage" : nativeGemini
+      nativeMuse ? "Television showing the selected mystery montage" : nativeGemini
         ? "Television showing Gemini's original mystery montage"
         : "Television showing original CRT calibration animation",
     );
@@ -65,7 +65,7 @@
         video.loop = true;
         video.playsInline = true;
         video.preload = "auto";
-        video.src = nativeMuse ? "assets/video/muse-montage-loop.mp4" : "assets/video/gemini-montage-preview.mp4";
+        video.src = nativeMuse ? "assets/video/selected-montage.mp4" : "assets/video/gemini-montage-preview.mp4";
         await new Promise((resolve, reject) => {
           video.addEventListener("loadeddata", resolve, { once: true });
           video.addEventListener(
@@ -79,7 +79,7 @@
       const effect = createCRT(video || source.canvas, {
         mount: glass,
         drawSource: source?.draw,
-        label: nativeMuse ? "CRT-curved original Muse mystery montage" : nativeGemini
+        label: nativeMuse ? "CRT-curved selected mystery montage" : nativeGemini
           ? "CRT-curved Gemini mystery montage"
           : "CRT-curved original calibration animation",
       });
