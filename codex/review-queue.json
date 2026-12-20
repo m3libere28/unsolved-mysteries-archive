@@ -1,0 +1,4112 @@
+[
+  {
+    "id": "13-minutes",
+    "title": "13 Minutes",
+    "source": "https://unsolved.com/gallery/13-minutes/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "2-x-4-attack",
+    "title": "2 x 4 Attack",
+    "source": "https://unsolved.com/gallery/2-x-4-attack/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "a-soldier-named-alexander",
+    "title": "A Soldier Named Alexander",
+    "source": "https://unsolved.com/gallery/a-soldier-named-alexander/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "aj-breaux",
+    "title": "A.J. Breaux",
+    "source": "https://unsolved.com/gallery/aj-breaux/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2024-08-27"
+  },
+  {
+    "id": "abducted-by-a-parent",
+    "title": "Abducted by a Parent",
+    "source": "https://unsolved.com/gallery/abducted-by-a-parent/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "adam-emery",
+    "title": "Adam Emery",
+    "source": "https://unsolved.com/gallery/adam-emery/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "adam-hecht",
+    "title": "Adam Hecht",
+    "source": "https://unsolved.com/gallery/adam-hecht/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "agatha-christie",
+    "title": "Agatha Christie",
+    "source": "https://unsolved.com/gallery/agatha-christie/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Person located",
+    "findingAsOf": "1926-12-14"
+  },
+  {
+    "id": "aileen-conway",
+    "title": "Aileen Conway",
+    "source": "https://unsolved.com/gallery/aileen-conway/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "airliner-crash-at-gander",
+    "title": "Airliner Crash at Gander",
+    "source": "https://unsolved.com/gallery/airliner-crash-at-gander/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Official accident finding; dissent recorded",
+    "findingAsOf": null
+  },
+  {
+    "id": "alabama-postal-robbery",
+    "title": "Alabama Postal Robbery",
+    "source": "https://unsolved.com/gallery/alabama-postal-robbery/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "alamo-treasure",
+    "title": "Alamo Treasure",
+    "source": "https://unsolved.com/gallery/alamo-treasure/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "alcatraz-escape",
+    "title": "Alcatraz Escape",
+    "source": "https://unsolved.com/gallery/alcatraz-escape/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "1979-12-31"
+  },
+  {
+    "id": "alicia-showalter",
+    "title": "Alicia Showalter",
+    "source": "https://unsolved.com/gallery/alicia-showalter/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-03-02"
+  },
+  {
+    "id": "alie-berrelez",
+    "title": "Alie Berrelez",
+    "source": "https://unsolved.com/gallery/alie-berrelez/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2011-09-13"
+  },
+  {
+    "id": "allagash-abductees",
+    "title": "Allagash Abductees",
+    "source": "https://unsolved.com/gallery/allagash-abductees/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "amtrak-crash",
+    "title": "Amtrak Crash",
+    "source": "https://unsolved.com/gallery/amtrak-crash/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2020-10-09"
+  },
+  {
+    "id": "amy-bechtel",
+    "title": "Amy Bechtel",
+    "source": "https://unsolved.com/gallery/amy-bechtel/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "amy-bradley",
+    "title": "Amy Bradley",
+    "source": "https://unsolved.com/gallery/amy-bradley/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "andre-jones",
+    "title": "Andre Jones",
+    "source": "https://unsolved.com/gallery/andre-jones/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "angela-hammond",
+    "title": "Angela Hammond",
+    "source": "https://unsolved.com/gallery/angela-hammond/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Missing person listed",
+    "findingAsOf": "2021-05-05"
+  },
+  {
+    "id": "anita-green",
+    "title": "Anita Green",
+    "source": "https://unsolved.com/gallery/anita-green/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ann-sigmin",
+    "title": "Ann Sigmin",
+    "source": "https://unsolved.com/gallery/ann-sigmin/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "annie-laurie-hearin",
+    "title": "Annie Laurie Hearin",
+    "source": "https://unsolved.com/gallery/annie-laurie-hearin/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "anthonette-cayedito",
+    "title": "Anthonette Cayedito",
+    "source": "https://unsolved.com/gallery/anthonette-cayedito/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "anthrax-murder",
+    "title": "Anthrax Murder",
+    "source": "https://unsolved.com/gallery/anthrax-murder/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2010-02-19"
+  },
+  {
+    "id": "antonio-castro",
+    "title": "Antonio Castro",
+    "source": "https://unsolved.com/gallery/antonio-castro/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "arizonas-lost-dutchman-mine",
+    "title": "Arizona’s Lost Dutchman Mine",
+    "source": "https://unsolved.com/gallery/arizonas-lost-dutchman-mine/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "armored-car-heist",
+    "title": "Armored Car Heist",
+    "source": "https://unsolved.com/gallery/armored-car-heist/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "arnold-archambeau-ruby-bruguier",
+    "title": "Arnold Archambeau & Ruby Bruguier",
+    "source": "https://unsolved.com/gallery/arnold-archambeau-ruby-bruguier/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "arthur-lloyd",
+    "title": "Arthur Lloyd",
+    "source": "https://unsolved.com/gallery/arthur-lloyd/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "arthur-lopez",
+    "title": "Arthur Lopez",
+    "source": "https://unsolved.com/gallery/arthur-lopez/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "bee-sting-healing",
+    "title": "Bee Sting Healing",
+    "source": "https://unsolved.com/gallery/bee-sting-healing/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "belgian-ufo",
+    "title": "Belgian UFO",
+    "source": "https://unsolved.com/gallery/belgian-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "ben-stahl-painting-thief",
+    "title": "Ben Stahl Painting Thief",
+    "source": "https://unsolved.com/gallery/ben-stahl-painting-thief/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "bentwaters-ufo",
+    "title": "Bentwaters UFO",
+    "source": "https://unsolved.com/gallery/bentwaters-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "berkshires-ufo",
+    "title": "Berkshires UFO",
+    "source": "https://unsolved.com/gallery/berkshires-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "bermuda-triangle",
+    "title": "Bermuda Triangle",
+    "source": "https://unsolved.com/gallery/bermuda-triangle/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "bigfoot",
+    "title": "Bigfoot",
+    "source": "https://unsolved.com/gallery/bigfoot/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "bill-beatyaes-haunted-mansion",
+    "title": "Bill Beaty’s Haunted Mansion",
+    "source": "https://unsolved.com/gallery/bill-beatyaes-haunted-mansion/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "billy-the-kid",
+    "title": "Billy The Kid",
+    "source": "https://unsolved.com/gallery/billy-the-kid/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "black-dahlia-torso-slayer",
+    "title": "Black Dahlia & Torso Slayer",
+    "source": "https://unsolved.com/gallery/black-dahlia-torso-slayer/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "black-hope-curse",
+    "title": "Black Hope Curse",
+    "source": "https://unsolved.com/gallery/black-hope-curse/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "blair-adams",
+    "title": "Blair Adams",
+    "source": "https://unsolved.com/gallery/blair-adams/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": null
+  },
+  {
+    "id": "bobbie-jo-oberholzer-annette-kay-schnee",
+    "title": "Bobbie Jo Oberholzer & Annette Kay Schnee",
+    "source": "https://unsolved.com/gallery/bobbie-jo-oberholzer-annette-kay-schnee/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2022-09-16"
+  },
+  {
+    "id": "bobby-fuller",
+    "title": "Bobby Fuller",
+    "source": "https://unsolved.com/gallery/bobby-fuller/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "body-in-bags",
+    "title": "Body in Bags",
+    "source": "https://unsolved.com/gallery/body-in-bags/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "body-in-the-basement",
+    "title": "Body in the Basement",
+    "source": "https://unsolved.com/gallery/body-in-the-basement/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "body-in-the-bay",
+    "title": "Body in the Bay",
+    "source": "https://unsolved.com/gallery/body-in-the-bay/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "bonnie-haim",
+    "title": "Bonnie Haim",
+    "source": "https://unsolved.com/gallery/bonnie-haim/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Court proceedings",
+    "findingAsOf": "2023-05-02"
+  },
+  {
+    "id": "boston-strangler",
+    "title": "Boston Strangler",
+    "source": "https://unsolved.com/gallery/boston-strangler/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Partial forensic resolution",
+    "findingAsOf": "2013-07-19"
+  },
+  {
+    "id": "bowling-alley-murder",
+    "title": "Bowling Alley Murder",
+    "source": "https://unsolved.com/gallery/bowling-alley-murder/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "brandon-lee",
+    "title": "Brandon Lee",
+    "source": "https://unsolved.com/gallery/brandon-lee/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "brian-foguth",
+    "title": "Brian Foguth",
+    "source": "https://unsolved.com/gallery/brian-foguth/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "bugsy-siegel",
+    "title": "Bugsy Siegel",
+    "source": "https://unsolved.com/gallery/bugsy-siegel/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "butch-cassidy",
+    "title": "Butch Cassidy",
+    "source": "https://unsolved.com/gallery/butch-cassidy/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "canadian-crop-circles",
+    "title": "Canadian Crop Circles",
+    "source": "https://unsolved.com/gallery/canadian-crop-circles/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "canadian-ufo",
+    "title": "Canadian UFO",
+    "source": "https://unsolved.com/gallery/canadian-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "candy-belt-gloria-ross",
+    "title": "Candy Belt & Gloria Ross",
+    "source": "https://unsolved.com/gallery/candy-belt-gloria-ross/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "capt-michael-omara-2",
+    "title": "Capt. Michael O’Mara",
+    "source": "https://unsolved.com/gallery/capt-michael-omara-2/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "carjacker-assault",
+    "title": "Carjacker Assault",
+    "source": "https://unsolved.com/gallery/carjacker-assault/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "carlos-berdeja",
+    "title": "Carlos Berdeja",
+    "source": "https://unsolved.com/gallery/carlos-berdeja/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "cecilia-newball-rene-perez",
+    "title": "Cecilia Newball & Rene Perez",
+    "source": "https://unsolved.com/gallery/cecilia-newball-rene-perez/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "chad-langford",
+    "title": "Chad Langford",
+    "source": "https://unsolved.com/gallery/chad-langford/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "chad-maurer",
+    "title": "Chad Maurer",
+    "source": "https://unsolved.com/gallery/chad-maurer/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "chaim-weiss",
+    "title": "Chaim Weiss",
+    "source": "https://unsolved.com/gallery/chaim-weiss/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "champ",
+    "title": "Champ",
+    "source": "https://unsolved.com/gallery/champ/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "chance-wackerhagen",
+    "title": "Chance Wackerhagen",
+    "source": "https://unsolved.com/gallery/chance-wackerhagen/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Missing person appeal",
+    "findingAsOf": "2016-05-17"
+  },
+  {
+    "id": "charles-horvath",
+    "title": "Charles Horvath",
+    "source": "https://unsolved.com/gallery/charles-horvath/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "charles-southern",
+    "title": "Charles Southern",
+    "source": "https://unsolved.com/gallery/charles-southern/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "charlie-anderson",
+    "title": "Charlie Anderson",
+    "source": "https://unsolved.com/gallery/charlie-anderson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "charlotte-pollis",
+    "title": "Charlotte Pollis",
+    "source": "https://unsolved.com/gallery/charlotte-pollis/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Missing person appeal",
+    "findingAsOf": null
+  },
+  {
+    "id": "chris-prudhomme",
+    "title": "Chris Prudhomme",
+    "source": "https://unsolved.com/gallery/chris-prudhomme/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "christi-jo-nichols",
+    "title": "Christi Jo Nichols",
+    "source": "https://unsolved.com/gallery/christi-jo-nichols/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "chuck-morgan",
+    "title": "Chuck Morgan",
+    "source": "https://unsolved.com/gallery/chuck-morgan/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "cindy-james",
+    "title": "Cindy James",
+    "source": "https://unsolved.com/gallery/cindy-james/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "cindy-song",
+    "title": "Cindy Song",
+    "source": "https://unsolved.com/gallery/cindy-song/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "civil-war-ghosts",
+    "title": "Civil War Ghosts",
+    "source": "https://unsolved.com/gallery/civil-war-ghosts/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "claudia-kirschhoch",
+    "title": "Claudia Kirschhoch",
+    "source": "https://unsolved.com/gallery/claudia-kirschhoch/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "colleen-wood",
+    "title": "Colleen Wood",
+    "source": "https://unsolved.com/gallery/colleen-wood/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "cowboy-bandit",
+    "title": "Cowboy Bandit",
+    "source": "https://unsolved.com/gallery/cowboy-bandit/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "crystal-spencer",
+    "title": "Crystal Spencer",
+    "source": "https://unsolved.com/gallery/crystal-spencer/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "curtis-pishon",
+    "title": "Curtis Pishon",
+    "source": "https://unsolved.com/gallery/curtis-pishon/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2023-07-05"
+  },
+  {
+    "id": "cynthia-anderson",
+    "title": "Cynthia Anderson",
+    "source": "https://unsolved.com/gallery/cynthia-anderson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "db-cooper",
+    "title": "D.B. Cooper",
+    "source": "https://unsolved.com/gallery/db-cooper/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2016-07-12"
+  },
+  {
+    "id": "dale-kerstetter",
+    "title": "Dale Kerstetter",
+    "source": "https://unsolved.com/gallery/dale-kerstetter/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "dale-williams",
+    "title": "Dale Williams",
+    "source": "https://unsolved.com/gallery/dale-williams/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Charge dismissed without prejudice",
+    "findingAsOf": "2025-03-31"
+  },
+  {
+    "id": "damien-corrente",
+    "title": "Damien Corrente",
+    "source": "https://unsolved.com/gallery/damien-corrente/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "damon-devon-routier",
+    "title": "Damon & Devon Routier",
+    "source": "https://unsolved.com/gallery/damon-devon-routier/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "dan-casolaro",
+    "title": "Dan Casolaro",
+    "source": "https://unsolved.com/gallery/dan-casolaro/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "daniel-tondevold",
+    "title": "Daniel Tondevold",
+    "source": "https://unsolved.com/gallery/daniel-tondevold/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "dannion-brinkley",
+    "title": "Dannion Brinkley",
+    "source": "https://unsolved.com/gallery/dannion-brinkley/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "danny-williams",
+    "title": "Danny Williams",
+    "source": "https://unsolved.com/gallery/danny-williams/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "dave-bocks",
+    "title": "Dave Bocks",
+    "source": "https://unsolved.com/gallery/dave-bocks/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "david-chase",
+    "title": "David Chase",
+    "source": "https://unsolved.com/gallery/david-chase/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "david-cox",
+    "title": "David Cox",
+    "source": "https://unsolved.com/gallery/david-cox/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "david-hurley",
+    "title": "David Hurley",
+    "source": "https://unsolved.com/gallery/david-hurley/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "david-merrifield",
+    "title": "David Merrifield",
+    "source": "https://unsolved.com/gallery/david-merrifield/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "death-in-a-vegas-motel",
+    "title": "Death in a Vegas Motel",
+    "source": "https://unsolved.com/gallery/death-in-a-vegas-motel/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "death-in-oslo",
+    "title": "Death in Oslo",
+    "source": "https://unsolved.com/gallery/death-in-oslo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "death-row-fugitive",
+    "title": "Death Row Fugitive",
+    "source": "https://unsolved.com/gallery/death-row-fugitive/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "debbie-wolfe",
+    "title": "Debbie Wolfe",
+    "source": "https://unsolved.com/gallery/debbie-wolfe/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "devin-williams",
+    "title": "Devin Williams",
+    "source": "https://unsolved.com/gallery/devin-williams/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "dexter-stefonek",
+    "title": "Dexter Stefonek",
+    "source": "https://unsolved.com/gallery/dexter-stefonek/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "diana-robertson",
+    "title": "Diana Robertson",
+    "source": "https://unsolved.com/gallery/diana-robertson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "dick-hansen",
+    "title": "Dick Hansen",
+    "source": "https://unsolved.com/gallery/dick-hansen/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "dogs-who-sense-diseases",
+    "title": "Dogs Who Sense Diseases",
+    "source": "https://unsolved.com/gallery/dogs-who-sense-diseases/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "don-decker",
+    "title": "Don Decker",
+    "source": "https://unsolved.com/gallery/don-decker/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "don-henry-kevin-ives",
+    "title": "Don Henry & Kevin Ives",
+    "source": "https://unsolved.com/gallery/don-henry-kevin-ives/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "don-kemp",
+    "title": "Don Kemp",
+    "source": "https://unsolved.com/gallery/don-kemp/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "don-smith",
+    "title": "Don Smith",
+    "source": "https://unsolved.com/gallery/don-smith/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "donald-eugene-webb",
+    "title": "Donald Eugene Webb",
+    "source": "https://unsolved.com/gallery/donald-eugene-webb/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Person located",
+    "findingAsOf": "2017-07-13"
+  },
+  {
+    "id": "doris-smith",
+    "title": "Doris Smith",
+    "source": "https://unsolved.com/gallery/doris-smith/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "dottie-caylor",
+    "title": "Dottie Caylor",
+    "source": "https://unsolved.com/gallery/dottie-caylor/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "dutch-schultz-treasure",
+    "title": "Dutch Schultz Treasure",
+    "source": "https://unsolved.com/gallery/dutch-schultz-treasure/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "dwayne-mccorkendale",
+    "title": "Dwayne McCorkendale",
+    "source": "https://unsolved.com/gallery/dwayne-mccorkendale/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ed-baker",
+    "title": "Ed Baker",
+    "source": "https://unsolved.com/gallery/ed-baker/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "edgar-cayce",
+    "title": "Edgar Cayce",
+    "source": "https://unsolved.com/gallery/edgar-cayce/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "edward-harold-bell",
+    "title": "Edward Harold Bell",
+    "source": "https://unsolved.com/gallery/edward-harold-bell/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2019-04-20"
+  },
+  {
+    "id": "eliot-ness",
+    "title": "Eliot Ness",
+    "source": "https://unsolved.com/gallery/eliot-ness/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "elizabeth-campbell",
+    "title": "Elizabeth Campbell",
+    "source": "https://unsolved.com/gallery/elizabeth-campbell/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "elizabeth-carmichael",
+    "title": "Elizabeth Carmichael",
+    "source": "https://unsolved.com/gallery/elizabeth-carmichael/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "elvis-presley",
+    "title": "Elvis Presley",
+    "source": "https://unsolved.com/gallery/elvis-presley/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "eric-rudolph",
+    "title": "Eric Rudolph",
+    "source": "https://unsolved.com/gallery/eric-rudolph/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "eric-tamiyasu",
+    "title": "Eric Tamiyasu",
+    "source": "https://unsolved.com/gallery/eric-tamiyasu/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "falcon-lake-ufo",
+    "title": "Falcon Lake UFO",
+    "source": "https://unsolved.com/gallery/falcon-lake-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "ferdinand-marcos-gold-buddha-2",
+    "title": "Ferdinand Marcos’ Gold Buddha",
+    "source": "https://unsolved.com/gallery/ferdinand-marcos-gold-buddha-2/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "fertility-statues",
+    "title": "Fertility Statues",
+    "source": "https://unsolved.com/gallery/fertility-statues/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "florida-haunted-house",
+    "title": "Florida Haunted House",
+    "source": "https://unsolved.com/gallery/florida-haunted-house/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "fr-reynaldo-rivera",
+    "title": "Fr. Reynaldo Rivera",
+    "source": "https://unsolved.com/gallery/fr-reynaldo-rivera/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "frank-montenegro",
+    "title": "Frank Montenegro",
+    "source": "https://unsolved.com/gallery/frank-montenegro/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "frank-olson",
+    "title": "Frank Olson",
+    "source": "https://unsolved.com/gallery/frank-olson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "gary-grant-jr",
+    "title": "Gary Grant Jr.",
+    "source": "https://unsolved.com/gallery/gary-grant-jr/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "geoffrey-sullivan",
+    "title": "Geoffrey Sullivan",
+    "source": "https://unsolved.com/gallery/geoffrey-sullivan/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "george-anderson",
+    "title": "George Anderson",
+    "source": "https://unsolved.com/gallery/george-anderson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "george-reeves",
+    "title": "George Reeves",
+    "source": "https://unsolved.com/gallery/george-reeves/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "georgia-rudolph",
+    "title": "Georgia Rudolph",
+    "source": "https://unsolved.com/gallery/georgia-rudolph/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ghost-blimp",
+    "title": "Ghost Blimp",
+    "source": "https://unsolved.com/gallery/ghost-blimp/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "ghost-of-grace-brown",
+    "title": "Ghost of Grace Brown",
+    "source": "https://unsolved.com/gallery/ghost-of-grace-brown/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ghosts-of-gettysburg",
+    "title": "Ghosts of Gettysburg",
+    "source": "https://unsolved.com/gallery/ghosts-of-gettysburg/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "gloria-schulze",
+    "title": "Gloria Schulze",
+    "source": "https://unsolved.com/gallery/gloria-schulze/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Person located",
+    "findingAsOf": "2024-05-29"
+  },
+  {
+    "id": "gordon-jackie-mcallister",
+    "title": "Gordon & Jackie McAllister",
+    "source": "https://unsolved.com/gallery/gordon-jackie-mcallister/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "gordon-collins",
+    "title": "Gordon Collins",
+    "source": "https://unsolved.com/gallery/gordon-collins/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "gordon-page-jr",
+    "title": "Gordon Page, Jr.",
+    "source": "https://unsolved.com/gallery/gordon-page-jr/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "green-river-killings",
+    "title": "Green River Killings",
+    "source": "https://unsolved.com/gallery/green-river-killings/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2012-07-01"
+  },
+  {
+    "id": "greensboro-hit-and-run",
+    "title": "Greensboro Hit and Run",
+    "source": "https://unsolved.com/gallery/greensboro-hit-and-run/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "hazel-head",
+    "title": "Hazel Head",
+    "source": "https://unsolved.com/gallery/hazel-head/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "holly-krewson",
+    "title": "Holly Krewson",
+    "source": "https://unsolved.com/gallery/holly-krewson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "house-of-terror",
+    "title": "House of Terror",
+    "source": "https://unsolved.com/gallery/house-of-terror/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "hudson-valley-ufo",
+    "title": "Hudson Valley UFO",
+    "source": "https://unsolved.com/gallery/hudson-valley-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "huey-long",
+    "title": "Huey Long",
+    "source": "https://unsolved.com/gallery/huey-long/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "hugh-harlin",
+    "title": "Hugh Harlin",
+    "source": "https://unsolved.com/gallery/hugh-harlin/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "human-time-bomb",
+    "title": "Human Time Bomb",
+    "source": "https://unsolved.com/gallery/human-time-bomb/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "i-70-serial-killer",
+    "title": "I-70 Serial Killer",
+    "source": "https://unsolved.com/gallery/i-70-serial-killer/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2021"
+  },
+  {
+    "id": "ice-woman",
+    "title": "Ice Woman",
+    "source": "https://unsolved.com/gallery/ice-woman/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "incredible-journeys",
+    "title": "Incredible Journeys",
+    "source": "https://unsolved.com/gallery/incredible-journeys/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ira-einhorn",
+    "title": "Ira Einhorn",
+    "source": "https://unsolved.com/gallery/ira-einhorn/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2020-04-04"
+  },
+  {
+    "id": "irene-love",
+    "title": "Irene Love",
+    "source": "https://unsolved.com/gallery/irene-love/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jack-brown",
+    "title": "Jack Brown",
+    "source": "https://unsolved.com/gallery/jack-brown/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jack-davis-jr",
+    "title": "Jack Davis",
+    "source": "https://unsolved.com/gallery/jack-davis-jr/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jacqueline-castaneda",
+    "title": "Jacqueline Castaneda",
+    "source": "https://unsolved.com/gallery/jacqueline-castaneda/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "james-kimball",
+    "title": "James Kimball",
+    "source": "https://unsolved.com/gallery/james-kimball/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "james-van-praagh",
+    "title": "James Van Praagh",
+    "source": "https://unsolved.com/gallery/james-van-praagh/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jamie-santos",
+    "title": "Jamie Santos",
+    "source": "https://unsolved.com/gallery/jamie-santos/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jane-doe",
+    "title": "Jane Doe",
+    "source": "https://unsolved.com/gallery/jane-doe/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jay-cook-and-tanya-van-cuylenborg",
+    "title": "Jay Cook and Tanya Van Cuylenborg",
+    "source": "https://unsolved.com/gallery/jay-cook-and-tanya-van-cuylenborg/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2023-12-04"
+  },
+  {
+    "id": "jay-given",
+    "title": "Jay Given",
+    "source": "https://unsolved.com/gallery/jay-given/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jayson-artis",
+    "title": "Jayson Artis",
+    "source": "https://unsolved.com/gallery/jayson-artis/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jean-ellroy",
+    "title": "Jean Ellroy",
+    "source": "https://unsolved.com/gallery/jean-ellroy/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jean-moore",
+    "title": "Jean Moore",
+    "source": "https://unsolved.com/gallery/jean-moore/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jeanne-tovrea",
+    "title": "Jeanne Tovrea",
+    "source": "https://unsolved.com/gallery/jeanne-tovrea/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Conviction affirmed; resentencing history",
+    "findingAsOf": "2007-12-11"
+  },
+  {
+    "id": "jeffrey-digman",
+    "title": "Jeffrey Digman",
+    "source": "https://unsolved.com/gallery/jeffrey-digman/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jennifer-lueth-diane-shawcroft",
+    "title": "Jennifer Lueth & Diane Shawcroft",
+    "source": "https://unsolved.com/gallery/jennifer-lueth-diane-shawcroft/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jennifer-odom",
+    "title": "Jennifer Odom",
+    "source": "https://unsolved.com/gallery/jennifer-odom/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Convicted; sentencing pending",
+    "findingAsOf": "2026-08-25"
+  },
+  {
+    "id": "jeremy-bright",
+    "title": "Jeremy Bright",
+    "source": "https://unsolved.com/gallery/jeremy-bright/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "jesse-james-hollywood",
+    "title": "Jesse James Hollywood",
+    "source": "https://unsolved.com/gallery/jesse-james-hollywood/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Convicted; life sentence",
+    "findingAsOf": "2010-02-05"
+  },
+  {
+    "id": "jessica-keen",
+    "title": "Jessica Keen",
+    "source": "https://unsolved.com/gallery/jessica-keen/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Convicted; prison sentence",
+    "findingAsOf": "2021"
+  },
+  {
+    "id": "jesslyn-rich",
+    "title": "Jesslyn Rich",
+    "source": "https://unsolved.com/gallery/jesslyn-rich/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jesus-florentino-penalver",
+    "title": "Jesus Florentino Penalver",
+    "source": "https://unsolved.com/gallery/jesus-florentino-penalver/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jian-fang",
+    "title": "Jian Fang",
+    "source": "https://unsolved.com/gallery/jian-fang/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jill-and-julie-hansen",
+    "title": "Jill and Julie Hansen",
+    "source": "https://unsolved.com/gallery/jill-and-julie-hansen/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "joan-jefferies",
+    "title": "Joan Jefferies",
+    "source": "https://unsolved.com/gallery/joan-jefferies/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jodi-huisentruit",
+    "title": "Jodi Huisentruit",
+    "source": "https://unsolved.com/gallery/jodi-huisentruit/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2025-06-27"
+  },
+  {
+    "id": "jodie-bordeaux",
+    "title": "Jodie Bordeaux",
+    "source": "https://unsolved.com/gallery/jodie-bordeaux/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "joe-cole",
+    "title": "Joe Cole",
+    "source": "https://unsolved.com/gallery/joe-cole/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "joe-maloney",
+    "title": "Joe Maloney",
+    "source": "https://unsolved.com/gallery/joe-maloney/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "john-and-linda-sohus",
+    "title": "John and Linda Sohus",
+    "source": "https://unsolved.com/gallery/john-and-linda-sohus/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2013-06-26"
+  },
+  {
+    "id": "john-anthony-quinn",
+    "title": "John Anthony Quinn",
+    "source": "https://unsolved.com/gallery/john-anthony-quinn/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Deceased fugitive identified",
+    "findingAsOf": "2026-03-25"
+  },
+  {
+    "id": "john-cheek",
+    "title": "John Cheek",
+    "source": "https://unsolved.com/gallery/john-cheek/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "john-lutter",
+    "title": "John Lutter",
+    "source": "https://unsolved.com/gallery/john-lutter/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "john-wilkes-booth",
+    "title": "John Wilkes Booth",
+    "source": "https://unsolved.com/gallery/john-wilkes-booth/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jonathan-francia",
+    "title": "Jonathan Francia",
+    "source": "https://unsolved.com/gallery/jonathan-francia/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "jonathan-kern",
+    "title": "Jonathan Kern",
+    "source": "https://unsolved.com/gallery/jonathan-kern/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "joseph-prushinowski",
+    "title": "Joseph Prushinowski",
+    "source": "https://unsolved.com/gallery/joseph-prushinowski/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "joyce-chiang",
+    "title": "Joyce Chiang",
+    "source": "https://unsolved.com/gallery/joyce-chiang/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Police administrative closure",
+    "findingAsOf": "2011"
+  },
+  {
+    "id": "joyce-mclain",
+    "title": "Joyce McLain",
+    "source": "https://unsolved.com/gallery/joyce-mclain/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Conviction upheld",
+    "findingAsOf": "2019-02-21"
+  },
+  {
+    "id": "judith-hyams",
+    "title": "Judith Hyams",
+    "source": "https://unsolved.com/gallery/judith-hyams/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "judy-smith",
+    "title": "Judy Smith",
+    "source": "https://unsolved.com/gallery/judy-smith/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "justin-burgwinkel",
+    "title": "Justin Burgwinkel",
+    "source": "https://unsolved.com/gallery/justin-burgwinkel/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kaitlyn-arquette",
+    "title": "Kaitlyn Arquette",
+    "source": "https://unsolved.com/gallery/kaitlyn-arquette/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "katherine-hobbs",
+    "title": "Katherine Hobbs",
+    "source": "https://unsolved.com/gallery/katherine-hobbs/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "katherine-korzilius",
+    "title": "Katherine Korzilius",
+    "source": "https://unsolved.com/gallery/katherine-korzilius/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kathy-danny-freeman",
+    "title": "Kathy & Danny Freeman",
+    "source": "https://unsolved.com/gallery/kathy-danny-freeman/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kathy-page",
+    "title": "Kathy Page",
+    "source": "https://unsolved.com/gallery/kathy-page/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kecksburg-ufo",
+    "title": "Kecksburg UFO",
+    "source": "https://unsolved.com/gallery/kecksburg-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "keith-reinhard",
+    "title": "Keith Reinhard",
+    "source": "https://unsolved.com/gallery/keith-reinhard/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "keith-warren",
+    "title": "Keith Warren",
+    "source": "https://unsolved.com/gallery/keith-warren/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ken-palmer",
+    "title": "Ken Palmer",
+    "source": "https://unsolved.com/gallery/ken-palmer/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kennel-arson",
+    "title": "Kennel Arson",
+    "source": "https://unsolved.com/gallery/kennel-arson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kenneth-engie",
+    "title": "Kenneth Engie",
+    "source": "https://unsolved.com/gallery/kenneth-engie/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kevin-poulsen",
+    "title": "Kevin Poulsen",
+    "source": "https://unsolved.com/gallery/kevin-poulsen/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Sentence and supervision completed",
+    "findingAsOf": "1999-06"
+  },
+  {
+    "id": "kevin-wheel",
+    "title": "Kevin Wheel",
+    "source": "https://unsolved.com/gallery/kevin-wheel/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kimberly-pandelios",
+    "title": "Kimberly Pandelios",
+    "source": "https://unsolved.com/gallery/kimberly-pandelios/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2006-03-31"
+  },
+  {
+    "id": "kristen-modafferi",
+    "title": "Kristen Modafferi",
+    "source": "https://unsolved.com/gallery/kristen-modafferi/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "kristi-krebs",
+    "title": "Kristi Krebs",
+    "source": "https://unsolved.com/gallery/kristi-krebs/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kristin-smart",
+    "title": "Kristin Smart",
+    "source": "https://unsolved.com/gallery/kristin-smart/",
+    "officialArchiveStatus": "Conviction 2022",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2026-01-14"
+  },
+  {
+    "id": "kurt-cobain",
+    "title": "Kurt Cobain",
+    "source": "https://unsolved.com/gallery/kurt-cobain/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kurt-mcfall",
+    "title": "Kurt McFall",
+    "source": "https://unsolved.com/gallery/kurt-mcfall/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "kurt-sova",
+    "title": "Kurt Sova",
+    "source": "https://unsolved.com/gallery/kurt-sova/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lady-in-the-lake",
+    "title": "Lady in the Lake",
+    "source": "https://unsolved.com/gallery/lady-in-the-lake/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lance-bedgood",
+    "title": "Lance Bedgood",
+    "source": "https://unsolved.com/gallery/lance-bedgood/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "larry-costine",
+    "title": "Larry Costine",
+    "source": "https://unsolved.com/gallery/larry-costine/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "laurence-harding-jr",
+    "title": "Laurence Harding Jr.",
+    "source": "https://unsolved.com/gallery/laurence-harding-jr/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lauria-bible-ashley-freeman",
+    "title": "Lauria Bible & Ashley Freeman",
+    "source": "https://unsolved.com/gallery/lauria-bible-ashley-freeman/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2024-02-08"
+  },
+  {
+    "id": "leah-roberts",
+    "title": "Leah Roberts",
+    "source": "https://unsolved.com/gallery/leah-roberts/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "lee-young",
+    "title": "Lee Young",
+    "source": "https://unsolved.com/gallery/lee-young/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lee-dub-wackerhagen-jr-2",
+    "title": "Lee ‘Dub’ Wackerhagen Jr",
+    "source": "https://unsolved.com/gallery/lee-dub-wackerhagen-jr-2/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lenny-dirickson",
+    "title": "Lenny Dirickson",
+    "source": "https://unsolved.com/gallery/lenny-dirickson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "leon-trabucos-gold",
+    "title": "Leon Trabuco’s Gold",
+    "source": "https://unsolved.com/gallery/leon-trabucos-gold/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "leroy-drieth",
+    "title": "Leroy Drieth",
+    "source": "https://unsolved.com/gallery/leroy-drieth/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lester-garnier",
+    "title": "Lester Garnier",
+    "source": "https://unsolved.com/gallery/lester-garnier/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "life-on-mars",
+    "title": "Life on Mars",
+    "source": "https://unsolved.com/gallery/life-on-mars/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "linda-sherman",
+    "title": "Linda Sherman",
+    "source": "https://unsolved.com/gallery/linda-sherman/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lionel-luviano",
+    "title": "Lionel Luviano",
+    "source": "https://unsolved.com/gallery/lionel-luviano/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lisa-bishop",
+    "title": "Lisa Bishop",
+    "source": "https://unsolved.com/gallery/lisa-bishop/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lisa-kimmel",
+    "title": "Lisa Kimmel",
+    "source": "https://unsolved.com/gallery/lisa-kimmel/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2022-03-25"
+  },
+  {
+    "id": "lisa-ziegert",
+    "title": "Lisa Ziegert",
+    "source": "https://unsolved.com/gallery/lisa-ziegert/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2019-09-25"
+  },
+  {
+    "id": "little-miss-aeoepae%c2%9d",
+    "title": "Little Miss “P”",
+    "source": "https://unsolved.com/gallery/little-miss-aeoepae%c2%9d/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Victim identified",
+    "findingAsOf": "2025-10-29"
+  },
+  {
+    "id": "lizzie-borden",
+    "title": "Lizzie Borden",
+    "source": "https://unsolved.com/gallery/lizzie-borden/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lost-hawaiian-fishermen",
+    "title": "Lost Hawaiian Fishermen",
+    "source": "https://unsolved.com/gallery/lost-hawaiian-fishermen/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "lynn-amos",
+    "title": "Lynn Amos",
+    "source": "https://unsolved.com/gallery/lynn-amos/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mahfuz-huq",
+    "title": "Mahfuz Huq",
+    "source": "https://unsolved.com/gallery/mahfuz-huq/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2014-03-24"
+  },
+  {
+    "id": "margo-freshwater",
+    "title": "Margo Freshwater",
+    "source": "https://unsolved.com/gallery/margo-freshwater/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2025-10-28"
+  },
+  {
+    "id": "maria-rosa-hernandez",
+    "title": "Maria Rosa Hernandez",
+    "source": "https://unsolved.com/gallery/maria-rosa-hernandez/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "marilu-geri",
+    "title": "Marilu Geri",
+    "source": "https://unsolved.com/gallery/marilu-geri/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "marilyn-aeoeniquiae%c2%9d-mccown",
+    "title": "Marilyn “Niqui” McCown",
+    "source": "https://unsolved.com/gallery/marilyn-aeoeniquiae%c2%9d-mccown/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mario-amado",
+    "title": "Mario Amado",
+    "source": "https://unsolved.com/gallery/mario-amado/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mark-groezinger",
+    "title": "Mark Groezinger",
+    "source": "https://unsolved.com/gallery/mark-groezinger/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "marlene-santana",
+    "title": "Marlene Santana",
+    "source": "https://unsolved.com/gallery/marlene-santana/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "martha-moxley",
+    "title": "Martha Moxley",
+    "source": "https://unsolved.com/gallery/martha-moxley/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Conviction vacated; charge dropped",
+    "findingAsOf": "2020-10-30"
+  },
+  {
+    "id": "martin-luther-king",
+    "title": "Martin Luther King",
+    "source": "https://unsolved.com/gallery/martin-luther-king/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mary-ann-perez",
+    "title": "Mary Ann Perez",
+    "source": "https://unsolved.com/gallery/mary-ann-perez/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mary-lou-mary-mcginnis-morris",
+    "title": "Mary Lou & Mary Mcginnis Morris",
+    "source": "https://unsolved.com/gallery/mary-lou-mary-mcginnis-morris/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "matt-flores",
+    "title": "Matt Flores",
+    "source": "https://unsolved.com/gallery/matt-flores/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "matthew-chase",
+    "title": "Matthew Chase",
+    "source": "https://unsolved.com/gallery/matthew-chase/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "megan-curl",
+    "title": "Megan Curl",
+    "source": "https://unsolved.com/gallery/megan-curl/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mexico-ufo",
+    "title": "Mexico UFO",
+    "source": "https://unsolved.com/gallery/mexico-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mia-zapata",
+    "title": "Mia Zapata",
+    "source": "https://unsolved.com/gallery/mia-zapata/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2021-05-24"
+  },
+  {
+    "id": "michael-carmichael-billy-ray-hargrove-2",
+    "title": "Michael Carmichael & Billy Ray Hargrove",
+    "source": "https://unsolved.com/gallery/michael-carmichael-billy-ray-hargrove-2/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "michael-francke",
+    "title": "Michael Francke",
+    "source": "https://unsolved.com/gallery/michael-francke/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "michael-hughes",
+    "title": "Michael Hughes",
+    "source": "https://unsolved.com/gallery/michael-hughes/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "michael-hunter",
+    "title": "Michael Hunter",
+    "source": "https://unsolved.com/gallery/michael-hunter/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "michael-johnston-rochelle-robinson",
+    "title": "Michael Johnston & Rochelle Robinson",
+    "source": "https://unsolved.com/gallery/michael-johnston-rochelle-robinson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "michael-rosenblum",
+    "title": "Michael Rosenblum",
+    "source": "https://unsolved.com/gallery/michael-rosenblum/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mickey-trudy-thompson",
+    "title": "Mickey & Trudy Thompson",
+    "source": "https://unsolved.com/gallery/mickey-trudy-thompson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2007-03-02"
+  },
+  {
+    "id": "mike-emert",
+    "title": "Mike Emert",
+    "source": "https://unsolved.com/gallery/mike-emert/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2012-11-23"
+  },
+  {
+    "id": "million-dollar-brinks-heist",
+    "title": "Million Dollar Brinks Heist",
+    "source": "https://unsolved.com/gallery/million-dollar-brinks-heist/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "missing-fishermen",
+    "title": "Missing Fishermen",
+    "source": "https://unsolved.com/gallery/missing-fishermen/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "missing-in-laws",
+    "title": "Missing In-Laws",
+    "source": "https://unsolved.com/gallery/missing-in-laws/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "missing-witness",
+    "title": "Missing Witness",
+    "source": "https://unsolved.com/gallery/missing-witness/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "molly-bish",
+    "title": "Molly Bish",
+    "source": "https://unsolved.com/gallery/molly-bish/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-06-25"
+  },
+  {
+    "id": "monica-libao",
+    "title": "Monica Libao",
+    "source": "https://unsolved.com/gallery/monica-libao/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "monika-rizzo",
+    "title": "Monika Rizzo",
+    "source": "https://unsolved.com/gallery/monika-rizzo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "morgan-nick",
+    "title": "Morgan Nick",
+    "source": "https://unsolved.com/gallery/morgan-nick/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2024-10-01"
+  },
+  {
+    "id": "mothers-psychic-instinct",
+    "title": "Mother’s Psychic Instinct",
+    "source": "https://unsolved.com/gallery/mothers-psychic-instinct/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "murder-center-stage",
+    "title": "Murder, Center Stage",
+    "source": "https://unsolved.com/gallery/murder-center-stage/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "my-paranormal-partner",
+    "title": "My Paranormal Partner",
+    "source": "https://unsolved.com/gallery/my-paranormal-partner/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mysterious-cancer-cluster",
+    "title": "Mysterious Cancer Cluster",
+    "source": "https://unsolved.com/gallery/mysterious-cancer-cluster/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mysterious-mutilations",
+    "title": "Mysterious Mutilations",
+    "source": "https://unsolved.com/gallery/mysterious-mutilations/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mystery-at-mile-marker-45",
+    "title": "Mystery at Mile Marker 45",
+    "source": "https://unsolved.com/gallery/mystery-at-mile-marker-45/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "mystery-on-the-rooftop",
+    "title": "Mystery on the Rooftop",
+    "source": "https://unsolved.com/gallery/mystery-on-the-rooftop/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "nancy-daddysman",
+    "title": "Nancy Daddysman",
+    "source": "https://unsolved.com/gallery/nancy-daddysman/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "nancy-myer",
+    "title": "Nancy Myer",
+    "source": "https://unsolved.com/gallery/nancy-myer/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "natasha-jennings",
+    "title": "Natasha Jennings",
+    "source": "https://unsolved.com/gallery/natasha-jennings/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "nazca-lines",
+    "title": "Nazca Lines",
+    "source": "https://unsolved.com/gallery/nazca-lines/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Archaeological interpretation",
+    "findingAsOf": "1994"
+  },
+  {
+    "id": "neighborly-ghost",
+    "title": "Neighborly Ghost",
+    "source": "https://unsolved.com/gallery/neighborly-ghost/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "new-york-serial-rapist",
+    "title": "New York Serial Rapist",
+    "source": "https://unsolved.com/gallery/new-york-serial-rapist/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "no-ride-home",
+    "title": "No Ride Home",
+    "source": "https://unsolved.com/gallery/no-ride-home/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2021-04-05"
+  },
+  {
+    "id": "noahs-ark-2",
+    "title": "Noah’s Ark",
+    "source": "https://unsolved.com/gallery/noahs-ark-2/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "norman-ladner",
+    "title": "Norman Ladner",
+    "source": "https://unsolved.com/gallery/norman-ladner/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "nova-guthrie-craig-pritchert",
+    "title": "Nova Guthrie & Craig Pritchert",
+    "source": "https://unsolved.com/gallery/nova-guthrie-craig-pritchert/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ogo-pogo",
+    "title": "Ogo Pogo",
+    "source": "https://unsolved.com/gallery/ogo-pogo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "oliver-munson",
+    "title": "Oliver Munson",
+    "source": "https://unsolved.com/gallery/oliver-munson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2013-12-20"
+  },
+  {
+    "id": "oneal-moore",
+    "title": "O’Neal Moore",
+    "source": "https://unsolved.com/gallery/oneal-moore/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2016-03-31"
+  },
+  {
+    "id": "palo-alto-drive-by-shooting",
+    "title": "Palo Alto Drive by Shooting",
+    "source": "https://unsolved.com/gallery/palo-alto-drive-by-shooting/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "pamela-page",
+    "title": "Pamela Page",
+    "source": "https://unsolved.com/gallery/pamela-page/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "paranormal-rangers",
+    "title": "Paranormal Rangers",
+    "source": "https://unsolved.com/gallery/paranormal-rangers/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "park-bench-murders",
+    "title": "Park Bench Murders",
+    "source": "https://unsolved.com/gallery/park-bench-murders/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "pat-robertson-bomb-attempt",
+    "title": "Pat Robertson Bomb Attempt",
+    "source": "https://unsolved.com/gallery/pat-robertson-bomb-attempt/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "patricia-meehan",
+    "title": "Patricia Meehan",
+    "source": "https://unsolved.com/gallery/patricia-meehan/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "patrick-sean-kelly",
+    "title": "Patrick Sean Kelly",
+    "source": "https://unsolved.com/gallery/patrick-sean-kelly/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "patsy-wright",
+    "title": "Patsy Wright",
+    "source": "https://unsolved.com/gallery/patsy-wright/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "patty-stallings",
+    "title": "Patty Stallings",
+    "source": "https://unsolved.com/gallery/patty-stallings/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Exonerated",
+    "findingAsOf": "1991-09-20"
+  },
+  {
+    "id": "paul-whipkey",
+    "title": "Paul Whipkey",
+    "source": "https://unsolved.com/gallery/paul-whipkey/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "pedro-uribe",
+    "title": "Pedro Uribe",
+    "source": "https://unsolved.com/gallery/pedro-uribe/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "permon-gilbert",
+    "title": "Permon Gilbert",
+    "source": "https://unsolved.com/gallery/permon-gilbert/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "philip-breen",
+    "title": "Philip Breen",
+    "source": "https://unsolved.com/gallery/philip-breen/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "philip-innes-fraser",
+    "title": "Philip Innes Fraser",
+    "source": "https://unsolved.com/gallery/philip-innes-fraser/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "philip-taylor-kramer",
+    "title": "Philip Taylor Kramer",
+    "source": "https://unsolved.com/gallery/philip-taylor-kramer/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "phoenix-mystery-lights",
+    "title": "Phoenix Mystery Lights",
+    "source": "https://unsolved.com/gallery/phoenix-mystery-lights/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": null
+  },
+  {
+    "id": "pierre",
+    "title": "Pierre",
+    "source": "https://unsolved.com/gallery/pierre/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "plummers-treasure",
+    "title": "Plummer’s Treasure",
+    "source": "https://unsolved.com/gallery/plummers-treasure/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "point-blank-shooting",
+    "title": "Point Blank Shooting",
+    "source": "https://unsolved.com/gallery/point-blank-shooting/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "poison-pen-murder",
+    "title": "Poison Pen Murder",
+    "source": "https://unsolved.com/gallery/poison-pen-murder/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "poverty-island-treasure",
+    "title": "Poverty Island Treasure",
+    "source": "https://unsolved.com/gallery/poverty-island-treasure/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "premonition-of-murder",
+    "title": "Premonition of Murder",
+    "source": "https://unsolved.com/gallery/premonition-of-murder/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "prostitute-serial-killer",
+    "title": "Prostitute Serial Killer",
+    "source": "https://unsolved.com/gallery/prostitute-serial-killer/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "rae-ann-mossor",
+    "title": "Rae Ann Mossor",
+    "source": "https://unsolved.com/gallery/rae-ann-mossor/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ralph-probst",
+    "title": "Ralph Probst",
+    "source": "https://unsolved.com/gallery/ralph-probst/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "randall-utterback",
+    "title": "Randall Utterback",
+    "source": "https://unsolved.com/gallery/randall-utterback/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "randy-mark-yager",
+    "title": "Randy Mark Yager",
+    "source": "https://unsolved.com/gallery/randy-mark-yager/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2014-10-17"
+  },
+  {
+    "id": "ray-hickenbotham",
+    "title": "Ray Hickenbotham",
+    "source": "https://unsolved.com/gallery/ray-hickenbotham/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "rebecca-young",
+    "title": "Rebecca Young",
+    "source": "https://unsolved.com/gallery/rebecca-young/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "resurrection-mary",
+    "title": "Resurrection Mary",
+    "source": "https://unsolved.com/gallery/resurrection-mary/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "rhonda-hinson",
+    "title": "Rhonda Hinson",
+    "source": "https://unsolved.com/gallery/rhonda-hinson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2025-12-27"
+  },
+  {
+    "id": "richard-bare",
+    "title": "Richard Bare",
+    "source": "https://unsolved.com/gallery/richard-bare/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "richard-bocklage",
+    "title": "Richard Bocklage",
+    "source": "https://unsolved.com/gallery/richard-bocklage/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "robert-borton",
+    "title": "Robert Borton",
+    "source": "https://unsolved.com/gallery/robert-borton/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "robert-dirscherl",
+    "title": "Robert Dirscherl",
+    "source": "https://unsolved.com/gallery/robert-dirscherl/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "robert-fisher",
+    "title": "Robert Fisher",
+    "source": "https://unsolved.com/gallery/robert-fisher/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Fugitive sought",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "robert-hamrick",
+    "title": "Robert Hamrick",
+    "source": "https://unsolved.com/gallery/robert-hamrick/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "roberto-ramirez",
+    "title": "Roberto Ramirez",
+    "source": "https://unsolved.com/gallery/roberto-ramirez/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "roberto-solis",
+    "title": "Roberto Solis",
+    "source": "https://unsolved.com/gallery/roberto-solis/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "roger-dean",
+    "title": "Roger Dean",
+    "source": "https://unsolved.com/gallery/roger-dean/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2025-01-16"
+  },
+  {
+    "id": "rogest-cain",
+    "title": "Rogest Cain",
+    "source": "https://unsolved.com/gallery/rogest-cain/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "roswell",
+    "title": "Roswell",
+    "source": "https://unsolved.com/gallery/roswell/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Official explanation published",
+    "findingAsOf": "2024-03-08"
+  },
+  {
+    "id": "russell-evans",
+    "title": "Russell Evans",
+    "source": "https://unsolved.com/gallery/russell-evans/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "sabrina-aisenberg",
+    "title": "Sabrina Aisenberg",
+    "source": "https://unsolved.com/gallery/sabrina-aisenberg/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-06-11"
+  },
+  {
+    "id": "sacramento-serial-rapist",
+    "title": "Sacramento Serial Rapist",
+    "source": "https://unsolved.com/gallery/sacramento-serial-rapist/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "sagebrush-rebellion",
+    "title": "Sagebrush Rebellion",
+    "source": "https://unsolved.com/gallery/sagebrush-rebellion/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "sal-guardado",
+    "title": "Sal Guardado",
+    "source": "https://unsolved.com/gallery/sal-guardado/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "sally-mcnelly-shane-stewart",
+    "title": "Sally McNelly & Shane Stewart",
+    "source": "https://unsolved.com/gallery/sally-mcnelly-shane-stewart/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2016-11-14"
+  },
+  {
+    "id": "salvatore-caruana",
+    "title": "Salvatore Caruana",
+    "source": "https://unsolved.com/gallery/salvatore-caruana/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "scott-johnson",
+    "title": "Scott Johnson",
+    "source": "https://unsolved.com/gallery/scott-johnson/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "scott-merz",
+    "title": "Scott Merz",
+    "source": "https://unsolved.com/gallery/scott-merz/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "selena-edon",
+    "title": "Selena Edon",
+    "source": "https://unsolved.com/gallery/selena-edon/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "sharon-kinne",
+    "title": "Sharon Kinne",
+    "source": "https://unsolved.com/gallery/sharon-kinne/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Person located",
+    "findingAsOf": "2025-01-30"
+  },
+  {
+    "id": "shelly-malone",
+    "title": "Shelly Malone",
+    "source": "https://unsolved.com/gallery/shelly-malone/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "shopping-mall-abduction",
+    "title": "Shopping Mall Abduction",
+    "source": "https://unsolved.com/gallery/shopping-mall-abduction/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "shotgun-survivor",
+    "title": "Shotgun Survivor",
+    "source": "https://unsolved.com/gallery/shotgun-survivor/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "shroud-of-turin",
+    "title": "Shroud of Turin",
+    "source": "https://unsolved.com/gallery/shroud-of-turin/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Scientific finding published",
+    "findingAsOf": "2026-04-18"
+  },
+  {
+    "id": "skeleton-canyon-treasure",
+    "title": "Skeleton Canyon Treasure",
+    "source": "https://unsolved.com/gallery/skeleton-canyon-treasure/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "skeleton-in-a-box",
+    "title": "Skeleton in a Box",
+    "source": "https://unsolved.com/gallery/skeleton-in-a-box/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "sleepwalking",
+    "title": "Sleepwalking",
+    "source": "https://unsolved.com/gallery/sleepwalking/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "socorro-ufo",
+    "title": "Socorro UFO",
+    "source": "https://unsolved.com/gallery/socorro-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "something-in-the-sky",
+    "title": "Something in the Sky",
+    "source": "https://unsolved.com/gallery/something-in-the-sky/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "son-of-sam",
+    "title": "Son of Sam",
+    "source": "https://unsolved.com/gallery/son-of-sam/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "sonny-liston",
+    "title": "Sonny Liston",
+    "source": "https://unsolved.com/gallery/sonny-liston/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "speedboat-out-of-control",
+    "title": "Speedboat Out of Control",
+    "source": "https://unsolved.com/gallery/speedboat-out-of-control/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "spontaneous-combustion",
+    "title": "Spontaneous Combustion",
+    "source": "https://unsolved.com/gallery/spontaneous-combustion/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "st-croix-voodoo-murders",
+    "title": "St. Croix Voodoo Murders",
+    "source": "https://unsolved.com/gallery/st-croix-voodoo-murders/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "stanley-gryziec",
+    "title": "Stanley Gryziec",
+    "source": "https://unsolved.com/gallery/stanley-gryziec/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "star-palumbo",
+    "title": "Star Palumbo",
+    "source": "https://unsolved.com/gallery/star-palumbo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "steve-sandlin",
+    "title": "Steve Sandlin",
+    "source": "https://unsolved.com/gallery/steve-sandlin/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "stockton-arsonist",
+    "title": "Stockton Arsonist",
+    "source": "https://unsolved.com/gallery/stockton-arsonist/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "stolen-kids",
+    "title": "Stolen Kids",
+    "source": "https://unsolved.com/gallery/stolen-kids/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "stryder-starfyre",
+    "title": "Stryder Starfyre",
+    "source": "https://unsolved.com/gallery/stryder-starfyre/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "su-taraskiewicz",
+    "title": "Su Taraskiewicz",
+    "source": "https://unsolved.com/gallery/su-taraskiewicz/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-09-13"
+  },
+  {
+    "id": "su-ya-kim",
+    "title": "Su-Ya Kim",
+    "source": "https://unsolved.com/gallery/su-ya-kim/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "submarine-reincarnation",
+    "title": "Submarine Reincarnation",
+    "source": "https://unsolved.com/gallery/submarine-reincarnation/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "susan-harrison",
+    "title": "Susan Harrison",
+    "source": "https://unsolved.com/gallery/susan-harrison/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "susan-walsh",
+    "title": "Susan Walsh",
+    "source": "https://unsolved.com/gallery/susan-walsh/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "tami-lynn-leppert",
+    "title": "Tami Lynn Leppert",
+    "source": "https://unsolved.com/gallery/tami-lynn-leppert/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "tara-breckenridge",
+    "title": "Tara Breckenridge",
+    "source": "https://unsolved.com/gallery/tara-breckenridge/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "tatum-family-ghost",
+    "title": "Tatum Family Ghost",
+    "source": "https://unsolved.com/gallery/tatum-family-ghost/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ted-loseff",
+    "title": "Ted Loseff",
+    "source": "https://unsolved.com/gallery/ted-loseff/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "terri-mcclure",
+    "title": "Terri McClure",
+    "source": "https://unsolved.com/gallery/terri-mcclure/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "texas-ufo",
+    "title": "Texas UFO",
+    "source": "https://unsolved.com/gallery/texas-ufo/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "the-blob",
+    "title": "The Blob",
+    "source": "https://unsolved.com/gallery/the-blob/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "the-ghost-in-apartment-14",
+    "title": "The Ghost in Apartment 14",
+    "source": "https://unsolved.com/gallery/the-ghost-in-apartment-14/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "the-mothman-revisited",
+    "title": "The Mothman Revisited",
+    "source": "https://unsolved.com/gallery/the-mothman-revisited/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "the-queen-mary",
+    "title": "The Queen Mary",
+    "source": "https://unsolved.com/gallery/the-queen-mary/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "the-roswell-ufo-incident",
+    "title": "The Roswell UFO Incident",
+    "source": "https://unsolved.com/gallery/the-roswell-ufo-incident/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "the-severed-head",
+    "title": "The Severed Head",
+    "source": "https://unsolved.com/gallery/the-severed-head/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "timothy-coombs",
+    "title": "Timothy Coombs",
+    "source": "https://unsolved.com/gallery/timothy-coombs/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Fugitive sought",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "tom-dixon",
+    "title": "Tom Dixon",
+    "source": "https://unsolved.com/gallery/tom-dixon/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "tom-kueter",
+    "title": "Tom Kueter",
+    "source": "https://unsolved.com/gallery/tom-kueter/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "tom-roche",
+    "title": "Tom Roche",
+    "source": "https://unsolved.com/gallery/tom-roche/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "tommy-burkett",
+    "title": "Tommy Burkett",
+    "source": "https://unsolved.com/gallery/tommy-burkett/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "tony-lombardi",
+    "title": "Tony Lombardi",
+    "source": "https://unsolved.com/gallery/tony-lombardi/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "tracey-kirkpatrick",
+    "title": "Tracey Kirkpatrick",
+    "source": "https://unsolved.com/gallery/tracey-kirkpatrick/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "tsunami-spirits",
+    "title": "Tsunami Spirits",
+    "source": "https://unsolved.com/gallery/tsunami-spirits/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "tupac-shakur",
+    "title": "Tupac Shakur",
+    "source": "https://unsolved.com/gallery/tupac-shakur/",
+    "officialArchiveStatus": "Solved",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2026-10-13"
+  },
+  {
+    "id": "ufo-abduction-missing-time",
+    "title": "UFO Abduction: Missing Time",
+    "source": "https://unsolved.com/gallery/ufo-abduction-missing-time/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "ufo-disappearance",
+    "title": "UFO Disappearance",
+    "source": "https://unsolved.com/gallery/ufo-disappearance/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "victor-gerena",
+    "title": "Victor Gerena",
+    "source": "https://unsolved.com/gallery/victor-gerena/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
+  },
+  {
+    "id": "victorios-peak-treasure",
+    "title": "Victorio’s Peak Treasure",
+    "source": "https://unsolved.com/gallery/victorios-peak-treasure/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "vince-foster",
+    "title": "Vince Foster",
+    "source": "https://unsolved.com/gallery/vince-foster/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "wallace-thrasher",
+    "title": "Wallace Thrasher",
+    "source": "https://unsolved.com/gallery/wallace-thrasher/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "walter-aeoecurlyae%c2%9d-green",
+    "title": "Walter “Curly” Green",
+    "source": "https://unsolved.com/gallery/walter-aeoecurlyae%c2%9d-green/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "washington-insider-murder",
+    "title": "Washington Insider Murder",
+    "source": "https://unsolved.com/gallery/washington-insider-murder/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "what-happened-to-josh",
+    "title": "What Happened to Josh?",
+    "source": "https://unsolved.com/gallery/what-happened-to-josh/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "who-was-jack-the-ripper",
+    "title": "Who Was Jack the Ripper?",
+    "source": "https://unsolved.com/gallery/who-was-jack-the-ripper/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "william-bishop",
+    "title": "William Bishop",
+    "source": "https://unsolved.com/gallery/william-bishop/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "william-fischer",
+    "title": "William Fischer",
+    "source": "https://unsolved.com/gallery/william-fischer/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "william-hendrick",
+    "title": "William Hendrick",
+    "source": "https://unsolved.com/gallery/william-hendrick/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "william-junior-jordan",
+    "title": "William Junior Jordan",
+    "source": "https://unsolved.com/gallery/william-junior-jordan/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "woody-kelly",
+    "title": "Woody Kelly",
+    "source": "https://unsolved.com/gallery/woody-kelly/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "wytheville-ufo-sightings",
+    "title": "Wytheville UFO Sightings",
+    "source": "https://unsolved.com/gallery/wytheville-ufo-sightings/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "yeti",
+    "title": "Yeti",
+    "source": "https://unsolved.com/gallery/yeti/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  },
+  {
+    "id": "yves-emmanuel-laurent-hernas",
+    "title": "Yves Emmanuel & Laurent Hernas",
+    "source": "https://unsolved.com/gallery/yves-emmanuel-laurent-hernas/",
+    "officialArchiveStatus": "Open",
+    "reviewState": "awaiting-review",
+    "checked": null,
+    "finding": null,
+    "findingAsOf": null
+  }
+]

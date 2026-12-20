@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="entrance-transition.css?v=1" />
+    <title>Three entrances · Unsolved Mysteries</title>
+    <link rel="stylesheet" href="concepts.css?v=tv-1" />
+  </head>
+  <body>
+    <main id="scene" class="transmission">
+      <div class="scene-art" aria-hidden="true"></div>
+      <div class="shade" aria-hidden="true"></div>
+      <div class="atmosphere" aria-hidden="true"></div>
+      <div class="practical" aria-hidden="true"></div>
+      <header>
+        <a class="brand" href="concepts.html">UNSOLVED / ENTRANCES</a>
+        <nav aria-label="Compare entrance concepts">
+          <a href="?concept=transmission">01 Transmission</a
+          ><a href="?concept=file">02 Open file</a
+          ><a href="?concept=inside">03 Inside</a>
+        </nav>
+      </header>
+      <section class="invitation">
+        <p class="eyebrow" id="eyebrow"></p>
+        <h1>Unsolved<br />Mysteries</h1>
+        <p class="hook" id="hook"></p>
+        <p class="description" id="description"></p>
+        <div class="actions">
+          <a class="enter" href="index.html"
+            >Enter archive <span aria-hidden="true">↗</span></a
+          ><a class="search" href="index.html#archive">Search cases</a>
+        </div>
+        <p class="case-tease" id="tease"></p>
+      </section>
+      <footer>
+        <span id="concept-label"></span>
+        <div>
+          <button id="motion" type="button">Pause atmosphere</button
+          ><button id="sound" type="button">Enable sound</button>
+        </div>
+        <small>Independent fan archive · Original concept illustration</small>
+      </footer>
+    </main>
+    <audio id="music" loop preload="metadata"></audio>
+    <script src="concepts.js"></script>
+    <script src="transmission-screen.js?v=2"></script>
+  </body>
+</html>

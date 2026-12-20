@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="entrance-transition.css?v=1" />
+    <script>
+      try {
+        const entranceAt = Number(
+          sessionStorage.getItem("archive-entry-transition"),
+        );
+        sessionStorage.removeItem("archive-entry-transition");
+        if (entranceAt && Date.now() - entranceAt < 10000)
+          document.documentElement.classList.add("entrance-arriving");
+        if (
+          location.pathname.endsWith("/") &&
+          !location.search &&
+          !location.hash &&
+          localStorage.getItem("archive-entry-seen") !== "true"
+        )
+          location.replace(new URL("intro.html", location.href).href);
+      } catch {}
+    </script>
+    <meta name="theme-color" content="#101c22" />
+    <title>Unsolved Mysteries — The Fan Case Archive</title>
+    <link rel="stylesheet" href="style.css?v=archive-11" />
+    <link rel="stylesheet" href="map.css?v=archive-11" />
+    <link rel="stylesheet" href="music.css?v=archive-11" />
+    <link rel="stylesheet" href="folder-3d.css?v=archive-11" />
+    <link rel="stylesheet" href="dossier.css?v=archive-11" />
+    <link rel="stylesheet" href="hero-motion.css?v=atmosphere-14" />
+    <link rel="stylesheet" href="reader.css?v=archive-11" />
+    <link rel="stylesheet" href="page-art.css?v=archive-11" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#" aria-label="Unsolved Mysteries fan archive"
+        ><span>UNSOLVED</span><span>MYSTERIES</span></a
+      >
+      <nav>
+        <a href="intro.html">Introduction</a> <a href="#archive">The archive</a
+        ><a href="#atlas">Field map</a
+        ><button id="sound" aria-pressed="false" hidden>
+          Sound unavailable
+        </button>
+      </nav>
+    </header>
+    <a class="skip-link" href="#archive">Skip to case files</a>
+    <main>
+      <section class="hero">
+        <img
+          class="hero-image"
+          src="assets/robert-stack-hero-v2.webp"
+          alt="Original AI-created tribute portrait of Robert Stack in a beige trench coat against nighttime fog"
+          fetchpriority="high"
+        />
+        <div class="hero-copy">
+          <p class="eyebrow">THE STORIES STAY WITH YOU.</p>
+          <h1><span>UNSOLVED</span><span>MYSTERIES</span></h1>
+          <p class="hero-label">The independent fan case archive</p>
+          <p>
+            A familiar voice. An unanswered question.<br />Return to the cases
+            that never left you.
+          </p>
+          <form id="hero-search-form" class="hero-discovery">
+            <label class="sr-only" for="hero-search"
+              >Search the case archive</label
+            ><input
+              id="hero-search"
+              type="search"
+              placeholder="Search a name, place or case…"
+            /><button type="submit">Find a case ↗</button>
+          </form>
+          <a class="primary" href="#archive"
+            >Search the case files <span>↗</span></a
+          >
+          <span class="hero-note"
+            >A tribute to the series and original host Robert Stack.<br />Original
+            AI artwork · No affiliation or endorsement.</span
+          >
+        </div>
+        <div class="hero-bottom">
+          <span>EST. 1987 / STILL SEARCHING</span
+          ><span>KEEP LOOKING. KEEP QUESTIONING.</span
+          ><a href="#archive">SCROLL TO INVESTIGATE ↓</a>
+        </div>
+      </section>
+      <section id="archive" class="archive">
+        <div class="stats">
+          <div>
+            <strong id="catalog-total">—</strong
+            ><span>PUBLIC CASE RECORDS</span>
+          </div>
+          <div>
+            <strong id="review-total">—</strong
+            ><span>SOURCE-REVIEWED FILES</span>
+          </div>
+          <div>
+            <strong id="mapped-total">—</strong
+            ><span>PUBLIC CITY REFERENCES</span>
+          </div>
+        </div>
+        <div class="section-top">
+          <div>
+            <p class="eyebrow">THE CASE FILES / AN OPEN ARCHIVE</p>
+            <h2>Someone knows something.</h2>
+          </div>
+          <p>
+            Look closer. Separate what we know<br />from what we can only
+            imagine.
+          </p>
+        </div>
+        <div class="search-hero">
+          <label class="search" for="search"
+            ><span aria-hidden="true">⌕</span
+            ><input
+              id="search"
+              type="search"
+              aria-label="Search case titles, descriptions and known locations"
+              placeholder="A name, a place, an unanswered question…"
+              autocomplete="off" /></label
+          ><span class="search-hint"
+            >Search titles, descriptions and known locations</span
+          >
+        </div>
+        <div class="discovery-bar">
+          <label
+            >Category<select id="category-quick">
+              <option>All cases</option>
+            </select></label
+          >
+          <div class="discovery-view" role="group" aria-label="Discovery view">
+            <button type="button" data-view="folders" aria-pressed="true">
+              ▤ Folders</button
+            ><button type="button" data-view="map" aria-pressed="false">
+              ⌖ Map
+            </button>
+          </div>
+        </div>
+        <details id="filter-panel" class="filter-panel" open>
+          <summary id="filter-summary">
+            Refine cases · Category, status & sort
+          </summary>
+          <div class="toolbar">
+            <div
+              id="filters"
+              role="group"
+              aria-label="Filter by category"
+            ></div>
+            <div class="selects">
+              <label
+                >Independent review<select id="review-filter">
+                  <option value="all">All review states</option>
+                  <option value="reviewed">Source-reviewed files</option>
+                  <option value="unreviewed">Awaiting review</option>
+                  <option value="unconfirmed">
+                    Reviewed · outcome unconfirmed
+                  </option>
+                  <option value="developments">With developments</option>
+                  <option value="solved">Solved / person located</option>
+                  <option value="open">Open / fugitive sought</option>
+                  <option value="pending">Court proceedings</option>
+                  <option value="explained">
+                    Published official / scientific finding
+                  </option>
+                  <option value="identified">
+                    Victim identified (not necessarily solved)
+                  </option>
+                </select></label
+              >
+              <label
+                >Series label
+                <select id="status-filter">
+                  <option value="all">All statuses</option>
+                </select></label
+              ><label
+                >Sort
+                <select id="sort-filter">
+                  <option value="featured">Reviewed &amp; featured</option>
+                  <option value="updates">Newest sourced development</option>
+                  <option value="az">Title A–Z</option>
+                  <option value="za">Title Z–A</option>
+                </select></label
+              >
+            </div>
+          </div>
+        </details>
+        <section
+          id="new-developments"
+          class="new-developments"
+          aria-labelledby="developments-title"
+        >
+          <p class="eyebrow">DATED DEVELOPMENTS / BEYOND THE BROADCAST</p>
+          <h3 id="developments-title">The story has moved forward.</h3>
+          <div id="development-cards"></div>
+        </section>
+        <div class="research-progress">
+          <p class="eyebrow">BEYOND THE ORIGINAL BROADCAST</p>
+          <p id="review-progress" role="status">
+            Loading independent review coverage…
+          </p>
+          <p>
+            Open a folder for the source-dated status finding, synopsis and
+            later developments. Brown folders await your investigation.
+          </p>
+        </div>
+        <div class="catalog-count">
+          <span id="result-count" role="status" aria-live="polite"
+            >Loading case catalog…</span
+          >
+          <div class="catalog-actions">
+            <button id="copy-search" type="button">Copy search link ↗</button
+            ><button id="reset" type="button">Reset filters ↺</button>
+          </div>
+        </div>
+        <details class="coverage-details">
+          <summary>Catalog coverage & source notes</summary>
+          <p class="catalog-note" id="coverage-note">
+            Loading source coverage…
+          </p>
+        </details>
+        <details id="broadcast-guide" class="broadcast-guide">
+          <summary>Looking for a story beyond the 411 gallery records?</summary>
+          <p>
+            Search a broader episode-guide index. These are historical subject
+            labels, including repeats and joint subjects; they are not
+            independently reviewed case files. Names and aliases still need
+            reconciliation.
+          </p>
+          <label for="broadcast-query">Find an episode-guide subject</label>
+          <input
+            id="broadcast-query"
+            type="search"
+            placeholder="Name, place or segment label"
+            autocomplete="off"
+          />
+          <p id="broadcast-count" role="status" aria-live="polite">
+            The supplemental index loads when opened.
+          </p>
+          <div id="broadcast-results"></div>
+          <div id="broadcast-pagination" class="pagination"></div>
+          <p class="broadcast-credit">
+            Episode metadata:
+            <a
+              href="https://en.wikipedia.org/wiki/List_of_Unsolved_Mysteries_episodes"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Wikipedia episode guide</a
+            >,
+            <a
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >CC BY-SA 4.0</a
+            >. Secondary source; dated pre-2008 rows only. This does not
+            establish complete broadcast coverage.
+          </p>
+        </details>
+        <div id="cards" class="cards"></div>
+        <p id="empty" hidden>
+          No case files match. Try a surname, another location, or reset the
+          filters.
+        </p>
+        <div
+          class="pagination"
+          id="pagination"
+          aria-label="Case result pages"
+        ></div>
+      </section>
+      <section id="atlas" class="atlas-real">
+        <div class="map-heading">
+          <div>
+            <p class="eyebrow">FOLLOW THE GEOGRAPHY</p>
+            <h2>Every place holds a story.</h2>
+          </div>
+          <p>
+            Explore real geography. Source-backed public city references connect
+            the cases, with approximate accuracy disclosed. Search and filters
+            above also refine the map.
+          </p>
+        </div>
+        <div class="map-toolbar">
+          <button id="map-fit" type="button">Fit matching cases</button
+          ><button id="map-reset" type="button">Reset map view</button
+          ><span id="map-count">Loading sourced locations…</span>
+        </div>
+        <div id="case-map"></div>
+        <div class="map-status-key" aria-label="Map finding legend">
+          <span class="solved">Dated solved / located finding</span
+          ><span class="open">Official open / sought notice</span
+          ><span class="pending">Dated court proceedings</span
+          ><span class="unreviewed">Current finding unverified</span>
+        </div>
+        <details class="map-list-panel">
+          <summary>Browse mapped cases as an accessible list</summary>
+          <div id="map-list"></div>
+        </details>
+        <p id="map-note">Loading location provenance…</p>
+      </section>
+      <section class="closing">
+        <p class="eyebrow">CURIOSITY IS ONLY THE BEGINNING.</p>
+        <h2>Leave room for the unknown.</h2>
+        <p>
+          Explore thoughtfully. Question assumptions. Respect the people behind
+          real stories.
+        </p>
+        <a href="#archive">Return to the case files ↑</a>
+      </section>
+    </main>
+    <a class="mobile-search-shortcut" href="#archive"
+      >⌕ Search 411 case files</a
+    >
+    <footer>
+      <span class="brand">UNSOLVED</span>
+      <p>
+        Independent fan concept. Not affiliated with or endorsed by Unsolved
+        Mysteries.<br />Original AI tribute artwork and source-linked case
+        files. Illustrations are not case evidence. Sources in every file.
+      </p>
+      <span
+        >EDITION 09 · PHYSICAL DOSSIERS<br />CODEX PREVIEW / 2026.12.20</span
+      >
+    </footer>
+    <dialog id="detail" aria-labelledby="case-title">
+      <button id="close" aria-label="Close case">✕</button>
+      <div id="detail-body"></div>
+    </dialog>
+    <script src="folder-3d.js?v=archive-11"></script>
+    <script src="dossier.js?v=archive-11"></script>
+    <script src="app.js?v=archive-11"></script>
+    <script src="audio.js?v=archive-11"></script>
+    <script src="map.js?v=archive-11"></script>
+    <script src="hero-motion.js?v=atmosphere-14"></script>
+    <script src="hero-title.js?v=atmosphere-14"></script>
+    <script src="broadcast-index.js?v=archive-11"></script>
+    <script src="page-art.js?v=archive-11"></script>
+  </body>
+</html>

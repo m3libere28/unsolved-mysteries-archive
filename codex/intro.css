@@ -1,0 +1,482 @@
+:root {
+  color-scheme: dark;
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #f1ece0;
+  background: #0b1115;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button,
+input {
+  font: inherit;
+}
+button,
+a,
+input {
+  touch-action: manipulation;
+}
+button {
+  cursor: pointer;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #e3c88e;
+  outline-offset: 6px;
+}
+.entrance {
+  min-height: 100dvh;
+  position: relative;
+  overflow: hidden;
+  padding: 0 6.5%;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+}
+.scene {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background: #152025 url("assets/intro-archive-room.webp") center/cover
+    no-repeat;
+}
+.scene:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      #080f15ed 0,
+      #0a1219cc 30%,
+      #0a121948 65%,
+      #0a121925
+    ),
+    linear-gradient(
+      0deg,
+      #070e15e8,
+      transparent 30%,
+      transparent 80%,
+      #070e1555
+    );
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 0 25px;
+  gap: 25px;
+  border-bottom: 1px solid #e0d4b52e;
+}
+.wordmark {
+  font:
+    700 17px/1.1 Consolas,
+    monospace;
+  letter-spacing: 3.5px;
+}
+.wordmark span {
+  display: block;
+}
+.skip {
+  font-size: 11px;
+  letter-spacing: 0.7px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  color: #c9c8b9;
+}
+.transmission {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 21px;
+  font:
+    8px/1.5 Consolas,
+    monospace;
+  letter-spacing: 1.9px;
+  color: #7f969b;
+}
+.signal {
+  color: #c5b88e;
+}
+.invitation {
+  width: min(650px, 60%);
+  padding: 65px 0 55px;
+}
+.eyebrow {
+  font:
+    9px/1.7 Consolas,
+    monospace;
+  color: #cbb587;
+  letter-spacing: 2px;
+}
+h1 {
+  font:
+    clamp(62px, 6.6vw, 104px)/0.99 "Libre Caslon Display",
+    Georgia,
+    serif;
+  letter-spacing: -1.5px;
+  margin: 27px 0 25px;
+}
+h1 em {
+  font-weight: 400;
+  color: #cfb98e;
+}
+.lede {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #b9c3c4;
+  margin: 0 0 18px;
+}
+.invitation-note {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #899fa4;
+}
+.enter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 330px;
+  min-height: 58px;
+  background: #b9a176;
+  color: #141b20;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 17px 23px;
+  margin-top: 27px;
+  box-shadow: 0 6px 25px #0003;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+.enter:hover {
+  background: #d0ba90;
+  transform: translateY(-2px);
+}
+.enter span {
+  font-size: 20px;
+}
+.search-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 420px;
+  margin: 26px 0 13px;
+  color: #809195;
+  font:
+    8px Consolas,
+    monospace;
+  letter-spacing: 1.4px;
+}
+.search-divider:after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #b9a17630;
+}
+form {
+  display: flex;
+  max-width: 420px;
+  border: 1px solid #8a9b9e50;
+  background: #101b22c9;
+}
+input {
+  min-width: 0;
+  flex: 1;
+  width: 100%;
+  border: 0;
+  background: none;
+  color: #f1ece0;
+  padding: 16px;
+  font-size: 12px;
+}
+button {
+  min-height: 48px;
+  border: 0;
+  border-left: 1px solid #8a9b9e40;
+  background: transparent;
+  color: #d0ba90;
+  padding: 13px 18px;
+  font-size: 11px;
+}
+.desk-note {
+  position: absolute;
+  right: 9%;
+  top: 48%;
+  width: 210px;
+  color: #e3d8bf;
+  border-left: 1px solid #bca57780;
+  padding: 0 0 0 20px;
+  transform: rotate(-2deg);
+  text-shadow: 0 1px 5px #000;
+}
+.note-number {
+  font:
+    8px Consolas,
+    monospace;
+  letter-spacing: 2px;
+  color: #b9a176;
+}
+.desk-note p {
+  font:
+    29px/1.25 "Libre Caslon Display",
+    Georgia,
+    serif;
+  margin: 16px 0;
+}
+.note-rule {
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: #bca57780;
+  margin-bottom: 16px;
+}
+.desk-note small {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #b0b4ab;
+}
+footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  border-top: 1px solid #e0d4b522;
+  padding: 18px 0 25px;
+  font-size: 8px;
+  line-height: 1.9;
+  letter-spacing: 0.2px;
+  color: #758c92;
+}
+footer strong {
+  font-weight: 500;
+  color: #a6b0ad;
+}
+.scene-credit {
+  text-align: right;
+}
+.sr-only {
+  position: absolute;
+  clip: rect(0, 0, 0, 0);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.invitation {
+  animation: invite 0.9s ease-out both;
+}
+@keyframes invite {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (max-width: 850px) {
+  .invitation {
+    width: 75%;
+    padding-top: 55px;
+  }
+  .desk-note {
+    right: 4%;
+    width: 145px;
+    top: 51%;
+    opacity: 0.8;
+  }
+  .desk-note p {
+    font-size: 23px;
+  }
+}
+@media (max-width: 600px) {
+  .entrance {
+    padding: 0 7%;
+    min-height: 100dvh;
+  }
+  .scene {
+    background-position: 66% center;
+  }
+  .scene:after {
+    background:
+      linear-gradient(90deg, #080f15f2, #0a1219b0),
+      linear-gradient(0deg, #070e15, transparent 70%);
+  }
+  header {
+    padding: 23px 0 17px;
+  }
+  .wordmark {
+    font-size: 14px;
+    letter-spacing: 2.8px;
+  }
+  .skip {
+    font-size: 9px;
+    letter-spacing: 0;
+  }
+  .transmission {
+    font-size: 7px;
+    letter-spacing: 1.1px;
+  }
+  .transmission > span:last-child {
+    display: none;
+  }
+  .invitation {
+    width: 100%;
+    padding: 45px 0 40px;
+  }
+  h1 {
+    font-size: 66px;
+    line-height: 1.02;
+    letter-spacing: -1px;
+    margin-block: 24px;
+  }
+  .eyebrow {
+    font-size: 8px;
+    max-width: 290px;
+    line-height: 1.9;
+  }
+  .lede {
+    font-size: 13px;
+  }
+  .invitation-note {
+    font-size: 11px;
+  }
+  .enter {
+    max-width: none;
+    min-height: 55px;
+  }
+  form {
+    max-width: none;
+  }
+  .desk-note {
+    display: none;
+  }
+  footer {
+    display: block;
+    font-size: 8px;
+    padding: 15px 0;
+  }
+  .scene-credit {
+    text-align: left;
+    margin-top: 10px;
+  }
+}
+@media (max-height: 780px) and (min-width: 601px) {
+  .invitation {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+  h1 {
+    font-size: 75px;
+  }
+  .invitation-note {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .invitation {
+    animation: none;
+  }
+  .enter {
+    transition: none;
+  }
+}
+
+/* Research refinement: the message remains still, and the archive offers useful paths immediately. */
+.invitation {
+  animation: none;
+}
+.case-paths {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  max-width: 440px;
+  margin-top: 12px;
+}
+.case-paths a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 10px;
+  color: #c1bba8;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: #8f805655;
+}
+.case-paths a:hover {
+  color: #f0d7a2;
+}
+.invitation-note {
+  color: #a7b3b4;
+  font-size: 12px;
+}
+.skip {
+  color: #d9d4c6;
+}
+.scene-credit {
+  color: #9aa8a6;
+}
+footer {
+  color: #94a3a3;
+}
+@media (max-width: 600px) {
+  .invitation {
+    padding-top: 35px;
+    padding-bottom: 24px;
+  }
+  h1 {
+    font-size: 58px;
+    margin: 22px 0;
+  }
+  .lede {
+    font-size: 13px;
+  }
+  .invitation-note {
+    font-size: 11px;
+    line-height: 1.9;
+  }
+  .case-paths {
+    gap: 4px 17px;
+  }
+  .case-paths a {
+    font-size: 10px;
+  }
+  .scene {
+    background-position: 72% center;
+  }
+  .scene:after {
+    background:
+      linear-gradient(90deg, #080f15eb, #0a1219a8),
+      linear-gradient(0deg, #070e15, transparent 70%);
+  }
+  .enter {
+    margin-top: 22px;
+  }
+  .search-divider {
+    margin-top: 22px;
+  }
+}
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 240ms;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}

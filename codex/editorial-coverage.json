@@ -1,0 +1,22 @@
+{
+  "catalogPages": 411,
+  "independentlyReviewed": 102,
+  "awaitingReview": 309,
+  "inDepthDossiers": 105,
+  "awaitingInDepthDossier": 306,
+  "mappedCityReferences": 79,
+  "withoutCoordinates": 332,
+  "filesWithSourcedImagery": 57,
+  "indexArtworkFallback": 346,
+  "scope": "Official public-gallery records, not a verified list of every broadcast segment.",
+  "caseLinkedYouTubeReferences": 380,
+  "uploadMetadataReviewedYouTubeMatches": 7,
+  "publisherOnlyYouTubeLinks": 373,
+  "awaitingYouTubeMatch": 31,
+  "outcomesUnconfirmedAfterReview": 36,
+  "originalContextIllustrations": 8,
+  "sourceDerivedChapterDiagrams": 1644,
+  "chapterVisualSurfaces": 2055,
+  "broadcastCandidateOccurrences": 1774,
+  "broadcastIndexScope": "Secondary subject groups, including repeats and aliases; not independently verified unique case files."
+}

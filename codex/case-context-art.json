@@ -1,0 +1,138 @@
+[
+  {
+    "id": "amy-bradley",
+    "url": "assets/case-context/amy-bradley.webp",
+    "alt": "Empty promenade aboard an imagined ocean liner overlooking the Caribbean Sea — original AI-generated context illustration, not a case photograph",
+    "kind": "Original context illustration",
+    "caption": "Empty promenade aboard an imagined ocean liner overlooking the Caribbean Sea. Original AI-generated editorial context; not a photograph, exact location, evidence or reconstruction of events.",
+    "sourceUrl": "https://unsolved.com/gallery/amy-bradley/",
+    "credit": "Original archive interface illustration generated with OpenAI imagegen, 2026-12-20",
+    "rights": "AI-generated original context illustration; no third-party source photograph copied",
+    "contextFact": "Caribbean voyage",
+    "contextSourceUrl": "https://unsolved.com/gallery/amy-bradley/",
+    "generated": "2026-12-20",
+    "contactSheetPanel": {
+      "row": 1,
+      "column": 1
+    }
+  },
+  {
+    "id": "anthonette-cayedito",
+    "url": "assets/case-context/anthonette-cayedito.webp",
+    "alt": "Imagined quiet residential street in Gallup, New Mexico — original AI-generated context illustration, not a case photograph",
+    "kind": "Original context illustration",
+    "caption": "Imagined quiet residential street in Gallup, New Mexico. Original AI-generated editorial context; not a photograph, exact location, evidence or reconstruction of events.",
+    "sourceUrl": "https://unsolved.com/gallery/anthonette-cayedito/",
+    "credit": "Original archive interface illustration generated with OpenAI imagegen, 2026-12-20",
+    "rights": "AI-generated original context illustration; no third-party source photograph copied",
+    "contextFact": "Gallup, New Mexico",
+    "contextSourceUrl": "https://unsolved.com/gallery/anthonette-cayedito/",
+    "generated": "2026-12-20",
+    "contactSheetPanel": {
+      "row": 1,
+      "column": 2
+    }
+  },
+  {
+    "id": "kristen-modafferi",
+    "url": "assets/case-context/kristen-modafferi.webp",
+    "alt": "Imagined foggy San Francisco coastal overlook — original AI-generated context illustration, not a case photograph",
+    "kind": "Original context illustration",
+    "caption": "Imagined foggy San Francisco coastal overlook. Original AI-generated editorial context; not a photograph, exact location, evidence or reconstruction of events.",
+    "sourceUrl": "https://unsolved.com/gallery/kristen-modafferi/",
+    "credit": "Original archive interface illustration generated with OpenAI imagegen, 2026-12-20",
+    "rights": "AI-generated original context illustration; no third-party source photograph copied",
+    "contextFact": "San Francisco, California",
+    "contextSourceUrl": "https://unsolved.com/gallery/kristen-modafferi/",
+    "generated": "2026-12-20",
+    "contactSheetPanel": {
+      "row": 2,
+      "column": 1
+    }
+  },
+  {
+    "id": "no-ride-home",
+    "url": "assets/case-context/no-ride-home.webp",
+    "alt": "Imagined rural Kansas road through grassland — original AI-generated context illustration, not a case photograph",
+    "kind": "Original context illustration",
+    "caption": "Imagined rural Kansas road through grassland. Original AI-generated editorial context; not a photograph, exact location, evidence or reconstruction of events.",
+    "sourceUrl": "https://unsolved.com/gallery/no-ride-home/",
+    "credit": "Original archive interface illustration generated with OpenAI imagegen, 2026-12-20",
+    "rights": "AI-generated original context illustration; no third-party source photograph copied",
+    "contextFact": "La Cygne, Kansas",
+    "contextSourceUrl": "https://unsolved.com/gallery/no-ride-home/",
+    "generated": "2026-12-20",
+    "contactSheetPanel": {
+      "row": 2,
+      "column": 2
+    }
+  },
+  {
+    "id": "robert-fisher",
+    "url": "assets/case-context/robert-fisher.webp",
+    "alt": "Imagined Scottsdale desert neighborhood, not an actual address — original AI-generated context illustration, not a case photograph",
+    "kind": "Original context illustration",
+    "caption": "Imagined Scottsdale desert neighborhood, not an actual address. Original AI-generated editorial context; not a photograph, exact location, evidence or reconstruction of events.",
+    "sourceUrl": "https://unsolved.com/gallery/robert-fisher/",
+    "credit": "Original archive interface illustration generated with OpenAI imagegen, 2026-12-20",
+    "rights": "AI-generated original context illustration; no third-party source photograph copied",
+    "contextFact": "Scottsdale, Arizona",
+    "contextSourceUrl": "https://unsolved.com/gallery/robert-fisher/",
+    "generated": "2026-12-20",
+    "contactSheetPanel": {
+      "row": 3,
+      "column": 1
+    }
+  },
+  {
+    "id": "alcatraz-escape",
+    "url": "assets/case-context/alcatraz-escape.webp",
+    "alt": "Illustrated distant Alcatraz Island across San Francisco Bay — original AI-generated context illustration, not a case photograph",
+    "kind": "Original context illustration",
+    "caption": "Illustrated distant Alcatraz Island across San Francisco Bay. Original AI-generated editorial context; not a photograph, exact location, evidence or reconstruction of events.",
+    "sourceUrl": "https://unsolved.com/gallery/alcatraz-escape/",
+    "credit": "Original archive interface illustration generated with OpenAI imagegen, 2026-12-20",
+    "rights": "AI-generated original context illustration; no third-party source photograph copied",
+    "contextFact": "Alcatraz Island, San Francisco Bay",
+    "contextSourceUrl": "https://unsolved.com/gallery/alcatraz-escape/",
+    "generated": "2026-12-20",
+    "contactSheetPanel": {
+      "row": 3,
+      "column": 2
+    }
+  },
+  {
+    "id": "curtis-pishon",
+    "url": "assets/case-context/curtis-pishon.webp",
+    "alt": "Imagined New Hampshire industrial exterior, not the actual workplace — original AI-generated context illustration, not a case photograph",
+    "kind": "Original context illustration",
+    "caption": "Imagined New Hampshire industrial exterior, not the actual workplace. Original AI-generated editorial context; not a photograph, exact location, evidence or reconstruction of events.",
+    "sourceUrl": "https://unsolved.com/gallery/curtis-pishon/",
+    "credit": "Original archive interface illustration generated with OpenAI imagegen, 2026-12-20",
+    "rights": "AI-generated original context illustration; no third-party source photograph copied",
+    "contextFact": "Seabrook, New Hampshire",
+    "contextSourceUrl": "https://unsolved.com/gallery/curtis-pishon/",
+    "generated": "2026-12-20",
+    "contactSheetPanel": {
+      "row": 4,
+      "column": 1
+    }
+  },
+  {
+    "id": "amtrak-crash",
+    "url": "assets/case-context/amtrak-crash.webp",
+    "alt": "Imagined intact Arizona desert railway, not the crash site — original AI-generated context illustration, not a case photograph",
+    "kind": "Original context illustration",
+    "caption": "Imagined intact Arizona desert railway, not the crash site. Original AI-generated editorial context; not a photograph, exact location, evidence or reconstruction of events.",
+    "sourceUrl": "https://unsolved.com/gallery/amtrak-crash/",
+    "credit": "Original archive interface illustration generated with OpenAI imagegen, 2026-12-20",
+    "rights": "AI-generated original context illustration; no third-party source photograph copied",
+    "contextFact": "Arizona railway southwest of Phoenix",
+    "contextSourceUrl": "https://unsolved.com/gallery/amtrak-crash/",
+    "generated": "2026-12-20",
+    "contactSheetPanel": {
+      "row": 4,
+      "column": 2
+    }
+  }
+]

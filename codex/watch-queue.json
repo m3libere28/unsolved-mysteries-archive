@@ -1,0 +1,2468 @@
+[
+  {
+    "id": "13-minutes",
+    "title": "13 Minutes",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "2-x-4-attack",
+    "title": "2 x 4 Attack",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "a-soldier-named-alexander",
+    "title": "A Soldier Named Alexander",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "aj-breaux",
+    "title": "A.J. Breaux",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "abducted-by-a-parent",
+    "title": "Abducted by a Parent",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "adam-emery",
+    "title": "Adam Emery",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "adam-hecht",
+    "title": "Adam Hecht",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "agatha-christie",
+    "title": "Agatha Christie",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "aileen-conway",
+    "title": "Aileen Conway",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "airliner-crash-at-gander",
+    "title": "Airliner Crash at Gander",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "alabama-postal-robbery",
+    "title": "Alabama Postal Robbery",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "alamo-treasure",
+    "title": "Alamo Treasure",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "alcatraz-escape",
+    "title": "Alcatraz Escape",
+    "state": "upload-metadata-reviewed",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "alicia-showalter",
+    "title": "Alicia Showalter",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "alie-berrelez",
+    "title": "Alie Berrelez",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "allagash-abductees",
+    "title": "Allagash Abductees",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "amtrak-crash",
+    "title": "Amtrak Crash",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "amy-bechtel",
+    "title": "Amy Bechtel",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "amy-bradley",
+    "title": "Amy Bradley",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "andre-jones",
+    "title": "Andre Jones",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "angela-hammond",
+    "title": "Angela Hammond",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "anita-green",
+    "title": "Anita Green",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ann-sigmin",
+    "title": "Ann Sigmin",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "annie-laurie-hearin",
+    "title": "Annie Laurie Hearin",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "anthonette-cayedito",
+    "title": "Anthonette Cayedito",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "anthrax-murder",
+    "title": "Anthrax Murder",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "antonio-castro",
+    "title": "Antonio Castro",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "arizonas-lost-dutchman-mine",
+    "title": "Arizona\u2019s Lost Dutchman Mine",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "armored-car-heist",
+    "title": "Armored Car Heist",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "arnold-archambeau-ruby-bruguier",
+    "title": "Arnold Archambeau & Ruby Bruguier",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "arthur-lloyd",
+    "title": "Arthur Lloyd",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "arthur-lopez",
+    "title": "Arthur Lopez",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "bee-sting-healing",
+    "title": "Bee Sting Healing",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "belgian-ufo",
+    "title": "Belgian UFO",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ben-stahl-painting-thief",
+    "title": "Ben Stahl Painting Thief",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "bentwaters-ufo",
+    "title": "Bentwaters UFO",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "berkshires-ufo",
+    "title": "Berkshires UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bermuda-triangle",
+    "title": "Bermuda Triangle",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "bigfoot",
+    "title": "Bigfoot",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "bill-beatyaes-haunted-mansion",
+    "title": "Bill Beaty\u2019s Haunted Mansion",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "billy-the-kid",
+    "title": "Billy The Kid",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "black-dahlia-torso-slayer",
+    "title": "Black Dahlia & Torso Slayer",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "black-hope-curse",
+    "title": "Black Hope Curse",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "blair-adams",
+    "title": "Blair Adams",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "bobbie-jo-oberholzer-annette-kay-schnee",
+    "title": "Bobbie Jo Oberholzer & Annette Kay Schnee",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "bobby-fuller",
+    "title": "Bobby Fuller",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "body-in-bags",
+    "title": "Body in Bags",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "body-in-the-basement",
+    "title": "Body in the Basement",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "body-in-the-bay",
+    "title": "Body in the Bay",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bonnie-haim",
+    "title": "Bonnie Haim",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "boston-strangler",
+    "title": "Boston Strangler",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "bowling-alley-murder",
+    "title": "Bowling Alley Murder",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "brandon-lee",
+    "title": "Brandon Lee",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "brian-foguth",
+    "title": "Brian Foguth",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "bugsy-siegel",
+    "title": "Bugsy Siegel",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "butch-cassidy",
+    "title": "Butch Cassidy",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "canadian-crop-circles",
+    "title": "Canadian Crop Circles",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "canadian-ufo",
+    "title": "Canadian UFO",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "candy-belt-gloria-ross",
+    "title": "Candy Belt & Gloria Ross",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "capt-michael-omara-2",
+    "title": "Capt. Michael O\u2019Mara",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "carjacker-assault",
+    "title": "Carjacker Assault",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "carlos-berdeja",
+    "title": "Carlos Berdeja",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "cecilia-newball-rene-perez",
+    "title": "Cecilia Newball & Rene Perez",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "chad-langford",
+    "title": "Chad Langford",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "chad-maurer",
+    "title": "Chad Maurer",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "chaim-weiss",
+    "title": "Chaim Weiss",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "champ",
+    "title": "Champ",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "chance-wackerhagen",
+    "title": "Chance Wackerhagen",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "charles-horvath",
+    "title": "Charles Horvath",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "charles-southern",
+    "title": "Charles Southern",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "charlie-anderson",
+    "title": "Charlie Anderson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "charlotte-pollis",
+    "title": "Charlotte Pollis",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "chris-prudhomme",
+    "title": "Chris Prudhomme",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "christi-jo-nichols",
+    "title": "Christi Jo Nichols",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "chuck-morgan",
+    "title": "Chuck Morgan",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "cindy-james",
+    "title": "Cindy James",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "cindy-song",
+    "title": "Cindy Song",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "civil-war-ghosts",
+    "title": "Civil War Ghosts",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "claudia-kirschhoch",
+    "title": "Claudia Kirschhoch",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "colleen-wood",
+    "title": "Colleen Wood",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "cowboy-bandit",
+    "title": "Cowboy Bandit",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "crystal-spencer",
+    "title": "Crystal Spencer",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "curtis-pishon",
+    "title": "Curtis Pishon",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "cynthia-anderson",
+    "title": "Cynthia Anderson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "db-cooper",
+    "title": "D.B. Cooper",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dale-kerstetter",
+    "title": "Dale Kerstetter",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dale-williams",
+    "title": "Dale Williams",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "damien-corrente",
+    "title": "Damien Corrente",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "damon-devon-routier",
+    "title": "Damon & Devon Routier",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dan-casolaro",
+    "title": "Dan Casolaro",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "daniel-tondevold",
+    "title": "Daniel Tondevold",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dannion-brinkley",
+    "title": "Dannion Brinkley",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "danny-williams",
+    "title": "Danny Williams",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dave-bocks",
+    "title": "Dave Bocks",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "david-chase",
+    "title": "David Chase",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "david-cox",
+    "title": "David Cox",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "david-hurley",
+    "title": "David Hurley",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "david-merrifield",
+    "title": "David Merrifield",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "death-in-a-vegas-motel",
+    "title": "Death in a Vegas Motel",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "death-in-oslo",
+    "title": "Death in Oslo",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "death-row-fugitive",
+    "title": "Death Row Fugitive",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "debbie-wolfe",
+    "title": "Debbie Wolfe",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "devin-williams",
+    "title": "Devin Williams",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dexter-stefonek",
+    "title": "Dexter Stefonek",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "diana-robertson",
+    "title": "Diana Robertson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dick-hansen",
+    "title": "Dick Hansen",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dogs-who-sense-diseases",
+    "title": "Dogs Who Sense Diseases",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "don-decker",
+    "title": "Don Decker",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "don-henry-kevin-ives",
+    "title": "Don Henry & Kevin Ives",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "don-kemp",
+    "title": "Don Kemp",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "don-smith",
+    "title": "Don Smith",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "donald-eugene-webb",
+    "title": "Donald Eugene Webb",
+    "state": "upload-metadata-reviewed",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "doris-smith",
+    "title": "Doris Smith",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dottie-caylor",
+    "title": "Dottie Caylor",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dutch-schultz-treasure",
+    "title": "Dutch Schultz Treasure",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "dwayne-mccorkendale",
+    "title": "Dwayne McCorkendale",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ed-baker",
+    "title": "Ed Baker",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "edgar-cayce",
+    "title": "Edgar Cayce",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "edward-harold-bell",
+    "title": "Edward Harold Bell",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "eliot-ness",
+    "title": "Eliot Ness",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "elizabeth-campbell",
+    "title": "Elizabeth Campbell",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "elizabeth-carmichael",
+    "title": "Elizabeth Carmichael",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "elvis-presley",
+    "title": "Elvis Presley",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "eric-rudolph",
+    "title": "Eric Rudolph",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "eric-tamiyasu",
+    "title": "Eric Tamiyasu",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "falcon-lake-ufo",
+    "title": "Falcon Lake UFO",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ferdinand-marcos-gold-buddha-2",
+    "title": "Ferdinand Marcos\u2019 Gold Buddha",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "fertility-statues",
+    "title": "Fertility Statues",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "florida-haunted-house",
+    "title": "Florida Haunted House",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "fr-reynaldo-rivera",
+    "title": "Fr. Reynaldo Rivera",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "frank-montenegro",
+    "title": "Frank Montenegro",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "frank-olson",
+    "title": "Frank Olson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "gary-grant-jr",
+    "title": "Gary Grant Jr.",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "geoffrey-sullivan",
+    "title": "Geoffrey Sullivan",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "george-anderson",
+    "title": "George Anderson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "george-reeves",
+    "title": "George Reeves",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "georgia-rudolph",
+    "title": "Georgia Rudolph",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ghost-blimp",
+    "title": "Ghost Blimp",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ghost-of-grace-brown",
+    "title": "Ghost of Grace Brown",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ghosts-of-gettysburg",
+    "title": "Ghosts of Gettysburg",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "gloria-schulze",
+    "title": "Gloria Schulze",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "gordon-jackie-mcallister",
+    "title": "Gordon & Jackie McAllister",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "gordon-collins",
+    "title": "Gordon Collins",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "gordon-page-jr",
+    "title": "Gordon Page, Jr.",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "green-river-killings",
+    "title": "Green River Killings",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "greensboro-hit-and-run",
+    "title": "Greensboro Hit and Run",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "hazel-head",
+    "title": "Hazel Head",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "holly-krewson",
+    "title": "Holly Krewson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "house-of-terror",
+    "title": "House of Terror",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "hudson-valley-ufo",
+    "title": "Hudson Valley UFO",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "huey-long",
+    "title": "Huey Long",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "hugh-harlin",
+    "title": "Hugh Harlin",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "human-time-bomb",
+    "title": "Human Time Bomb",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "i-70-serial-killer",
+    "title": "I-70 Serial Killer",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ice-woman",
+    "title": "Ice Woman",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "incredible-journeys",
+    "title": "Incredible Journeys",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ira-einhorn",
+    "title": "Ira Einhorn",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "irene-love",
+    "title": "Irene Love",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jack-brown",
+    "title": "Jack Brown",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jack-davis-jr",
+    "title": "Jack Davis",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jacqueline-castaneda",
+    "title": "Jacqueline Castaneda",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "james-kimball",
+    "title": "James Kimball",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "james-van-praagh",
+    "title": "James Van Praagh",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jamie-santos",
+    "title": "Jamie Santos",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jane-doe",
+    "title": "Jane Doe",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jay-cook-and-tanya-van-cuylenborg",
+    "title": "Jay Cook and Tanya Van Cuylenborg",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jay-given",
+    "title": "Jay Given",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jayson-artis",
+    "title": "Jayson Artis",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jean-ellroy",
+    "title": "Jean Ellroy",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jean-moore",
+    "title": "Jean Moore",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jeanne-tovrea",
+    "title": "Jeanne Tovrea",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jeffrey-digman",
+    "title": "Jeffrey Digman",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jennifer-lueth-diane-shawcroft",
+    "title": "Jennifer Lueth & Diane Shawcroft",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jennifer-odom",
+    "title": "Jennifer Odom",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jeremy-bright",
+    "title": "Jeremy Bright",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jesse-james-hollywood",
+    "title": "Jesse James Hollywood",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jessica-keen",
+    "title": "Jessica Keen",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jesslyn-rich",
+    "title": "Jesslyn Rich",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jesus-florentino-penalver",
+    "title": "Jesus Florentino Penalver",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jian-fang",
+    "title": "Jian Fang",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jill-and-julie-hansen",
+    "title": "Jill and Julie Hansen",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "joan-jefferies",
+    "title": "Joan Jefferies",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jodi-huisentruit",
+    "title": "Jodi Huisentruit",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jodie-bordeaux",
+    "title": "Jodie Bordeaux",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "joe-cole",
+    "title": "Joe Cole",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "joe-maloney",
+    "title": "Joe Maloney",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "john-and-linda-sohus",
+    "title": "John and Linda Sohus",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "john-anthony-quinn",
+    "title": "John Anthony Quinn",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "john-cheek",
+    "title": "John Cheek",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "john-lutter",
+    "title": "John Lutter",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "john-wilkes-booth",
+    "title": "John Wilkes Booth",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jonathan-francia",
+    "title": "Jonathan Francia",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "jonathan-kern",
+    "title": "Jonathan Kern",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "joseph-prushinowski",
+    "title": "Joseph Prushinowski",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "joyce-chiang",
+    "title": "Joyce Chiang",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "joyce-mclain",
+    "title": "Joyce McLain",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "judith-hyams",
+    "title": "Judith Hyams",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "judy-smith",
+    "title": "Judy Smith",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "justin-burgwinkel",
+    "title": "Justin Burgwinkel",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kaitlyn-arquette",
+    "title": "Kaitlyn Arquette",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "katherine-hobbs",
+    "title": "Katherine Hobbs",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "katherine-korzilius",
+    "title": "Katherine Korzilius",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kathy-danny-freeman",
+    "title": "Kathy & Danny Freeman",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kathy-page",
+    "title": "Kathy Page",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kecksburg-ufo",
+    "title": "Kecksburg UFO",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "keith-reinhard",
+    "title": "Keith Reinhard",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "keith-warren",
+    "title": "Keith Warren",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ken-palmer",
+    "title": "Ken Palmer",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kennel-arson",
+    "title": "Kennel Arson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kenneth-engie",
+    "title": "Kenneth Engie",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kevin-poulsen",
+    "title": "Kevin Poulsen",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kevin-wheel",
+    "title": "Kevin Wheel",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kimberly-pandelios",
+    "title": "Kimberly Pandelios",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kristen-modafferi",
+    "title": "Kristen Modafferi",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kristi-krebs",
+    "title": "Kristi Krebs",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kristin-smart",
+    "title": "Kristin Smart",
+    "state": "upload-metadata-reviewed",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kurt-cobain",
+    "title": "Kurt Cobain",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kurt-mcfall",
+    "title": "Kurt McFall",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kurt-sova",
+    "title": "Kurt Sova",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lady-in-the-lake",
+    "title": "Lady in the Lake",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lance-bedgood",
+    "title": "Lance Bedgood",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "larry-costine",
+    "title": "Larry Costine",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "laurence-harding-jr",
+    "title": "Laurence Harding Jr.",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lauria-bible-ashley-freeman",
+    "title": "Lauria Bible & Ashley Freeman",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "leah-roberts",
+    "title": "Leah Roberts",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lee-young",
+    "title": "Lee Young",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lee-dub-wackerhagen-jr-2",
+    "title": "Lee \u2018Dub\u2019 Wackerhagen Jr",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lenny-dirickson",
+    "title": "Lenny Dirickson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "leon-trabucos-gold",
+    "title": "Leon Trabuco\u2019s Gold",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "leroy-drieth",
+    "title": "Leroy Drieth",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lester-garnier",
+    "title": "Lester Garnier",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "life-on-mars",
+    "title": "Life on Mars",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "linda-sherman",
+    "title": "Linda Sherman",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lionel-luviano",
+    "title": "Lionel Luviano",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lisa-bishop",
+    "title": "Lisa Bishop",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lisa-kimmel",
+    "title": "Lisa Kimmel",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lisa-ziegert",
+    "title": "Lisa Ziegert",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "little-miss-aeoepae%c2%9d",
+    "title": "Little Miss \u201cP\u201d",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lizzie-borden",
+    "title": "Lizzie Borden",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lost-hawaiian-fishermen",
+    "title": "Lost Hawaiian Fishermen",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "lynn-amos",
+    "title": "Lynn Amos",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mahfuz-huq",
+    "title": "Mahfuz Huq",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "margo-freshwater",
+    "title": "Margo Freshwater",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "maria-rosa-hernandez",
+    "title": "Maria Rosa Hernandez",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "marilu-geri",
+    "title": "Marilu Geri",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "marilyn-aeoeniquiae%c2%9d-mccown",
+    "title": "Marilyn \u201cNiqui\u201d McCown",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mario-amado",
+    "title": "Mario Amado",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mark-groezinger",
+    "title": "Mark Groezinger",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "marlene-santana",
+    "title": "Marlene Santana",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "martha-moxley",
+    "title": "Martha Moxley",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "martin-luther-king",
+    "title": "Martin Luther King",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mary-ann-perez",
+    "title": "Mary Ann Perez",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mary-lou-mary-mcginnis-morris",
+    "title": "Mary Lou & Mary Mcginnis Morris",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "matt-flores",
+    "title": "Matt Flores",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "matthew-chase",
+    "title": "Matthew Chase",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "megan-curl",
+    "title": "Megan Curl",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mexico-ufo",
+    "title": "Mexico UFO",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mia-zapata",
+    "title": "Mia Zapata",
+    "state": "upload-metadata-reviewed",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "michael-carmichael-billy-ray-hargrove-2",
+    "title": "Michael Carmichael & Billy Ray Hargrove",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "michael-francke",
+    "title": "Michael Francke",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "michael-hughes",
+    "title": "Michael Hughes",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "michael-hunter",
+    "title": "Michael Hunter",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "michael-johnston-rochelle-robinson",
+    "title": "Michael Johnston & Rochelle Robinson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "michael-rosenblum",
+    "title": "Michael Rosenblum",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mickey-trudy-thompson",
+    "title": "Mickey & Trudy Thompson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mike-emert",
+    "title": "Mike Emert",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "million-dollar-brinks-heist",
+    "title": "Million Dollar Brinks Heist",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "missing-fishermen",
+    "title": "Missing Fishermen",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "missing-in-laws",
+    "title": "Missing In-Laws",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "missing-witness",
+    "title": "Missing Witness",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "molly-bish",
+    "title": "Molly Bish",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "monica-libao",
+    "title": "Monica Libao",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "monika-rizzo",
+    "title": "Monika Rizzo",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "morgan-nick",
+    "title": "Morgan Nick",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mothers-psychic-instinct",
+    "title": "Mother\u2019s Psychic Instinct",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "murder-center-stage",
+    "title": "Murder, Center Stage",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "my-paranormal-partner",
+    "title": "My Paranormal Partner",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mysterious-cancer-cluster",
+    "title": "Mysterious Cancer Cluster",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mysterious-mutilations",
+    "title": "Mysterious Mutilations",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mystery-at-mile-marker-45",
+    "title": "Mystery at Mile Marker 45",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mystery-on-the-rooftop",
+    "title": "Mystery on the Rooftop",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "nancy-daddysman",
+    "title": "Nancy Daddysman",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "nancy-myer",
+    "title": "Nancy Myer",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "natasha-jennings",
+    "title": "Natasha Jennings",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "nazca-lines",
+    "title": "Nazca Lines",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "neighborly-ghost",
+    "title": "Neighborly Ghost",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "new-york-serial-rapist",
+    "title": "New York Serial Rapist",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "no-ride-home",
+    "title": "No Ride Home",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "noahs-ark-2",
+    "title": "Noah\u2019s Ark",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "norman-ladner",
+    "title": "Norman Ladner",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "nova-guthrie-craig-pritchert",
+    "title": "Nova Guthrie & Craig Pritchert",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ogo-pogo",
+    "title": "Ogo Pogo",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "oliver-munson",
+    "title": "Oliver Munson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "oneal-moore",
+    "title": "O\u2019Neal Moore",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "palo-alto-drive-by-shooting",
+    "title": "Palo Alto Drive by Shooting",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "pamela-page",
+    "title": "Pamela Page",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "paranormal-rangers",
+    "title": "Paranormal Rangers",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "park-bench-murders",
+    "title": "Park Bench Murders",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "pat-robertson-bomb-attempt",
+    "title": "Pat Robertson Bomb Attempt",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "patricia-meehan",
+    "title": "Patricia Meehan",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "patrick-sean-kelly",
+    "title": "Patrick Sean Kelly",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "patsy-wright",
+    "title": "Patsy Wright",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "patty-stallings",
+    "title": "Patty Stallings",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "paul-whipkey",
+    "title": "Paul Whipkey",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "pedro-uribe",
+    "title": "Pedro Uribe",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "permon-gilbert",
+    "title": "Permon Gilbert",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "philip-breen",
+    "title": "Philip Breen",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "philip-innes-fraser",
+    "title": "Philip Innes Fraser",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "philip-taylor-kramer",
+    "title": "Philip Taylor Kramer",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "phoenix-mystery-lights",
+    "title": "Phoenix Mystery Lights",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "pierre",
+    "title": "Pierre",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "plummers-treasure",
+    "title": "Plummer\u2019s Treasure",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "point-blank-shooting",
+    "title": "Point Blank Shooting",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "poison-pen-murder",
+    "title": "Poison Pen Murder",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "poverty-island-treasure",
+    "title": "Poverty Island Treasure",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "premonition-of-murder",
+    "title": "Premonition of Murder",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "prostitute-serial-killer",
+    "title": "Prostitute Serial Killer",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "rae-ann-mossor",
+    "title": "Rae Ann Mossor",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ralph-probst",
+    "title": "Ralph Probst",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "randall-utterback",
+    "title": "Randall Utterback",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "randy-mark-yager",
+    "title": "Randy Mark Yager",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ray-hickenbotham",
+    "title": "Ray Hickenbotham",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "rebecca-young",
+    "title": "Rebecca Young",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "resurrection-mary",
+    "title": "Resurrection Mary",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "rhonda-hinson",
+    "title": "Rhonda Hinson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "richard-bare",
+    "title": "Richard Bare",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "richard-bocklage",
+    "title": "Richard Bocklage",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "robert-borton",
+    "title": "Robert Borton",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "robert-dirscherl",
+    "title": "Robert Dirscherl",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "robert-fisher",
+    "title": "Robert Fisher",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "robert-hamrick",
+    "title": "Robert Hamrick",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "roberto-ramirez",
+    "title": "Roberto Ramirez",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "roberto-solis",
+    "title": "Roberto Solis",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "roger-dean",
+    "title": "Roger Dean",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "rogest-cain",
+    "title": "Rogest Cain",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "roswell",
+    "title": "Roswell",
+    "state": "upload-metadata-reviewed",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "russell-evans",
+    "title": "Russell Evans",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "sabrina-aisenberg",
+    "title": "Sabrina Aisenberg",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "sacramento-serial-rapist",
+    "title": "Sacramento Serial Rapist",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "sagebrush-rebellion",
+    "title": "Sagebrush Rebellion",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "sal-guardado",
+    "title": "Sal Guardado",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "sally-mcnelly-shane-stewart",
+    "title": "Sally McNelly & Shane Stewart",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "salvatore-caruana",
+    "title": "Salvatore Caruana",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "scott-johnson",
+    "title": "Scott Johnson",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "scott-merz",
+    "title": "Scott Merz",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "selena-edon",
+    "title": "Selena Edon",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "sharon-kinne",
+    "title": "Sharon Kinne",
+    "state": "upload-metadata-reviewed",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "shelly-malone",
+    "title": "Shelly Malone",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "shopping-mall-abduction",
+    "title": "Shopping Mall Abduction",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "shotgun-survivor",
+    "title": "Shotgun Survivor",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "shroud-of-turin",
+    "title": "Shroud of Turin",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "skeleton-canyon-treasure",
+    "title": "Skeleton Canyon Treasure",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "skeleton-in-a-box",
+    "title": "Skeleton in a Box",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "sleepwalking",
+    "title": "Sleepwalking",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "socorro-ufo",
+    "title": "Socorro UFO",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "something-in-the-sky",
+    "title": "Something in the Sky",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "son-of-sam",
+    "title": "Son of Sam",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "sonny-liston",
+    "title": "Sonny Liston",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "speedboat-out-of-control",
+    "title": "Speedboat Out of Control",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "spontaneous-combustion",
+    "title": "Spontaneous Combustion",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "st-croix-voodoo-murders",
+    "title": "St. Croix Voodoo Murders",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "stanley-gryziec",
+    "title": "Stanley Gryziec",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "star-palumbo",
+    "title": "Star Palumbo",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "steve-sandlin",
+    "title": "Steve Sandlin",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "stockton-arsonist",
+    "title": "Stockton Arsonist",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "stolen-kids",
+    "title": "Stolen Kids",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "stryder-starfyre",
+    "title": "Stryder Starfyre",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "su-taraskiewicz",
+    "title": "Su Taraskiewicz",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "su-ya-kim",
+    "title": "Su-Ya Kim",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "submarine-reincarnation",
+    "title": "Submarine Reincarnation",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "susan-harrison",
+    "title": "Susan Harrison",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "susan-walsh",
+    "title": "Susan Walsh",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tami-lynn-leppert",
+    "title": "Tami Lynn Leppert",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tara-breckenridge",
+    "title": "Tara Breckenridge",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tatum-family-ghost",
+    "title": "Tatum Family Ghost",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ted-loseff",
+    "title": "Ted Loseff",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "terri-mcclure",
+    "title": "Terri McClure",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "texas-ufo",
+    "title": "Texas UFO",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "the-blob",
+    "title": "The Blob",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "the-ghost-in-apartment-14",
+    "title": "The Ghost in Apartment 14",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "the-mothman-revisited",
+    "title": "The Mothman Revisited",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "the-queen-mary",
+    "title": "The Queen Mary",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "the-roswell-ufo-incident",
+    "title": "The Roswell UFO Incident",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "the-severed-head",
+    "title": "The Severed Head",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "timothy-coombs",
+    "title": "Timothy Coombs",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tom-dixon",
+    "title": "Tom Dixon",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tom-kueter",
+    "title": "Tom Kueter",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tom-roche",
+    "title": "Tom Roche",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tommy-burkett",
+    "title": "Tommy Burkett",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tony-lombardi",
+    "title": "Tony Lombardi",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tracey-kirkpatrick",
+    "title": "Tracey Kirkpatrick",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tsunami-spirits",
+    "title": "Tsunami Spirits",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tupac-shakur",
+    "title": "Tupac Shakur",
+    "state": "upload-metadata-reviewed",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ufo-abduction-missing-time",
+    "title": "UFO Abduction: Missing Time",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ufo-disappearance",
+    "title": "UFO Disappearance",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "victor-gerena",
+    "title": "Victor Gerena",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "victorios-peak-treasure",
+    "title": "Victorio\u2019s Peak Treasure",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "vince-foster",
+    "title": "Vince Foster",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "wallace-thrasher",
+    "title": "Wallace Thrasher",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "walter-aeoecurlyae%c2%9d-green",
+    "title": "Walter \u201cCurly\u201d Green",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "washington-insider-murder",
+    "title": "Washington Insider Murder",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "what-happened-to-josh",
+    "title": "What Happened to Josh?",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "who-was-jack-the-ripper",
+    "title": "Who Was Jack the Ripper?",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "william-bishop",
+    "title": "William Bishop",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "william-fischer",
+    "title": "William Fischer",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "william-hendrick",
+    "title": "William Hendrick",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "william-junior-jordan",
+    "title": "William Junior Jordan",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "woody-kelly",
+    "title": "Woody Kelly",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "wytheville-ufo-sightings",
+    "title": "Wytheville UFO Sightings",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "yeti",
+    "title": "Yeti",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "yves-emmanuel-laurent-hernas",
+    "title": "Yves Emmanuel & Laurent Hernas",
+    "state": "official-case-linked",
+    "checked": "2026-12-20"
+  }
+]

@@ -1,0 +1,862 @@
+[
+  {
+    "id": "boston-strangler",
+    "lede": "A collective case name conceals important differences between individual investigations.",
+    "overview": [
+      "Boston experienced a series of killings of women in their homes during the early 1960s. The crimes generated fear across neighborhoods, and the Boston Strangler name became a powerful shorthand for the investigation. Albert DeSalvo later confessed, then recanted. The original episode examined doubts about that confession and forensic testing available at the time. A shared label, however, cannot substitute for evidence connecting a particular offender to a particular victim. The later forensic work concerning Mary Sullivan is therefore best understood as an individual case finding within the larger history."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "Early 1960s"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Boston, Massachusetts"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Early 1960s",
+        "title": "Historical case",
+        "text": "A collective case name conceals important differences between individual investigations."
+      },
+      {
+        "date": "2013",
+        "title": "Individual forensic connection",
+        "text": "DNA connected Albert DeSalvo to Mary Sullivan’s killing."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "DNA connected Albert DeSalvo to Mary Sullivan’s killing. This finding does not establish that he committed every murder grouped under the Boston Strangler label. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "National Institute of Justice — Solving Cold Cases with DNA",
+            "url": "https://www.ojp.gov/pdffiles1/nij/244151.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "The National Institute of Justice describes a later DNA connection to Sullivan. That scientific result supersedes an older suggestion that this particular death lacked a link to DeSalvo. It does not answer every question about other victims grouped under the familiar name."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/boston-strangler/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/boston-strangler/"
+      },
+      {
+        "title": "National Institute of Justice — Solving Cold Cases with DNA",
+        "url": "https://www.ojp.gov/pdffiles1/nij/244151.pdf"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "joyce-chiang",
+    "lede": "An administrative closure is a different outcome from a criminal conviction.",
+    "overview": [
+      "Joyce Chiang had worked on Capitol Hill and for the federal government before her disappearance. The series revisited her case in the context of public attention to another missing Washington woman, Chandra Levy. That comparison was a narrative entry point, not proof that the crimes shared a perpetrator. The historical account followed the discovery of Joyce’s belongings and remains, and the questions her family asked about how investigators interpreted her death. A respectful reconstruction should keep Joyce’s own life and investigation central instead of reducing her to a resemblance to another highly publicized victim."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "1999"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Washington, District of Columbia"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1999",
+        "title": "Historical case",
+        "text": "An administrative closure is a different outcome from a criminal conviction."
+      },
+      {
+        "date": "2011",
+        "title": "Administrative closure record",
+        "text": "The reviewed District of Columbia FOIA decision concerns administrative closure of the homicide investigation in 2011."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "The reviewed District of Columbia FOIA decision concerns administrative closure of the homicide investigation in 2011. Administrative closure must be distinguished from a criminal conviction. Only the year is established here; no exact closure day is asserted. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "District of Columbia — FOIA appeal 2011-55",
+            "url": "https://dc.gov/sites/default/files/dc/sites/DC/publication/attachments/201155.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "Similarities in age, employment or neighborhood are not evidence of a common offender. The later record cited in this archive concerns how police closed the investigation administratively. It does not provide a criminal judgment establishing responsibility, and this file does not convert an investigative conclusion into a conviction."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/joyce-chiang/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/joyce-chiang/"
+      },
+      {
+        "title": "District of Columbia — FOIA appeal 2011-55",
+        "url": "https://dc.gov/sites/default/files/dc/sites/DC/publication/attachments/201155.pdf"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "victor-gerena",
+    "lede": "A major cash robbery became a long-running fugitive case.",
+    "overview": [
+      "Victor Manuel Gerena worked for an armored-car business in West Hartford when more than seven million dollars disappeared from its terminal. The series described an employee using his access to overpower coworkers and move cash into a vehicle. Its account then followed the effort to locate Gerena and investigate alleged links to a militant organization. Because the episode was a wanted-person appeal, it presented allegations and investigative theories rather than a verdict reached at trial. Details such as the terminal, the vehicle and the amount taken explain the scale of the crime without establishing where Gerena ultimately went."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "September 12, 1983"
+      },
+      {
+        "label": "Public place reference",
+        "value": "West Hartford, Connecticut"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "September 12, 1983",
+        "title": "Historical case",
+        "text": "A major cash robbery became a long-running fugitive case."
+      },
+      {
+        "date": "2016",
+        "title": "Top Ten removal",
+        "text": "The FBI confirms removal from its Top Ten list in December 2016."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "The FBI confirms removal from its Top Ten list in December 2016. This review did not establish a newer investigative disposition. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "FBI — Top Ten removal documented",
+            "url": "https://www.fbi.gov/news/podcasts/inside-the-fbi-podcast-top-ten-list-turns-70"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "The FBI’s later historical account establishes that Gerena was removed from its Top Ten list in December 2016. Such lists are investigative tools, not judicial registers. Removal cannot by itself establish capture, acquittal, death or the end of an investigation."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/victor-gerena/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/victor-gerena/"
+      },
+      {
+        "title": "FBI — Top Ten removal documented",
+        "url": "https://www.fbi.gov/news/podcasts/inside-the-fbi-podcast-top-ten-list-turns-70"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "sabrina-aisenberg",
+    "lede": "An infant’s disappearance remains the focus of a renewed missing-child appeal.",
+    "overview": [
+      "Sabrina Aisenberg was five months old when her parents reported that she was missing from her crib. The family home near Tampa became the center of an intensive investigation. The series recounted the parents’ description of the morning and the attention later directed toward them by investigators. An account of suspicion must not be mistaken for an established finding of responsibility. The continuing task is to determine what happened to Sabrina and whether someone can identify information that helps locate her. The photograph of an infant documents her appearance at the time, not what an adult survivor would necessarily look like."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "November 24, 1997"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Tampa area, Florida"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "November 24, 1997",
+        "title": "Historical case",
+        "text": "An infant’s disappearance remains the focus of a renewed missing-child appeal."
+      },
+      {
+        "date": "2026",
+        "title": "Updated age progression",
+        "text": "NCMEC released a new age-progression image and renewed the appeal for information in June 2026."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "NCMEC released a new age-progression image and renewed the appeal for information in June 2026. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "National Center for Missing & Exploited Children — New age progression and renewed appeal",
+            "url": "https://banner.missingkids.org/blog/2026/missing-since-1997-new-image-of-sabrina-aisenberg-could-spark-answers"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "NCMEC’s renewed appeal includes an age-progression image. Such images are investigative approximations, not a confirmed photograph of the missing person today. The new image and its publication date are useful developments; neither establishes a suspect’s identity or a final explanation for the disappearance."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/sabrina-aisenberg/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/sabrina-aisenberg/"
+      },
+      {
+        "title": "National Center for Missing & Exploited Children — New age progression and renewed appeal",
+        "url": "https://banner.missingkids.org/blog/2026/missing-since-1997-new-image-of-sabrina-aisenberg-could-spark-answers"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "scott-johnson",
+    "lede": "Two boys died in a fire at a structure used as a playhouse.",
+    "overview": [
+      "Scott Johnson lived with his family in Bullhead City, close to an old structure that had once served as a powder magazine. Scott and other children used the building as a place to play. On April 3, 1974, firefighters responded to a fire there, and two boys died. The series examined the circumstances of the blaze and a later account from someone who claimed knowledge of what had happened. The family’s concern was whether an apparent accident concealed a crime. A broadcast recollection and an accusation are not equivalent to a judicial finding about the cause or responsibility."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "April 3, 1974"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Bullhead City, Arizona"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "April 3, 1974",
+        "title": "Historical case",
+        "text": "Two boys died in a fire at a structure used as a playhouse."
+      },
+      {
+        "date": "Later broadcast",
+        "title": "Questions revisited by the series",
+        "text": "No independently matched later resolution is established for this Arizona case in the reviewed material."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "No independently matched later resolution is established for this Arizona case in the reviewed material. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/scott-johnson/"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "This is the Arizona child’s case, not the unrelated death of an adult named Scott Johnson in Australia. Reporting about Scott White’s Australian manslaughter sentence does not belong in this file. No independently matched later disposition for the Bullhead City fire is established in this enrichment."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/scott-johnson/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/scott-johnson/"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "su-taraskiewicz",
+    "lede": "An airport worker’s death prompted questions about workplace harassment and possible retaliation.",
+    "overview": [
+      "Su Taraskiewicz worked at Boston’s Logan Airport and advanced from aircraft cleaning to a ramp-supervisor role. The series emphasized her pride in demanding ground-service work and the significance of a woman reaching a supervisory position in that environment. Her body was discovered in the trunk of her car in September 1992. Investigators and her family examined harassment described in her diary and possible connections to criminal activity among employees. Those concerns explain avenues of investigation, but they do not establish which individual, if any, was responsible for her death. The distinction protects both the integrity of the inquiry and the memory of its victim."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "September 1992"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Boston area, Massachusetts"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "September 1992",
+        "title": "Historical case",
+        "text": "An airport worker’s death prompted questions about workplace harassment and possible retaliation."
+      },
+      {
+        "date": "2026",
+        "title": "Anniversary appeal reported",
+        "text": "September 2026 reporting says the investigation remains active and no arrests have been made."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "September 2026 reporting says the investigation remains active and no arrests have been made. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "Boston 25 News — Renewed appeal at anniversary vigil",
+            "url": "https://www.boston25news.com/news/local/family-still-seeks-answers-34-years-after-saugus-woman-was-found-murdered-trunk-car/7RZOWSZ335GNJO4QWFTAXJJKW4/"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "A diary can document what its writer experienced without proving a theory of homicide. Likewise, a crime involving coworkers is not automatically a motive for murder. This dossier attributes the possible connections to the historical investigation and keeps them separate from a charging decision or conviction."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/su-taraskiewicz/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/su-taraskiewicz/"
+      },
+      {
+        "title": "Boston 25 News — Renewed appeal at anniversary vigil",
+        "url": "https://www.boston25news.com/news/local/family-still-seeks-answers-34-years-after-saugus-woman-was-found-murdered-trunk-car/7RZOWSZ335GNJO4QWFTAXJJKW4/"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "randy-mark-yager",
+    "lede": "A fugitive search intersected with a family’s concern for a missing sister.",
+    "overview": [
+      "The series introduced Randy Yager through the disappearance of Margie Jelovcic and the concern of her sister, Nadine. Margie had returned to Indiana after her husband’s death and worked at her mother’s tavern, where she met Yager. When relatives could not reach her, belongings and a vehicle left behind intensified their concern. Yager was associated with the Outlaws motorcycle organization, and the broadcast also described the criminal investigation that made him a fugitive. The program raised questions about Margie’s departure rather than establishing whether she left voluntarily or what every subsequent movement had been."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "1990s"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Indiana / later Mexico"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1990s",
+        "title": "Historical case",
+        "text": "A fugitive search intersected with a family’s concern for a missing sister."
+      },
+      {
+        "date": "2014",
+        "title": "Capture in Mexico",
+        "text": "DOJ confirms capture in Mexico in 2014."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "DOJ confirms capture in Mexico in 2014. This entry verifies that historical development, but not a current court or custody disposition. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "U.S. Department of Justice — Fugitive captured in Mexico",
+            "url": "https://www.justice.gov/usao-edwi/pr/outlaw-motorcycle-gang-member-run-17-years-arrested-mexico"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "The Justice Department announced Yager’s capture in Mexico in 2014 after seventeen years on the run. Its release concerned his return to face racketeering allegations. Arrest is an important correction to an old wanted appeal, but it does not by itself establish the outcome of every charge or answer every question in Margie’s story."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/randy-mark-yager/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/randy-mark-yager/"
+      },
+      {
+        "title": "U.S. Department of Justice — Fugitive captured in Mexico",
+        "url": "https://www.justice.gov/usao-edwi/pr/outlaw-motorcycle-gang-member-run-17-years-arrested-mexico"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "timothy-coombs",
+    "lede": "An old broadcast appeal should be read alongside the FBI’s actual charge description.",
+    "overview": [
+      "The series account concerns a shooting at the Missouri home of highway patrol officer Bob Harper. It described Timothy Coombs as a suspect and examined the background of an earlier confrontation involving Robert Joos. The episode also discussed the anti-government beliefs associated with the Freemen movement. That ideological context does not establish that every adherent committed an offense, and association alone is not proof of responsibility for the shooting. The relevant distinction is between the specific allegation against a wanted individual and the wider political narrative used to explain the investigation to television viewers."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "September 16, 1994"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Anderson, Missouri"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "September 16, 1994",
+        "title": "Historical case",
+        "text": "An old broadcast appeal should be read alongside the FBI’s actual charge description."
+      },
+      {
+        "date": "Review snapshot",
+        "title": "FBI notice recorded",
+        "text": "The live FBI notice seeks Coombs for unlawful flight related to an alleged assault on a law-enforcement officer."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "The live FBI notice seeks Coombs for unlawful flight related to an alleged assault on a law-enforcement officer. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "FBI — FBI wanted notice remains published",
+            "url": "https://www.fbi.gov/wanted/additional/timothy-thomas-coombs/view"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "The gallery headline refers to an Arkansas patrolman’s murder, but its own narrative places the shooting in Anderson, Missouri. This file avoids repeating that inconsistent headline as fact. The FBI notice’s unlawful-flight and alleged-assault description is the appropriate basis for the current wanted-person framing."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/timothy-coombs/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/timothy-coombs/"
+      },
+      {
+        "title": "FBI — FBI wanted notice remains published",
+        "url": "https://www.fbi.gov/wanted/additional/timothy-thomas-coombs/view"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "rhonda-hinson",
+    "lede": "A short drive home from an office party ended in a homicide investigation.",
+    "overview": [
+      "Rhonda Hinson was nineteen and had recently begun working for a steel company when she attended its Christmas party. After leaving with friends and dropping them off, she drove toward the home she shared with her parents. Her vehicle was found close to home, and she had been killed by a rifle shot. The series revisited the route, witness observations and her family’s concerns about events before the killing. Those elements explain why investigators questioned a simple random-shooting explanation, but they do not establish the identity or motive of whoever fired. Her ordinary plans for the night remain distinct from later theories about the crime."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "December 1981"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Burke County, North Carolina"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "December 1981",
+        "title": "Historical case",
+        "text": "A short drive home from an office party ended in a homicide investigation."
+      },
+      {
+        "date": "2025",
+        "title": "Sheriff’s renewed appeal reported",
+        "text": "The sheriff described Hinson’s murder investigation as open in December 2025."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "The sheriff described Hinson’s murder investigation as open in December 2025. No later disposition is established here. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "The Paper — Sheriff renews appeal",
+            "url": "https://www.thepaper.media/courts_crime/sheriff-reminds-community-of-94k-reward-in-rhonda-hinsons-death/article_9c8d214c-be1d-4be0-999d-7be08c84a926.html"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "The historical program includes family recollections and a witness account of someone near the car. Such material can guide inquiries without identifying a legally established perpetrator. This file does not name a suspect on the basis of behavior described by acquaintances or speculation about Rhonda’s relationships."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/rhonda-hinson/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/rhonda-hinson/"
+      },
+      {
+        "title": "The Paper — Sheriff renews appeal",
+        "url": "https://www.thepaper.media/courts_crime/sheriff-reminds-community-of-94k-reward-in-rhonda-hinsons-death/article_9c8d214c-be1d-4be0-999d-7be08c84a926.html"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "sally-mcnelly-shane-stewart",
+    "lede": "A reunion and an abandoned car became a double-homicide inquiry.",
+    "overview": [
+      "Sally McNelly and Shane Stewart were together in their hometown area on Independence Day in 1988 after time apart. Shane’s car was discovered near a lake the next morning, with its keys left inside and no sign of the pair. Remains found that November established that the disappearance had ended in death. The series explored claims about ritual activity and possible connections to acquaintances. Those claims reflect the program’s investigative framing; they are not established proof of a cult-related motive. The physical discoveries and subsequent official investigative actions provide a firmer basis for understanding what is documented."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "July 4, 1988"
+      },
+      {
+        "label": "Public place reference",
+        "value": "San Angelo area, Texas"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "July 4, 1988",
+        "title": "Historical case",
+        "text": "A reunion and an abandoned car became a double-homicide inquiry."
+      },
+      {
+        "date": "2016",
+        "title": "FBI assistance announced",
+        "text": "The sheriff announced FBI assistance in 2016."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "The sheriff announced FBI assistance in 2016. Current investigative disposition was not independently established in this review. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "Tom Green County Sheriff’s Office — FBI joins investigation",
+            "url": "https://www.tomgreencountysheriff.org/press-releases/sally-mcnelly-and-shane-stewart"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "An evocative theory is not evidence simply because it appeared in an episode. This dossier avoids amplifying ritual allegations against unnamed groups or individuals. The later sheriff’s announcement concerns additional investigative resources, not confirmation of the program’s suggested motive or identification of those responsible."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/sally-mcnelly-shane-stewart/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/sally-mcnelly-shane-stewart/"
+      },
+      {
+        "title": "Tom Green County Sheriff’s Office — FBI joins investigation",
+        "url": "https://www.tomgreencountysheriff.org/press-releases/sally-mcnelly-and-shane-stewart"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "ralph-probst",
+    "lede": "A sheriff’s officer was killed at home while his family watched television.",
+    "overview": [
+      "Ralph Probst and his wife were at home on the evening of the Academy Awards broadcast when a shot was fired into the house. Probst, a Cook County sheriff’s officer, died in the kitchen. He left a wife and three children. The series followed the determination of his partner and friend, Bob Borowski, to identify the killer. It also considered the implications of an attack directed into a private home: whether the assailant knew Probst’s habits and whether police work might explain the targeting. Those questions remained investigative possibilities rather than established answers about motive or identity."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "April 10, 1967"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Cook County, Illinois"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "April 10, 1967",
+        "title": "Historical case",
+        "text": "A sheriff’s officer was killed at home while his family watched television."
+      },
+      {
+        "date": "Review snapshot",
+        "title": "Official cold-case appeal recorded",
+        "text": "Cook County Sheriff’s Office continues to list Probst in its cold-case records and asks for information."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "Cook County Sheriff’s Office continues to list Probst in its cold-case records and asks for information. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "Cook County Sheriff’s Office — Official cold-case appeal",
+            "url": "https://cookcountysheriffil.gov/case/856/"
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "A colleague’s persistence is part of the human history of the case, but it does not supply missing proof. The official cold-case appeal cited here is a more appropriate source for the investigation’s published status than the age of an episode or a viewer’s theory about police connections."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/ralph-probst/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/ralph-probst/"
+      },
+      {
+        "title": "Cook County Sheriff’s Office — Official cold-case appeal",
+        "url": "https://cookcountysheriffil.gov/case/856/"
+      }
+    ],
+    "relatedIds": []
+  },
+  {
+    "id": "oneal-moore",
+    "lede": "A deputy’s killing sits within the history of resistance to racial integration.",
+    "overview": [
+      "O’Neal Moore and David Creed Rogers became the first Black law-enforcement officers in Washington Parish in 1964. The following year, while they were on duty together, gunfire from another vehicle killed Moore and injured Rogers. The series placed the attack within the hostility the deputies encountered as the sheriff’s department integrated. That civil-rights setting is essential historical context, but context must still be separated from proof concerning an individual assailant. Moore’s service, his family and Rogers’s survival are central to the story, alongside the long effort to establish responsibility for the shooting."
+    ],
+    "facts": [
+      {
+        "label": "Historical event",
+        "value": "June 2, 1965"
+      },
+      {
+        "label": "Public place reference",
+        "value": "Washington Parish, Louisiana"
+      },
+      {
+        "label": "Editorial review",
+        "value": "December 20, 2026"
+      }
+    ],
+    "timeline": [
+      {
+        "date": "June 2, 1965",
+        "title": "Historical case",
+        "text": "A deputy’s killing sits within the history of resistance to racial integration."
+      },
+      {
+        "date": "2016",
+        "title": "Federal investigation closure",
+        "text": "DOJ closed its federal investigation in 2016 without charges after exhausting viable leads."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Later record and its limits",
+        "kind": "documented",
+        "paragraphs": [
+          "DOJ closed its federal investigation in 2016 without charges after exhausting viable leads. Closure does not mean the killing was solved. The finding is limited to the dated record identified here. A review date records editorial checking; it is not the date of a new arrest, discovery or judgment. The absence of a newer verified record must not be presented as evidence that nothing has changed."
+        ],
+        "sources": [
+          {
+            "title": "U.S. Department of Justice — Federal investigation closed without charges",
+            "url": "https://www.justice.gov/crt/page/file/1059451/dl?inline="
+          }
+        ]
+      },
+      {
+        "title": "Understanding the historical account",
+        "kind": "context",
+        "paragraphs": [
+          "The Justice Department’s later report records a federal investigation closed without charges after viable leads were exhausted. That is a statement about prosecutorial and investigative disposition, not a finding that the death was explained or that no crime occurred. This enrichment does not establish a separate present-day local disposition."
+        ],
+        "sources": [
+          {
+            "title": "Unsolved Mysteries — historical case account",
+            "url": "https://unsolved.com/gallery/oneal-moore/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — historical case account",
+        "url": "https://unsolved.com/gallery/oneal-moore/"
+      },
+      {
+        "title": "U.S. Department of Justice — Federal investigation closed without charges",
+        "url": "https://www.justice.gov/crt/page/file/1059451/dl?inline="
+      }
+    ],
+    "relatedIds": []
+  }
+]
