@@ -24,7 +24,7 @@
   document.querySelector("footer").append(status);
   try {
     await window.registerArchiveScene(
-      "assets/intro-scene/scene.json?v=dressed-2",
+      "assets/intro-scene/scene.json?v=aged-1",
       { curved: nativeMode },
     );
   } catch (error) {

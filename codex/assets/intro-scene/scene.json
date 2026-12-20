@@ -2,7 +2,7 @@
   "pipeline": "Blender scene assembly, Unreal Engine offline rendering, browser-projected official player",
   "resources": "docs/INTRO_SCENE_RESOURCES.md",
   "desktop": {
-    "image": "assets/intro-scene/room-desktop.webp?v=room-scale-dust-4",
+    "image": "assets/intro-scene/room-desktop-aged.webp?v=aged-1",
     "mask": "assets/intro-scene/glass-desktop.webp?v=room-scale-dust-4",
     "airMask": "assets/intro-scene/air-desktop.webp?v=room-scale-dust-4",
     "resolution": [
@@ -47,7 +47,7 @@
     ]
   },
   "mobile": {
-    "image": "assets/intro-scene/room-phone.webp?v=room-scale-dust-4",
+    "image": "assets/intro-scene/room-phone-aged.webp?v=aged-1",
     "mask": "assets/intro-scene/glass-phone.webp?v=room-scale-dust-4",
     "airMask": "assets/intro-scene/air-phone.webp?v=room-scale-dust-4",
     "resolution": [
