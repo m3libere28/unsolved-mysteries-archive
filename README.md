@@ -28,3 +28,15 @@ GitHub Pages deploys via `.github/workflows/pages.yml` on main pushes.
 
 ## Validation and roles
 Implementation lead integrated visual design, case research/import and accessibility/testing specialists. Chromium checks cover pagination, search, filters/reset, no-results state, source dialogs/Escape/related-case focus, four map markers, audio context start/stop, loading failure and mobile overflow. Desktop/mobile screenshots are visually reviewed. Audio generation is checked programmatically, not perceptually audited. Statuses and geographic metadata are not exhaustive current investigative data.
+
+## UI research implemented
+The discovery URL preserves keyword/category/status/sort/page and case ID. Search updates use debounced History.replaceState; opening a case adds a history entry so Back can close it. Native details/summary groups filters (initially collapsed on phones) and coverage notes. Controls use 44px touch targets and a mobile return-to-search shortcut. Clipboard APIs have readable failure feedback; no view-transition support is required and reduced motion disables smooth scrolling.
+
+Research sources:
+- https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams
+- https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState
+- https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details
+- https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum
+- https://www.w3.org/WAI/WCAG22/Techniques/css/C44
+
+A UI research specialist reviewed current documentation. Optional view transitions were considered and deferred to keep discovery immediate and compatibility broad.

@@ -73,37 +73,55 @@
             ><input
               id="search"
               type="search"
-                aria-label="Search case titles, descriptions and known locations"
+              aria-label="Search case titles, descriptions and known locations"
               placeholder="A name, a place, an unanswered question…"
               autocomplete="off" /></label
           ><span class="search-hint"
             >Search titles, descriptions and known locations</span
           >
         </div>
-        <div class="toolbar">
-          <div id="filters" role="group" aria-label="Filter by category"></div>
-          <div class="selects">
-            <label
-              >Status
-              <select id="status-filter">
-                <option value="all">All statuses</option>
-              </select></label
-            ><label
-              >Sort
-              <select id="sort-filter">
-                <option value="featured">Featured first</option>
-                <option value="az">Title A–Z</option>
-                <option value="za">Title Z–A</option>
-              </select></label
-            >
+        <details id="filter-panel" class="filter-panel" open>
+          <summary id="filter-summary">
+            Refine cases · Category, status & sort
+          </summary>
+          <div class="toolbar">
+            <div
+              id="filters"
+              role="group"
+              aria-label="Filter by category"
+            ></div>
+            <div class="selects">
+              <label
+                >Status
+                <select id="status-filter">
+                  <option value="all">All statuses</option>
+                </select></label
+              ><label
+                >Sort
+                <select id="sort-filter">
+                  <option value="featured">Featured first</option>
+                  <option value="az">Title A–Z</option>
+                  <option value="za">Title Z–A</option>
+                </select></label
+              >
+            </div>
           </div>
-        </div>
+        </details>
         <div class="catalog-count">
           <span id="result-count" role="status" aria-live="polite"
             >Loading case catalog…</span
-          ><button id="reset" type="button">Reset filters ↺</button>
+          >
+          <div class="catalog-actions">
+            <button id="copy-search" type="button">Copy search link ↗</button
+            ><button id="reset" type="button">Reset filters ↺</button>
+          </div>
         </div>
-        <p class="catalog-note" id="coverage-note">Loading source coverage…</p>
+        <details class="coverage-details">
+          <summary>Catalog coverage & source notes</summary>
+          <p class="catalog-note" id="coverage-note">
+            Loading source coverage…
+          </p>
+        </details>
         <div id="cards" class="cards"></div>
         <p id="empty" hidden>
           No case files match. Try a surname, another location, or reset the
@@ -153,6 +171,9 @@
         <a href="#archive">Return to the case files ↑</a>
       </section>
     </main>
+    <a class="mobile-search-shortcut" href="#archive"
+      >⌕ Search 411 case files</a
+    >
     <footer>
       <span class="brand">UNSOLVED</span>
       <p>

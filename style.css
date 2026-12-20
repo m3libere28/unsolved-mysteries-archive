@@ -1178,3 +1178,125 @@ dialog a {
     object-position: 88% top;
   }
 }
+/* Native disclosure, shareable discovery and touch-first enhancements. */
+.filter-panel {
+  border-block: 1px solid var(--line);
+  margin: 0 0 20px;
+}
+.filter-panel > summary,
+.coverage-details > summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 14px 0;
+  color: #b9c9d5;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+.filter-panel .toolbar {
+  border: 0;
+  margin: 0;
+  padding: 4px 0 20px;
+}
+.coverage-details {
+  margin: 0 0 24px;
+}
+.coverage-details > summary {
+  font-size: 11px;
+  color: #92a8b8;
+}
+.coverage-details .catalog-note {
+  margin-top: 0;
+}
+#filters button,
+.pagination button,
+#reset,
+.detail-actions button {
+  min-height: 44px;
+}
+.detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+.detail-actions button {
+  background: #15232f;
+  border: 1px solid #536a7b;
+  color: #d9e3ea;
+  padding: 12px 15px;
+  font-size: 12px;
+}
+.detail-art {
+  margin: 24px 0;
+}
+.detail-art img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.detail-art figcaption {
+  font-size: 10px;
+  color: #91a5b4;
+  margin-top: 8px;
+}
+.pin {
+  width: 44px;
+  height: 44px;
+}
+.mobile-search-shortcut {
+  display: none;
+}
+.catalog-actions {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.catalog-actions button {
+  background: none;
+  border: 0;
+  color: #b4c6d5;
+  font-size: 11px;
+  min-height: 44px;
+  cursor: pointer;
+}
+@media (max-width: 760px) {
+  .filter-panel > summary {
+    font-size: 13px;
+  }
+  .mobile-search-shortcut {
+    display: block;
+    position: fixed;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+    white-space: nowrap;
+    background: #983d36;
+    border: 1px solid #d88a76;
+    color: white;
+    border-radius: 4px;
+    padding: 15px 23px;
+    font-size: 12px;
+    box-shadow: 0 5px 25px #0009;
+  }
+  footer {
+    padding-bottom: 100px;
+  }
+  .catalog-count {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .catalog-actions {
+    gap: 14px;
+  }
+  .filter-panel .toolbar {
+    padding-bottom: 15px;
+  }
+  .detail-art img {
+    height: 170px;
+  }
+  .pin {
+    font-size: 10px;
+  }
+}
+select{min-height:44px}

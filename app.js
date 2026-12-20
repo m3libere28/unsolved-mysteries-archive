@@ -97,6 +97,7 @@ async function init() {
     $("#coverage-note").textContent =
       `${cases.length} case pages indexed from the official public gallery. This is coverage of that online catalog, not a verified list of every segment ever broadcast. Four files include expanded research. Other files provide source metadata and a direct link to the original case. Historical labels may not reflect current investigations.`;
     $("#catalog-total").textContent = cases.length;
+    readDiscoveryState();
     render();
     renderMarkers();
     const initial = new URLSearchParams(location.search).get("case");
@@ -139,6 +140,13 @@ function render() {
   const pages = Math.max(1, Math.ceil(filtered.length / pageSize));
   page = Math.min(page, pages);
   const start = (page - 1) * pageSize;
+  writeDiscoveryState();
+  const activeFilters =
+    Number(category !== "All cases") +
+    Number(status !== "all") +
+    Number(sort !== "featured");
+  $("#filter-summary").textContent =
+    `Refine cases · ${activeFilters ? activeFilters + " active" : "Category, status & sort"}`;
   $("#result-count").textContent = filtered.length
     ? `Showing ${start + 1}–${Math.min(start + pageSize, filtered.length)} of ${filtered.length} case files`
     : "No matching case files";
@@ -175,9 +183,17 @@ function changePage(delta) {
   });
 }
 const dialog = $("#detail");
-function openCase(id) {
+function openCase(id, recordHistory = true) {
   const c = cases.find((c) => String(c.id) === String(id));
   if (!c) return;
+  if (
+    recordHistory &&
+    new URLSearchParams(location.search).get("case") !== String(c.id)
+  ) {
+    const url = new URL(location.href);
+    url.searchParams.set("case", c.id);
+    history.pushState(null, "", url);
+  }
   const d = c.detail;
   $("#detail-body").innerHTML =
     `<p class="eyebrow">${esc(c.category)} / ${esc(statusLabel(c))}</p><h2 id="case-title">${esc(c.title)}</h2><figure class="detail-art"><img src="assets/${imageFor(c)}.webp" alt=""><figcaption>Original AI category illustration · Not a photograph of this case</figcaption></figure><p class="case-note">${d ? "Expanded source-based case file" : "Catalog entry · Short official metadata; full narrative available at the source"}. Status is a historical series-archive label, not live police confirmation. ${d ? "Reviewed " + esc(d.reviewed) + "." : ""}</p>${d ? `<p>${esc(d.intro)}</p><h3>Timeline</h3><ol>${d.timeline.map((t) => `<li>${esc(t)}</li>`).join("")}</ol><h3>What the record shows</h3><p>${esc(d.evidence)}</p><h3>What remains uncertain</h3><p>${esc(d.theories)}</p>` : `<p>${esc(c.summary || "This case is included in the official Unsolved Mysteries public gallery.")}</p><p>We have indexed this case for discovery. Its complete narrative has not been independently summarized here. Read the original record for the series account, updates and context.</p>`}<h3>Sources & further reading</h3><ul class="sources">${(d?.sources || [{ title: "Official Unsolved Mysteries case record", url: c.url }]).map((s) => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a></li>`).join("")}</ul><div class="detail-actions"><button id="copy-case">Copy case link</button><button id="related-case">Explore another ${esc(c.category.toLowerCase())} case →</button></div><p class="eyebrow">${esc(c.location || "LOCATION NOT INDEXED")}</p>`;
@@ -203,6 +219,13 @@ function openCase(id) {
   $("#close").focus();
 }
 $("#close").onclick = () => dialog.close();
+dialog.addEventListener("close", () => {
+  const url = new URL(location.href);
+  if (url.searchParams.has("case")) {
+    url.searchParams.delete("case");
+    history.replaceState(null, "", url);
+  }
+});
 dialog.addEventListener("click", (e) => {
   if (e.target === dialog) {
     const r = dialog.getBoundingClientRect();
@@ -229,6 +252,58 @@ function renderMarkers() {
     $("#markers").append(b);
   });
 }
+function readDiscoveryState() {
+  const p = new URLSearchParams(location.search);
+  $("#search").value = p.get("q") || "";
+  category = cases.some((c) => c.category === p.get("category"))
+    ? p.get("category")
+    : "All cases";
+  for (const [selector, key, fallback] of [
+    ["#status-filter", "status", "all"],
+    ["#sort-filter", "sort", "featured"],
+  ]) {
+    const control = $(selector);
+    control.value = [...control.options].some((o) => o.value === p.get(key))
+      ? p.get(key)
+      : fallback;
+  }
+  page = Math.max(1, Math.min(10000, Number.parseInt(p.get("page"), 10) || 1));
+}
+let stateTimer;
+function writeDiscoveryState() {
+  clearTimeout(stateTimer);
+  stateTimer = setTimeout(() => {
+    const url = new URL(location.href);
+    const values = {
+      q: $("#search").value.trim(),
+      category: category === "All cases" ? "" : category,
+      status:
+        $("#status-filter").value === "all" ? "" : $("#status-filter").value,
+      sort:
+        $("#sort-filter").value === "featured" ? "" : $("#sort-filter").value,
+      page: page === 1 ? "" : String(page),
+    };
+    for (const [key, value] of Object.entries(values)) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    }
+    if (url.href !== location.href) history.replaceState(null, "", url);
+  }, 180);
+}
+window.addEventListener("popstate", () => {
+  clearTimeout(stateTimer);
+  if (!cases.length) return;
+  readDiscoveryState();
+  render();
+  const id = new URLSearchParams(location.search).get("case");
+  if (id) openCase(id, false);
+  else if (dialog.open) dialog.close();
+});
+const mobileLayout = matchMedia("(max-width: 760px)");
+$("#filter-panel").open = !mobileLayout.matches;
+mobileLayout.addEventListener("change", (e) => {
+  $("#filter-panel").open = !e.matches;
+});
 $("#search").addEventListener("input", () => {
   page = 1;
   render();
@@ -246,5 +321,17 @@ $("#reset").onclick = () => {
   $("#status-filter").value = "all";
   $("#sort-filter").value = "featured";
   render();
+};
+$("#copy-search").onclick = async () => {
+  try {
+    await new Promise((resolve) => setTimeout(resolve, 220));
+    const url = new URL(location.href);
+    url.searchParams.delete("case");
+    url.hash = "archive";
+    await navigator.clipboard.writeText(url.href);
+    $("#copy-search").textContent = "Search link copied";
+  } catch {
+    $("#copy-search").textContent = "Copy this page URL to share";
+  }
 };
 init();
