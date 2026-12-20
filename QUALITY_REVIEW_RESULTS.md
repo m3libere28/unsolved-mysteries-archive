@@ -48,3 +48,58 @@ Anchors:1 broken;3 major structural failures;5 functional ordinary;7 polished wi
 Before-pass top deficiencies: open state still reads mostly as a flat bordered reading panel; same-object cover-to-sheet continuity not independently established; mobile side-by-side lede/photo creates narrow tall text wrapping. User's physical-realism ambition requires more than texture density.
 
 Correction to prior Back uncertainty: retaining is-revealed class does not establish an open dialog. Root reports actual dialog.open false, zero rectangle and original trigger focus; that is valid closure. My previous class-count probe was insufficient to diagnose a Back defect and should not be read as a confirmed defect.
+
+## Third pass — folder-specific milestone
+
+**Folder-specific score7.7/10; target9 not yet reached.** Equal axes: continuity8; materials7.5; motion7; readable content8.5; mobile8; accessibility/fallback/performance7. These are bounded observations, not a new archive-wide completeness score.
+
+Actual desktop1440x1000 and phone390x844 grid click/open/chapter/close captured. Grid now has convincing thickness, rounded tab, attached photograph, worn edge and dimensional lighting. Portrait overlay retains case identity, tab, readable actual content and layered edges. Escape closes native dialog and restores original trigger focus. Reopening retains Timeline chapter. Reduced-motion mode retains readable chapter content. All significant improvements.
+
+Remaining barriers to9:
+1. Curl frame shows a very large nearly blank beige outgoing plane with only faint chapter heading at its edge. Actual prior-page composition is not convincingly preserved across the moving sheet. Keep coherent high-resolution text/photo snapshot through curl, correct UV orientation/lighting and crossfade only after sheet leaves reading area. See review-final-curl.png.
+2. Opening frame has severely foreshortened cover content in upper portion and huge blank interior beneath. Articulated geometry exists, but physical presentation still feels schematic at this frame. Refine hinge placement, cover silhouette and visible inner-stack detail; avoid a prolonged blank intermediate. See review-final-mid.png.
+3. Identical diagonal crease and lighting repeat on every grid folder. Add restrained deterministic material variations instead of making every file appear stamped from same photograph. See review-final-grid.png.
+4. Phone timeline is readable but last chapter tab is clipped off horizontal viewport. Ensure obvious horizontal affordance/automatic selected-tab reveal and verify320px/large-text controls.
+5. Independently validate dependency failure and low-end sustained motion/frame rate; these were not tested here. Native Escape/focus and reduced-motion readability passed, but not a full screen-reader/fallback audit.
+
+Audio controls (Mute sound/Stop sound/Volume) are now visibly present at dossier footer. Confirm this matches newly authorized available user asset; otherwise pending-asset state should hide them. No claim made about actual audio playback.
+
+Proof artifacts in project root: review-final-grid.png, review-final-mid.png, review-final-open.png, review-final-curl.png, review-final-phone.png; actual sequence video recorded in review-motion directory. Tested Chromium only. Scope remains local isolated preview, no publishing performed. Overall archive remains incompletely reviewed and should not inherit folder score as whole-site completion claim.
+
+## Fourth pass — final stable bounded folder recheck
+
+**Folder-specific8.2/10**, up from7.7; target9 remains unmet. Axes: continuity8.5; materials8; motion7.5; actual content8.5; mobile8.5; accessibility/fallback/performance8 (remaining untested conditions disclosed). Actual Chromium desktop1440x1000 and phone390x844 repeat sequence, newly recorded motion and phase screenshots inspected.
+
+The three reported barriers materially improved: early opening now exposes actual story beneath cover rather than blank base; curling surface now carries next-chapter text instead of plain beige; grid wear differs visibly across files. Phone exposes Swipe for more chapters hint. Escape native-dialog closure and original trigger focus passed again; chapter memory and reduced-motion readable state passed. Audio concern corrected: lead confirms user supplied and authorized soundtrack; visible native controls are appropriate. I did not independently verify audio playback.
+
+Remaining consequential quality gap: curled text is a different typesetting/composition from the actual chapter beneath: text is concatenated into a compact block (including Read event labels), enlarged/flattened by perspective, with a large blank lower reverse surface. Thus it reads as a synthesized chapter texture rather than exactly the same physical printed sheet. Cover photo also becomes visibly very flattened during hinge motion; physical perspective explains compression, but camera/hinge staging could be more graceful. For9, preserve DOM-equivalent layout and photograph positions in duplex snapshots, avoid control-label concatenation, and assess slower frame sequences for smooth believable deformation.
+
+Other residuals: material remains somewhat uniformly plastic/smooth at this viewing scale despite better wear variation; add restrained fiber/roughness lighting detail without obscuring print. Verify320px/large text and selected Sources tab auto-reveal; independently test dependency failure/low-end GPU before claiming exceptional reliability. No real-device/Safari/screen-reader full audit here. No score inflation to meet requested threshold.
+
+Updated proof files (overwritten with this pass): review-final-grid.png, review-final-mid.png, review-final-open.png, review-final-curl.png, review-final-phone.png, sequence recording in review-motion/. Overall editorial breadth and completion remain separate from this folder-specific score.
+
+## Fifth pass — DOM-snapshot sheet pipeline
+
+**Folder-specific8.5/10**; no9 claim. Six axes: continuity8.5; materials8; motion8.5; readable content9; desktop/mobile8.5; accessibility/fallback/performance8.5. This evaluates folder milestone only, not unfinished catalog breadth or paused splash.
+
+Actual localhost archive desktop and390px repeat inspected; fresh review-final-curl.png shows real prior-page status, photo and typography carried on moving sheet, with incoming Timeline visible beneath. Supplied dom-sheet-curl-390.png inspected as supplementary mobile phase evidence. The concatenated-text defect is materially resolved. Actual readable DOM returns at rest; chapter memory, Escape native-dialog close and original-card focus passed again; reduced-motion mode remains readable. No changes made to implementation. Intro intentionally bypassed via/#archive and not reviewed.
+
+Residual barriers to9: snapshot includes interface chrome (chapter tabs and duplicate Roswell heading) as if all controls were physically printed on both sides, producing a repeated-header band at curl fold. Separate stable reader controls from printed paper snapshot, retaining story/status/photo and chapter heading on sheet. Shadow/overall tan modulation makes curling paper noticeably darker than resting DOM and feels like a tinted UI screenshot; tune capture background, lighting and white balance for a more continuous stock. Material craft is strong but still fairly smooth/uniform rather than exceptional close-up paper fiber/edge lighting. These are perceptual craft gaps, not broken functionality.
+
+Performance/fallback limit: cold snapshot preparation reportedly costly; this pass did not benchmark slow devices or dependency-block failure. Verify first-turn latency on a low-end phone and communicate/prewarm without blocking reader input. No full screen-reader, Safari or320px/large-text audit. Do not equate score with universalaward or fullcompletion. Audio authorization correction remains in force.
+
+Latest fresh proof paths in project root: review-final-grid.png, review-final-mid.png, review-final-open.png, review-final-curl.png, review-final-phone.png. Supplemental supplied proof: dom-sheet-curl-390.png. All previous scores remain historical rather than erased.
+
+## Sixth pass — cropped snapshots and aged stock
+
+**Folder-specific8.5/10**, not9. Axes: continuity8.5; materials8.5; motion8; actual content9; desktop/mobile8.5; accessibility/fallback/performance8.5 within previously tested narrow interaction scope, with untested conditions still limiting acceptance. This is a bounded expert judgment, not a completed full audit.
+
+Fresh actual archive desktop1440x1000 and390px screenshots: header/footer duplication on moving sheet resolved. Aging now visible and substantial, with worn perimeter/fibers; ordinary body text remains legible at tested sizes. Phone Timeline diagram is clearly labeled editorial/not evidence, though expanded event text now lies farther below fold. Story photograph and synopsis remain readable. Escape dialog closure/focus and reduced-motion readable state passed again. No splash review.
+
+Critical residual: review-final-curl.png still shows a conspicuous darker flat tan rectangular bitmap over brighter textured stock beneath. The claimed color continuity fix is not perceptually complete in this rendered frame. Preserve underlying texture/alpha or capture computed background faithfully and compare pixel samples at equal lighting; avoid treating shader configuration as proof of matching output. This remains principal barrier to9, followed by physical deformation/shadow craft and true low-end first-turn response testing.
+
+Texture is stronger and attractive, bordering on antique parchment rather than modern archival paper; use restrained case/stock variation rather than further increasing wrinkle contrast. Avoid diagram additions consistently displacing actual narrative: make first Timeline event expansion obvious and keep diagram caption concise. Source-derived illustrations must remain labeled, not counted as authentic case images.
+
+Boundaries: rich Roswell tested live; no new sparse-file/hover/zoom interaction pass completed here, no new full browserBack or dependency-failure audit. Do not infer universal411-file behavior from this sample. Earlier keyboard/focus and static readability evidence persists; no new broad performance claim. Audiocontrols valid per user assetauthorization. No code changes/pushes.
+
+Fresh exact evidence remains review-final-open.png, review-final-curl.png, review-final-phone.png in project root; closed/mid files also regenerated. Scores retained historically. User target9 remains unmet by this honest assessment.

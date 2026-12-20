@@ -11,7 +11,8 @@
         "title": "FBI wanted notice remains published",
         "text": "The FBI lists Fisher as wanted in connection with the 2001 Scottsdale killings. Removal from the Top Ten list did not itself resolve the case.",
         "url": "https://www.fbi.gov/wanted/murders/robert-william-fisher",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -55,7 +56,8 @@
         "title": "Active homicide information appeal",
         "text": "The FBI and Frederick Police seek information about Kirkpatrick’s March 1989 death. The live notice supports an active-investigation label.",
         "url": "https://www.fbi.gov/wanted/seeking-info/tracey-kirkpatrick",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -242,7 +244,8 @@
         "title": "FBI wanted notice remains published",
         "text": "The FBI continues to publish a wanted notice; the described charges are allegations and this entry does not imply a conviction.",
         "url": "https://www.fbi.gov/wanted/additional/timothy-thomas-coombs/view",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -308,7 +311,8 @@
         "title": "Official cold-case appeal",
         "text": "The live sheriff’s record identifies Probst’s death as a homicide and invites tips. It does not name a charged suspect or announce a resolution.",
         "url": "https://cookcountysheriffil.gov/case/856/",
-        "source": "Cook County Sheriff’s Office"
+        "source": "Cook County Sheriff’s Office",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [

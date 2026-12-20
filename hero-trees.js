@@ -1,0 +1,12 @@
+/* Source-coordinate isolated right evergreen; no portrait/road/camera displacement. */
+(()=>{'use strict';/* Prototype disabled: cleanplate seam and foliage matte failed visual QA. */ if(document.documentElement.dataset.treeSwayPrototype!=='true')return;const plane=document.querySelector('.hero-background-effects'),hero=document.querySelector('.hero'),source=hero?.querySelector('.hero-image');if(!plane||!source)return;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');if(reduced.matches)return;
+const patch=new Image();patch.src='assets/hero-tree-cleanplate-wide.webp';patch.onload=()=>{if(!source.complete||!source.naturalWidth)return;const x=1410,y=0,w=262,h=460;
+const canvas=document.createElement('canvas');canvas.className='hero-tree-sway';canvas.width=w;canvas.height=h;canvas.style.left=x+'px';canvas.style.top=y+'px';canvas.setAttribute('aria-hidden','true');
+const original=document.createElement('canvas');original.width=w;original.height=h;const o=original.getContext('2d',{willReadFrequently:true});o.drawImage(source,x,y,w,h,0,0,w,h);
+const clean=document.createElement('canvas');clean.width=w;clean.height=h;const q=clean.getContext('2d',{willReadFrequently:true});q.drawImage(patch,0,0,w,h);
+const a=o.getImageData(0,0,w,h),b=q.getImageData(0,0,w,h);for(let row=0;row<h;row++)for(let col=0;col<w;col++){const i=(row*w+col)*4;const delta=(b.data[i]-a.data[i])*.2126+(b.data[i+1]-a.data[i+1])*.7152+(b.data[i+2]-a.data[i+2])*.0722;const mask=Math.max(0,Math.min(1,(delta-2)/4));a.data[i+3]=Math.round(255*mask)}o.putImageData(a,0,0);
+const ctx=canvas.getContext('2d');plane.append(canvas);let paused=true,raf=0,last=0,time=0;const paint=t=>{raf=0;if(paused)return;if(t-last>33){time+=Math.min(.06,(t-last)/1000);last=t;ctx.clearRect(0,0,w,h);ctx.drawImage(clean,0,0);for(let row=0;row<h;row+=2){const weight=Math.pow(1-row/h,1.8);const shift=weight*(2*Math.sin(time*.65)+.7*Math.sin(time*1.3+row*.025));ctx.drawImage(original,0,row,w,2,shift,row,w,2)}}raf=requestAnimationFrame(paint)};
+function update(value){paused=value||document.hidden||reduced.matches;if(paused){cancelAnimationFrame(raf);raf=0;canvas.style.visibility='hidden'}else{canvas.style.visibility='visible';last=performance.now();if(!raf)raf=requestAnimationFrame(paint)}}
+window.addEventListener('archive-atmosphere-state',e=>update(!!e.detail?.paused));document.addEventListener('visibilitychange',()=>update(plane.closest('.hero-atmosphere')?.classList.contains('is-paused')));update(plane.closest('.hero-atmosphere')?.classList.contains('is-paused'));
+};})();

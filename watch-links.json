@@ -1,0 +1,62 @@
+[
+  {
+    "id": "roswell",
+    "videoUrl": "https://www.youtube.com/watch?v=fv590ONs_J4",
+    "title": "Unsolved Mysteries with Robert Stack - Season 2, Episode 1 - Full Episode",
+    "channel": "FilmRise True Crime",
+    "episode": "Robert Stack · Season 2, Episode 1",
+    "matchEvidence": "Upload description explicitly lists Roswell parts 1 and 2.",
+    "sourceUrl": "https://www.youtube.com/watch?v=fv590ONs_J4",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "mia-zapata",
+    "videoUrl": "https://www.youtube.com/watch?v=9OxpKTCAXCM",
+    "title": "Unsolved Mysteries with Robert Stack - Season 8, Episode 9 - Full Episode",
+    "channel": "Unsolved Mysteries - Full Episodes",
+    "episode": "Robert Stack · Season 8, Episode 9",
+    "matchEvidence": "Upload description explicitly lists Mia Zapata and an update.",
+    "sourceUrl": "https://www.youtube.com/watch?v=9OxpKTCAXCM",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "donald-eugene-webb",
+    "videoUrl": "https://www.youtube.com/watch?v=9Cr20I_qeH8",
+    "title": "Unsolved Mysteries with Dennis Farina - Season 8, Episode 11 - Full Episode",
+    "channel": "Unsolved Mysteries - Full Episodes",
+    "episode": "Dennis Farina · Season 8, Episode 11",
+    "matchEvidence": "Upload description explicitly lists Donald Eugene Webb.",
+    "sourceUrl": "https://www.youtube.com/watch?v=9Cr20I_qeH8",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "sharon-kinne",
+    "videoUrl": "https://www.youtube.com/watch?v=-VkFEKiCCQY",
+    "title": "Unsolved Mysteries with Robert Stack - Season 10, Episode 6 - Full Episode",
+    "channel": "Unsolved Mysteries - Full Episodes",
+    "episode": "Robert Stack · Season 10, Episode 6",
+    "matchEvidence": "Upload description explicitly lists Sharon Kinne; licensed Tubi episode listing independently matches.",
+    "sourceUrl": "https://www.youtube.com/watch?v=-VkFEKiCCQY",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "tupac-shakur",
+    "videoUrl": "https://www.youtube.com/watch?v=AZGmI-PVBnU",
+    "title": "Unsolved Mysteries with Robert Stack - Season 9, Episode 14 - Full Episode",
+    "channel": "FilmRise True Crime",
+    "episode": "Robert Stack · Season 9, Episode 14",
+    "matchEvidence": "Upload description explicitly lists Tupac Shakur; this historical episode should be read alongside the dated later court findings.",
+    "sourceUrl": "https://www.youtube.com/watch?v=AZGmI-PVBnU",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kristin-smart",
+    "videoUrl": "https://www.youtube.com/watch?v=QebIr0cTqkI",
+    "title": "Unsolved Mysteries with Robert Stack - Season 9, Episode 1 - Full Episode",
+    "channel": "FilmRise True Crime",
+    "episode": "Robert Stack · Season 9, Episode 1",
+    "matchEvidence": "Upload lists Missing College Kids; official series article identifies Kristin Smart in this episode, and the episode transcript reproduced by ForensicFiles.com explicitly names her.",
+    "sourceUrl": "https://unsolved.com/a-college-student-disappeared-24-years-later-no-one-knows-why/",
+    "checked": "2026-12-20"
+  }
+]

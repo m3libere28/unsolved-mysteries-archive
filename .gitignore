@@ -17,3 +17,8 @@ source-image-audit.json
 /*.webm
 /preview-recordings/
 /review-*.cjs
+/assets/3d/*.blend1
+/assets/3d/*.png
+/assets/3d/folder-cover-geometry.json
+/review-motion/
+/artifacts/

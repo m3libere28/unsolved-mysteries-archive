@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0c1215" />
+    <title>Enter the archive — Unsolved Mysteries</title>
+    <link
+      rel="preload"
+      as="image"
+      href="assets/intro-archive-room.webp"
+      fetchpriority="high"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="intro.css?v=entry-02" />
+  </head>
+  <body>
+    <main class="entrance">
+      <div class="scene" aria-hidden="true"></div>
+      <header>
+        <a class="wordmark" href="index.html">UNSOLVED<span>MYSTERIES</span></a
+        ><a class="skip" href="index.html#archive">Skip to case files ↗</a>
+      </header>
+      <div class="transmission" aria-hidden="true">
+        <span class="signal">● THE READING ROOM IS OPEN</span
+        ><span>INDEPENDENT FAN PROJECT / EST. 2026</span>
+      </div>
+      <section class="invitation" aria-labelledby="invitation-title">
+        <p class="eyebrow">A STORY DOESN’T END WHEN THE SCREEN GOES DARK.</p>
+        <h1 id="invitation-title">
+          Some questions<br />never <em>leave us.</em>
+        </h1>
+        <p class="lede">
+          A name you remember. A detail you missed.<br />A story that has
+          changed since you last heard it.
+        </p>
+        <p class="invitation-note">
+          Explore the original cases, source-linked evidence<br />and dated
+          findings beyond the broadcast.
+        </p>
+        <a class="enter" href="index.html"
+          >Enter the archive <span aria-hidden="true">↗</span></a
+        >
+        <div class="search-divider">
+          <span>OR FOLLOW A PARTICULAR STORY</span>
+        </div>
+        <form action="index.html" method="get">
+          <label class="sr-only" for="case-search"
+            >Search the case archive</label
+          ><input
+            id="case-search"
+            name="q"
+            type="search"
+            placeholder="A name, a place, a case…"
+            autocomplete="off"
+          /><button type="submit" aria-label="Search the archive">
+            Search ↗
+          </button>
+        </form>
+        <nav class="case-paths" aria-label="Start with a case category">
+          <a href="index.html?category=Missing+persons">Missing persons</a
+          ><a href="index.html?category=UFOs">UFOs</a
+          ><a href="index.html?category=Paranormal">Paranormal</a>
+        </nav>
+      </section>
+      <aside class="desk-note" aria-label="About this archive">
+        <span class="note-number">READING ROOM / 01</span>
+        <p>The original story.<br />The evidence.<br />What changed.</p>
+        <span class="note-rule"></span
+        ><small>Explore with curiosity.<br />Read with care.</small>
+      </aside>
+      <footer>
+        <p>
+          An independent tribute to <strong>Unsolved Mysteries.</strong
+          ><br />Not affiliated with or endorsed by the series.
+        </p>
+        <p class="scene-credit">
+          Original AI illustration · Decorative archive scene.<br />No depicted
+          documents are case evidence.
+        </p>
+      </footer>
+    </main>
+    <script src="intro.js?v=entry-02"></script>
+  </body>
+</html>

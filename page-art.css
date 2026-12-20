@@ -1,0 +1,276 @@
+/* Original editorial plates, printed on the same readable paper surface. */
+.chapter-plate {
+  margin: 22px 0 27px;
+  position: relative;
+  color: #403728;
+  transform: rotate(-0.18deg);
+}
+.chapter-plate svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  background: #e8dfc930;
+  border: 1px solid #94826955;
+  box-shadow: 0 2px 3px #59482d12;
+}
+.chapter-plate svg text {
+  font:
+    18px Georgia,
+    "Times New Roman",
+    serif;
+  fill: #403728;
+}
+.chapter-plate svg .plate-kicker {
+  font:
+    12px Consolas,
+    "Courier New",
+    monospace;
+  letter-spacing: 1.6px;
+  fill: #6c4a32;
+}
+.chapter-plate svg .plate-code {
+  font:
+    11px Consolas,
+    "Courier New",
+    monospace;
+  fill: #756c5b;
+}
+.chapter-plate svg .plate-foot {
+  font:
+    10px Consolas,
+    "Courier New",
+    monospace;
+  letter-spacing: 0.8px;
+  fill: #6d6251;
+}
+.chapter-plate svg .plate-case {
+  font-size: 25px;
+  font-weight: bold;
+}
+.chapter-plate svg .plate-date {
+  font:
+    12px Consolas,
+    "Courier New",
+    monospace;
+  fill: #805340;
+}
+.chapter-plate svg .plate-small {
+  font:
+    14px Georgia,
+    serif;
+  fill: #635946;
+}
+.chapter-plate svg .plate-emphasis {
+  font-size: 22px;
+  font-style: italic;
+}
+.plate-rule {
+  stroke: #8c785a;
+  stroke-width: 1;
+  fill: none;
+}
+.plate-line {
+  stroke: #9a7657;
+  stroke-width: 2;
+  fill: none;
+}
+.plate-fine {
+  stroke: #9a876955;
+  stroke-width: 1;
+  fill: none;
+}
+.plate-dashed {
+  stroke-dasharray: 4 8;
+}
+.plate-node {
+  fill: #8c6347;
+  stroke: #eae0cb;
+  stroke-width: 2;
+}
+.plate-open {
+  fill: none;
+  stroke: #8c6347;
+  stroke-width: 2;
+}
+.chapter-plate figcaption {
+  font:
+    12px/1.6 Consolas,
+    "Courier New",
+    monospace;
+  color: #746650;
+  padding: 9px 5px 0;
+  max-width: 65ch;
+}
+.plate-mobile {
+  display: none;
+}
+.physical-reader .reader-content {
+  background-color: #f5efdf;
+  background-image:
+    linear-gradient(
+      90deg,
+      #95816518,
+      transparent 5%,
+      transparent 95%,
+      #a38b6120
+    ),
+    url("assets/generated-materials/ivory-archive-paper.webp");
+  background-size:
+    100% 100%,
+    100% 100%;
+  background-blend-mode: multiply, normal;
+}
+.physical-reader.wear-1 .reader-content,
+.physical-reader.wear-4 .reader-content {
+  background-image:
+    linear-gradient(
+      90deg,
+      #95816518,
+      transparent 5%,
+      transparent 95%,
+      #a38b6120
+    ),
+    url("assets/generated-materials/ivory-archive-paper-x.webp");
+}
+.physical-reader.wear-2 .reader-content,
+.physical-reader.wear-5 .reader-content {
+  background-image:
+    linear-gradient(
+      90deg,
+      #95816518,
+      transparent 5%,
+      transparent 95%,
+      #a38b6120
+    ),
+    url("assets/generated-materials/ivory-archive-paper-y.webp");
+}
+.physical-reader.wear-3 .reader-content {
+  background-image:
+    linear-gradient(
+      90deg,
+      #95816518,
+      transparent 5%,
+      transparent 95%,
+      #a38b6120
+    ),
+    url("assets/generated-materials/ivory-archive-paper-xy.webp");
+}
+.physical-reader .dossier-page {
+  position: relative;
+  background-image:
+    radial-gradient(ellipse at 2% 72%, #a78d5610, transparent 25%),
+    linear-gradient(
+      126deg,
+      transparent 49.7%,
+      #9f865a0c 50%,
+      #fff8e918 50.3%,
+      transparent 50.7%
+    );
+  background-size: 100% 100%;
+}
+.physical-reader .dossier-page[data-paper-wear="1"],
+.physical-reader .dossier-page[data-paper-wear="4"] {
+  background-image:
+    radial-gradient(ellipse at 98% 90%, #9d754015, transparent 18%),
+    linear-gradient(
+      28deg,
+      transparent 70%,
+      #a3895c12 70.2%,
+      #fff8e922 70.5%,
+      transparent 70.9%
+    );
+}
+.physical-reader .dossier-page[data-paper-wear="2"] {
+  background-image:
+    radial-gradient(ellipse at 4% 5%, #98784a17, transparent 22%),
+    linear-gradient(
+      163deg,
+      transparent 24%,
+      #a3895c0d 24.2%,
+      #fff8e928 24.5%,
+      transparent 24.8%
+    );
+}
+.physical-reader .dossier-page[data-paper-wear="3"] {
+  background-image: radial-gradient(
+    ellipse at 96% 28%,
+    transparent 3%,
+    #9676440d 3.4%,
+    transparent 4%,
+    transparent 12%,
+    #9676440a 12.6%,
+    transparent 13.4%
+  );
+}
+.physical-reader .dossier-page[data-paper-wear="5"] {
+  background-image:
+    radial-gradient(ellipse at 0% 95%, #8c6b3f15, transparent 24%),
+    linear-gradient(90deg, transparent 94%, #9d835710 94.2%, transparent 94.7%);
+}
+@media (max-width: 520px) {
+  .chapter-plate {
+    margin: 18px -3px 22px;
+  }
+  .chapter-plate svg {
+    display: none;
+  }
+  .plate-mobile {
+    display: block;
+    padding: 18px 17px;
+    border-block: 1px solid #9a876977;
+    background: #e8dfc92a;
+  }
+  .plate-mobile-title {
+    font:
+      italic 20px/1.3 Georgia,
+      serif !important;
+    margin: 0 0 20px !important;
+  }
+  .plate-mobile ol {
+    list-style: none;
+    padding: 0 0 0 14px !important;
+    margin: 0 !important;
+    border-left: 1px solid #98785e;
+  }
+  .plate-mobile li {
+    position: relative;
+    padding: 0 0 21px 14px !important;
+    margin: 0 !important;
+  }
+  .plate-mobile li:last-child {
+    padding-bottom: 0 !important;
+  }
+  .plate-mobile li::before {
+    content: "";
+    position: absolute;
+    left: -18px;
+    top: 3px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #937052;
+    border: 1px solid #ede2ca;
+  }
+  .plate-mobile li span {
+    display: block;
+    font:
+      10px/1.4 Consolas,
+      "Courier New",
+      monospace;
+    color: #79553e;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+  }
+  .plate-mobile li strong {
+    font:
+      16px/1.45 Georgia,
+      serif;
+    color: #403728;
+    overflow-wrap: anywhere;
+    display: block;
+  }
+  .chapter-plate figcaption {
+    font-size: 10px;
+  }
+}

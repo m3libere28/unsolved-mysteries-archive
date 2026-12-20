@@ -11,7 +11,8 @@
         "title": "FBI missing-person appeal remains published",
         "text": "The FBI continues to publish a missing-person appeal and a reward of up to $100,000. The undated live listing was checked on this date; it does not resolve her whereabouts.",
         "url": "https://www.fbi.gov/wanted/kidnap/amy-lynn-bradley",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -33,7 +34,8 @@
         "title": "Live FBI missing-child appeal",
         "text": "The FBI still publishes a missing-person appeal for Anthonette Cayedito, with a reward of up to $25,000. This is a check of the live undated listing, not a new investigative announcement.",
         "url": "https://www.fbi.gov/wanted/kidnap/anthonette-christine-cayedito",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -183,7 +185,8 @@
         "title": "FBI history records guilty pleas and life sentences",
         "text": "The FBI’s live historical case page records Rudolph’s capture in 2003, guilty pleas to four bombings, and multiple life sentences without parole. Checked on this date; it is not a new court ruling.",
         "url": "https://www.fbi.gov/history/cases-and-criminals/eric-rudolph",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -433,7 +436,8 @@
         "title": "FBI missing-person appeal checked",
         "text": "The FBIâ€™s live missing-person listing continues to seek information about Kristen Modafferi. The listing says she has not been heard from since June 23, 1997. This checks an undated public appeal rather than announcing a new lead.",
         "url": "https://www.fbi.gov/wanted/kidnap/kristen-modafferi/view/",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -543,7 +547,8 @@
         "title": "Sheriffâ€™s missing-person appeal checked",
         "text": "Whatcom County Sheriffâ€™s Office still publishes a missing-person appeal for Leah Roberts and asks for information. The undated page recounts discovery of her abandoned vehicle in March 2000; it does not announce a new confirmed lead.",
         "url": "https://www.whatcomcounty.us/292/Missing-Leah-Roberts",
-        "source": "Whatcom County Sheriffâ€™s Office"
+        "source": "Whatcom County Sheriffâ€™s Office",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -675,6 +680,254 @@
     ]
   },
   {
+    "id": "adam-hecht",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "Adam Arthur Hecht remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Secondary missing-person listing checked",
+        "text": "Adam Arthur Hecht remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+        "url": "https://charleyproject.org/case/adam-arthur-hecht",
+        "source": "The Charley Project — Adam Arthur Hecht",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Charley Project — Adam Arthur Hecht",
+        "url": "https://charleyproject.org/case/adam-arthur-hecht"
+      }
+    ],
+    "reviewLimit": "Agency confirmation of current procedural status remains required; publication of an older listing alone is not proof of active investigation."
+  },
+  {
+    "id": "gordon-page-jr",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "Gordon Thomas Page Jr. remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Secondary missing-person listing checked",
+        "text": "Gordon Thomas Page Jr. remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+        "url": "https://charleyproject.org/case/gordon-thomas-page-jr",
+        "source": "The Charley Project — Gordon Thomas Page Jr.",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Charley Project — Gordon Thomas Page Jr.",
+        "url": "https://charleyproject.org/case/gordon-thomas-page-jr"
+      }
+    ],
+    "reviewLimit": "Agency confirmation of current procedural status remains required; publication of an older listing alone is not proof of active investigation."
+  },
+  {
+    "id": "cindy-song",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "Hyun Jong Song remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Secondary missing-person listing checked",
+        "text": "Hyun Jong Song remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+        "url": "https://charleyproject.org/case/hyun-jong-song",
+        "source": "The Charley Project — Hyun Jong Song",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Charley Project — Hyun Jong Song",
+        "url": "https://charleyproject.org/case/hyun-jong-song"
+      }
+    ],
+    "reviewLimit": "Agency confirmation of current procedural status remains required; publication of an older listing alone is not proof of active investigation."
+  },
+  {
+    "id": "dale-kerstetter",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "Dale Kerstetter remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Secondary missing-person listing checked",
+        "text": "Dale Kerstetter remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+        "url": "https://charleyproject.org/case/dale-kerstetter",
+        "source": "The Charley Project — Dale Kerstetter",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Charley Project — Dale Kerstetter",
+        "url": "https://charleyproject.org/case/dale-kerstetter"
+      }
+    ],
+    "reviewLimit": "Agency confirmation of current procedural status remains required; publication of an older listing alone is not proof of active investigation."
+  },
+  {
+    "id": "patricia-meehan",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "Patricia Bernadette Meehan remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Secondary missing-person listing checked",
+        "text": "Patricia Bernadette Meehan remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+        "url": "https://charleyproject.org/case/patricia-bernadette-meehan",
+        "source": "The Charley Project — Patricia Bernadette Meehan",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Charley Project — Patricia Bernadette Meehan",
+        "url": "https://charleyproject.org/case/patricia-bernadette-meehan"
+      }
+    ],
+    "reviewLimit": "Agency confirmation of current procedural status remains required; publication of an older listing alone is not proof of active investigation."
+  },
+  {
+    "id": "cynthia-anderson",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "Cynthia Jane Anderson remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Secondary missing-person listing checked",
+        "text": "Cynthia Jane Anderson remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+        "url": "https://charleyproject.org/case/cynthia-jane-anderson",
+        "source": "The Charley Project — Cynthia Jane Anderson",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Charley Project — Cynthia Jane Anderson",
+        "url": "https://charleyproject.org/case/cynthia-jane-anderson"
+      }
+    ],
+    "reviewLimit": "Agency confirmation of current procedural status remains required; publication of an older listing alone is not proof of active investigation."
+  },
+  {
+    "id": "jeremy-bright",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "Jeremy Doland Bright remains listed as missing (non-family abduction classification) in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Secondary missing-person listing checked",
+        "text": "Jeremy Doland Bright remains listed as missing (non-family abduction classification) in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+        "url": "https://charleyproject.org/case/jeremy-doland-bright",
+        "source": "The Charley Project — Jeremy Doland Bright",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Charley Project — Jeremy Doland Bright",
+        "url": "https://charleyproject.org/case/jeremy-doland-bright"
+      }
+    ],
+    "reviewLimit": "Agency confirmation of current procedural status remains required; publication of an older listing alone is not proof of active investigation."
+  },
+  {
+    "id": "tara-breckenridge",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "Tara Suzette Breckenridge remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Secondary missing-person listing checked",
+        "text": "Tara Suzette Breckenridge remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+        "url": "https://charleyproject.org/case/tara-suzette-breckenridge",
+        "source": "The Charley Project — Tara Suzette Breckenridge",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Charley Project — Tara Suzette Breckenridge",
+        "url": "https://charleyproject.org/case/tara-suzette-breckenridge"
+      }
+    ],
+    "reviewLimit": "Agency confirmation of current procedural status remains required; publication of an older listing alone is not proof of active investigation."
+  },
+  {
+    "id": "elizabeth-campbell",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "Elizabeth Ann Campbell remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "Secondary missing-person listing checked",
+        "text": "Elizabeth Ann Campbell remains listed as endangered missing in the specialist missing-person database checked on December 20, 2026. This is a secondary-source listing check, not fresh police confirmation of investigative activity or a newly announced development. No recovery or conviction is established by this review.",
+        "url": "https://charleyproject.org/case/elizabeth-ann-campbell",
+        "source": "The Charley Project — Elizabeth Ann Campbell",
+        "isReviewSnapshot": true
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Charley Project — Elizabeth Ann Campbell",
+        "url": "https://charleyproject.org/case/elizabeth-ann-campbell"
+      }
+    ],
+    "reviewLimit": "Agency confirmation of current procedural status remains required; publication of an older listing alone is not proof of active investigation."
+  },
+  {
+    "id": "i-70-serial-killer",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2021",
+    "sourceAsOf": "2021",
+    "statusSummary": "The St. Charles Police Department’s 2021 annual report documents a renewed multiagency investigation. The reviewed dated record does not establish a conviction or independently confirm the present procedural status in 2026.",
+    "developments": [
+      {
+        "date": "2021",
+        "title": "Renewed investigation documented",
+        "text": "The department annual report records an initiative to re-investigate the I-70 killings. A dated initiative is not a resolution.",
+        "url": "https://stcharlescitymo.gov/DocumentCenter/View/10549/2021-Annual-Report",
+        "source": "St. Charles Police Department — 2021 annual report"
+      }
+    ],
+    "sources": [
+      {
+        "title": "St. Charles Police Department — 2021 annual report",
+        "url": "https://stcharlescitymo.gov/DocumentCenter/View/10549/2021-Annual-Report"
+      }
+    ]
+  },
+  {
     "id": "angela-hammond",
     "checked": "2026-12-20",
     "status": "Missing person listed",
@@ -684,7 +937,7 @@
     "developments": [
       {
         "date": "2021-05-05",
-        "title": "Later documented finding",
+        "title": "Dated missing-person notice published",
         "text": "A state-hosted NCMEC notice continues to identify Angela Hammond as missing. This is a dated public notice, not confirmation of a new development in 2026.",
         "url": "https://www.mshp.dps.missouri.gov/MSHPWeb/mpphotos/A1001001A21E05C05828H841121.pdf",
         "source": "Missouri State Highway Patrol / NCMEC notice"
@@ -707,7 +960,7 @@
     "developments": [
       {
         "date": "2019-02-21",
-        "title": "Later documented finding",
+        "title": "Maine supreme court affirms conviction",
         "text": "The Maine Supreme Judicial Court affirmed Philip Scott Fournier’s murder conviction and forty-five-year sentence.",
         "url": "https://www.courts.maine.gov/courts/sjc/lawcourt/2019/19me028.pdf",
         "source": "Maine Supreme Judicial Court — State v. Fournier, 2019 ME 28"
@@ -726,7 +979,7 @@
     "status": "Convicted; life sentence",
     "statusAsOf": "2010-02-05",
     "sourceAsOf": "2010-02-05",
-    "statusSummary": "A California appellate court affirmed the murder conviction. The previously imposed sentence was life without parole; this source establishes an appellate outcome, not a new prosecution.",
+    "statusSummary": "Jesse James Hollywood was sentenced to life without parole on February 5, 2010. Later appellate reporting records an affirmance of the murder conviction; this finding retains the sentencing date rather than assigning an unverified appeal date.",
     "developments": [
       {
         "date": "2010-02-05",
@@ -757,7 +1010,7 @@
     "developments": [
       {
         "date": "2013-07-19",
-        "title": "Later documented finding",
+        "title": "DNA links DeSalvo to Mary Sullivan",
         "text": "DNA connected Albert DeSalvo to Mary Sullivan’s killing. This finding does not establish that he committed every murder grouped under the Boston Strangler label.",
         "url": "https://www.ojp.gov/pdffiles1/nij/244151.pdf",
         "source": "National Institute of Justice — Solving Cold Cases with DNA"
@@ -780,7 +1033,7 @@
     "developments": [
       {
         "date": "2025-03-31",
-        "title": "Later documented finding",
+        "title": "Murder charge dismissed without prejudice",
         "text": "The murder charge against James Daniel Bishop was dismissed without prejudice; an arrest must not be presented as a conviction or final resolution. Local reporting documents the March 31 dismissal and the possibility of refiling.",
         "url": "https://zeta.creativecirclecdn.com/smb/files/20250408-160007-519-040925_Forum_12pg_final.pdf",
         "source": "San Miguel Basin Forum — April 9, 2025, page 5"
@@ -807,7 +1060,7 @@
     "developments": [
       {
         "date": "2020-10-30",
-        "title": "Later documented finding",
+        "title": "Prosecutors decline retrial after overturned conviction",
         "text": "Michael Skakel’s conviction was overturned in 2018 and prosecutors declined a retrial in 2020. A historical conviction label would misrepresent the legal position.",
         "url": "https://apnews.com/article/5327a9309dc7d8fcfabc6bd7a32fcf89",
         "source": "Associated Press — January 2, 2024 legal-history report"
@@ -830,7 +1083,7 @@
     "developments": [
       {
         "date": "2026-08-25",
-        "title": "Later documented finding",
+        "title": "Jury recommendation follows conviction",
         "text": "Jeffrey Crum was convicted in August 2026. The jury recommended death, but that recommendation is not a judicial sentence. Later local reporting says sentencing was moved to January 27, 2027; no imposed sentence is verified in this review.",
         "url": "https://www.wusf.org/courts-law/2026-08-25/jury-recommends-death-jeffrey-crum-jennifer-odom",
         "source": "WUSF — Jury recommends death penalty, August 25, 2026"
@@ -851,13 +1104,13 @@
     "id": "joyce-chiang",
     "checked": "2026-12-20",
     "status": "Police administrative closure",
-    "statusAsOf": "2026-12-20",
-    "sourceAsOf": "2026-12-20",
-    "statusSummary": "The reviewed District of Columbia FOIA decision concerns administrative closure of the homicide investigation in 2011. Administrative closure must be distinguished from a criminal conviction. Exact closure day not established; the status date is this review snapshot, not an asserted closure date.",
+    "statusAsOf": "2011",
+    "sourceAsOf": "2011",
+    "statusSummary": "The reviewed District of Columbia FOIA decision concerns administrative closure of the homicide investigation in 2011. Administrative closure must be distinguished from a criminal conviction. Only the year is established here; no exact closure day is asserted.",
     "developments": [
       {
         "date": "2011",
-        "title": "Later documented finding",
+        "title": "Administrative closure documented in 2011",
         "text": "A District of Columbia FOIA decision confirms that the request concerned administrative closure of the homicide investigation. Administrative closure must be distinguished from a criminal conviction.",
         "url": "https://dc.gov/sites/default/files/dc/sites/DC/publication/attachments/201155.pdf",
         "source": "District of Columbia — FOIA appeal 2011-55"
@@ -1057,7 +1310,8 @@
         "title": "What this review can confirm",
         "text": "A Wyoming DCI listing was located, but no newly dated agency resolution or current investigative disposition was independently established.",
         "url": "https://wyomingdci.wyo.gov/operations/cold-cases/amy-bechtel",
-        "source": "Wyoming DCI — Amy Bechtel case listing"
+        "source": "Wyoming DCI — Amy Bechtel case listing",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -1176,7 +1430,8 @@
         "title": "FBI wanted notice remains published",
         "text": "The FBI lists Fisher as wanted in connection with the 2001 Scottsdale killings. Removal from the Top Ten list did not itself resolve the case.",
         "url": "https://www.fbi.gov/wanted/murders/robert-william-fisher",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -1220,7 +1475,8 @@
         "title": "Active homicide information appeal",
         "text": "The FBI and Frederick Police seek information about Kirkpatrick’s March 1989 death. The live notice supports an active-investigation label.",
         "url": "https://www.fbi.gov/wanted/seeking-info/tracey-kirkpatrick",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -1407,7 +1663,8 @@
         "title": "FBI wanted notice remains published",
         "text": "The FBI continues to publish a wanted notice; the described charges are allegations and this entry does not imply a conviction.",
         "url": "https://www.fbi.gov/wanted/additional/timothy-thomas-coombs/view",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -1473,7 +1730,8 @@
         "title": "Official cold-case appeal",
         "text": "The live sheriff’s record identifies Probst’s death as a homicide and invites tips. It does not name a charged suspect or announce a resolution.",
         "url": "https://cookcountysheriffil.gov/case/856/",
-        "source": "Cook County Sheriff’s Office"
+        "source": "Cook County Sheriff’s Office",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [

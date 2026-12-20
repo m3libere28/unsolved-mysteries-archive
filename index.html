@@ -3,15 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <script>
+      try {
+        if (
+          location.pathname.endsWith("/") &&
+          !location.search &&
+          !location.hash &&
+          localStorage.getItem("archive-entry-seen") !== "true"
+        )
+          location.replace(new URL("intro.html", location.href).href);
+      } catch {}
+    </script>
     <meta name="theme-color" content="#101c22" />
     <title>Unsolved Mysteries — The Fan Case Archive</title>
-    <link rel="stylesheet" href="style.css?v=archive-08" />
-    <link rel="stylesheet" href="map.css?v=archive-08" />
-    <link rel="stylesheet" href="music.css?v=archive-08" />
-    <link rel="stylesheet" href="folder-3d.css?v=archive-08" />
-    <link rel="stylesheet" href="dossier.css?v=archive-08" />
-    <link rel="stylesheet" href="hero-motion.css?v=atmosphere-09" />
-    <link rel="stylesheet" href="reader.css?v=archive-08" />
+    <link rel="stylesheet" href="style.css?v=archive-09" />
+    <link rel="stylesheet" href="map.css?v=archive-09" />
+    <link rel="stylesheet" href="music.css?v=archive-09" />
+    <link rel="stylesheet" href="folder-3d.css?v=archive-09" />
+    <link rel="stylesheet" href="dossier.css?v=archive-09" />
+    <link rel="stylesheet" href="hero-motion.css?v=atmosphere-14" />
+    <link rel="stylesheet" href="reader.css?v=archive-09" />
+    <link rel="stylesheet" href="page-art.css?v=archive-09" />
   </head>
   <body>
     <header>
@@ -19,7 +31,8 @@
         ><span>UNSOLVED</span><span>MYSTERIES</span></a
       >
       <nav>
-        <a href="#archive">The archive</a><a href="#atlas">Field map</a
+        <a href="intro.html">Introduction</a> <a href="#archive">The archive</a
+        ><a href="#atlas">Field map</a
         ><button id="sound" aria-pressed="false" hidden>
           Sound unavailable
         </button>
@@ -42,6 +55,15 @@
             A familiar voice. An unanswered question.<br />Return to the cases
             that never left you.
           </p>
+          <form id="hero-search-form" class="hero-discovery">
+            <label class="sr-only" for="hero-search"
+              >Search the case archive</label
+            ><input
+              id="hero-search"
+              type="search"
+              placeholder="Search a name, place or case…"
+            /><button type="submit">Find a case ↗</button>
+          </form>
           <a class="primary" href="#archive"
             >Search the case files <span>↗</span></a
           >
@@ -94,6 +116,20 @@
             >Search titles, descriptions and known locations</span
           >
         </div>
+        <div class="discovery-bar">
+          <label
+            >Category<select id="category-quick">
+              <option>All cases</option>
+            </select></label
+          >
+          <div class="discovery-view" role="group" aria-label="Discovery view">
+            <button type="button" data-view="folders" aria-pressed="true">
+              ▤ Folders</button
+            ><button type="button" data-view="map" aria-pressed="false">
+              ⌖ Map
+            </button>
+          </div>
+        </div>
         <details id="filter-panel" class="filter-panel" open>
           <summary id="filter-summary">
             Refine cases · Category, status & sort
@@ -110,6 +146,9 @@
                   <option value="all">All review states</option>
                   <option value="reviewed">Source-reviewed files</option>
                   <option value="unreviewed">Awaiting review</option>
+                  <option value="unconfirmed">
+                    Reviewed · outcome unconfirmed
+                  </option>
                   <option value="developments">With developments</option>
                   <option value="solved">Solved / person located</option>
                   <option value="open">Open / fugitive sought</option>
@@ -139,6 +178,15 @@
             </div>
           </div>
         </details>
+        <section
+          id="new-developments"
+          class="new-developments"
+          aria-labelledby="developments-title"
+        >
+          <p class="eyebrow">DATED DEVELOPMENTS / BEYOND THE BROADCAST</p>
+          <h3 id="developments-title">The story has moved forward.</h3>
+          <div id="development-cards"></div>
+        </section>
         <div class="research-progress">
           <p class="eyebrow">BEYOND THE ORIGINAL BROADCAST</p>
           <p id="review-progress" role="status">
@@ -162,6 +210,43 @@
           <summary>Catalog coverage & source notes</summary>
           <p class="catalog-note" id="coverage-note">
             Loading source coverage…
+          </p>
+        </details>
+        <details id="broadcast-guide" class="broadcast-guide">
+          <summary>Looking for a story beyond the 411 gallery records?</summary>
+          <p>
+            Search a broader episode-guide index. These are historical subject
+            labels, including repeats and joint subjects; they are not
+            independently reviewed case files. Names and aliases still need
+            reconciliation.
+          </p>
+          <label for="broadcast-query">Find an episode-guide subject</label>
+          <input
+            id="broadcast-query"
+            type="search"
+            placeholder="Name, place or segment label"
+            autocomplete="off"
+          />
+          <p id="broadcast-count" role="status" aria-live="polite">
+            The supplemental index loads when opened.
+          </p>
+          <div id="broadcast-results"></div>
+          <div id="broadcast-pagination" class="pagination"></div>
+          <p class="broadcast-credit">
+            Episode metadata:
+            <a
+              href="https://en.wikipedia.org/wiki/List_of_Unsolved_Mysteries_episodes"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Wikipedia episode guide</a
+            >,
+            <a
+              href="https://creativecommons.org/licenses/by-sa/4.0/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >CC BY-SA 4.0</a
+            >. Secondary source; dated pre-2008 rows only. This does not
+            establish complete broadcast coverage.
           </p>
         </details>
         <div id="cards" class="cards"></div>
@@ -226,22 +311,21 @@
         files. Illustrations are not case evidence. Sources in every file.
       </p>
       <span
-        >EDITION 08 · PHYSICAL DOSSIERS<br />CODEX PREVIEW / 2026.12.20</span
+        >EDITION 09 · PHYSICAL DOSSIERS<br />CODEX PREVIEW / 2026.12.20</span
       >
     </footer>
     <dialog id="detail" aria-labelledby="case-title">
       <button id="close" aria-label="Close case">✕</button>
       <div id="detail-body"></div>
     </dialog>
-    <script src="folder-3d.js?v=archive-08"></script>
-    <script src="dossier.js?v=archive-08"></script>
-    <script src="app.js?v=archive-08"></script>
-    <script src="audio.js?v=archive-08"></script>
-    <script src="map.js?v=archive-08"></script>
-    <script src="hero-motion.js?v=atmosphere-09"></script>
+    <script src="folder-3d.js?v=archive-09"></script>
+    <script src="dossier.js?v=archive-09"></script>
+    <script src="app.js?v=archive-09"></script>
+    <script src="audio.js?v=archive-09"></script>
+    <script src="map.js?v=archive-09"></script>
+    <script src="hero-motion.js?v=atmosphere-14"></script>
+    <script src="hero-title.js?v=atmosphere-14"></script>
+    <script src="broadcast-index.js?v=archive-09"></script>
+    <script src="page-art.js?v=archive-09"></script>
   </body>
 </html>
-
-
-
-

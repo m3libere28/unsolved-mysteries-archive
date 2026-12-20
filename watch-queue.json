@@ -1,0 +1,2468 @@
+[
+  {
+    "id": "13-minutes",
+    "title": "13 Minutes",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "2-x-4-attack",
+    "title": "2 x 4 Attack",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "a-soldier-named-alexander",
+    "title": "A Soldier Named Alexander",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "aj-breaux",
+    "title": "A.J. Breaux",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "abducted-by-a-parent",
+    "title": "Abducted by a Parent",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "adam-emery",
+    "title": "Adam Emery",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "adam-hecht",
+    "title": "Adam Hecht",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "agatha-christie",
+    "title": "Agatha Christie",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "aileen-conway",
+    "title": "Aileen Conway",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "airliner-crash-at-gander",
+    "title": "Airliner Crash at Gander",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "alabama-postal-robbery",
+    "title": "Alabama Postal Robbery",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "alamo-treasure",
+    "title": "Alamo Treasure",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "alcatraz-escape",
+    "title": "Alcatraz Escape",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "alicia-showalter",
+    "title": "Alicia Showalter",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "alie-berrelez",
+    "title": "Alie Berrelez",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "allagash-abductees",
+    "title": "Allagash Abductees",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "amtrak-crash",
+    "title": "Amtrak Crash",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "amy-bechtel",
+    "title": "Amy Bechtel",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "amy-bradley",
+    "title": "Amy Bradley",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "andre-jones",
+    "title": "Andre Jones",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "angela-hammond",
+    "title": "Angela Hammond",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "anita-green",
+    "title": "Anita Green",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ann-sigmin",
+    "title": "Ann Sigmin",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "annie-laurie-hearin",
+    "title": "Annie Laurie Hearin",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "anthonette-cayedito",
+    "title": "Anthonette Cayedito",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "anthrax-murder",
+    "title": "Anthrax Murder",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "antonio-castro",
+    "title": "Antonio Castro",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "arizonas-lost-dutchman-mine",
+    "title": "Arizona\u2019s Lost Dutchman Mine",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "armored-car-heist",
+    "title": "Armored Car Heist",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "arnold-archambeau-ruby-bruguier",
+    "title": "Arnold Archambeau & Ruby Bruguier",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "arthur-lloyd",
+    "title": "Arthur Lloyd",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "arthur-lopez",
+    "title": "Arthur Lopez",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bee-sting-healing",
+    "title": "Bee Sting Healing",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "belgian-ufo",
+    "title": "Belgian UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ben-stahl-painting-thief",
+    "title": "Ben Stahl Painting Thief",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bentwaters-ufo",
+    "title": "Bentwaters UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "berkshires-ufo",
+    "title": "Berkshires UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bermuda-triangle",
+    "title": "Bermuda Triangle",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bigfoot",
+    "title": "Bigfoot",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bill-beatyaes-haunted-mansion",
+    "title": "Bill Beaty\u2019s Haunted Mansion",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "billy-the-kid",
+    "title": "Billy The Kid",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "black-dahlia-torso-slayer",
+    "title": "Black Dahlia & Torso Slayer",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "black-hope-curse",
+    "title": "Black Hope Curse",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "blair-adams",
+    "title": "Blair Adams",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bobbie-jo-oberholzer-annette-kay-schnee",
+    "title": "Bobbie Jo Oberholzer & Annette Kay Schnee",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bobby-fuller",
+    "title": "Bobby Fuller",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "body-in-bags",
+    "title": "Body in Bags",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "body-in-the-basement",
+    "title": "Body in the Basement",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "body-in-the-bay",
+    "title": "Body in the Bay",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bonnie-haim",
+    "title": "Bonnie Haim",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "boston-strangler",
+    "title": "Boston Strangler",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bowling-alley-murder",
+    "title": "Bowling Alley Murder",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "brandon-lee",
+    "title": "Brandon Lee",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "brian-foguth",
+    "title": "Brian Foguth",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "bugsy-siegel",
+    "title": "Bugsy Siegel",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "butch-cassidy",
+    "title": "Butch Cassidy",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "canadian-crop-circles",
+    "title": "Canadian Crop Circles",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "canadian-ufo",
+    "title": "Canadian UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "candy-belt-gloria-ross",
+    "title": "Candy Belt & Gloria Ross",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "capt-michael-omara-2",
+    "title": "Capt. Michael O\u2019Mara",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "carjacker-assault",
+    "title": "Carjacker Assault",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "carlos-berdeja",
+    "title": "Carlos Berdeja",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "cecilia-newball-rene-perez",
+    "title": "Cecilia Newball & Rene Perez",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "chad-langford",
+    "title": "Chad Langford",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "chad-maurer",
+    "title": "Chad Maurer",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "chaim-weiss",
+    "title": "Chaim Weiss",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "champ",
+    "title": "Champ",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "chance-wackerhagen",
+    "title": "Chance Wackerhagen",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "charles-horvath",
+    "title": "Charles Horvath",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "charles-southern",
+    "title": "Charles Southern",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "charlie-anderson",
+    "title": "Charlie Anderson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "charlotte-pollis",
+    "title": "Charlotte Pollis",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "chris-prudhomme",
+    "title": "Chris Prudhomme",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "christi-jo-nichols",
+    "title": "Christi Jo Nichols",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "chuck-morgan",
+    "title": "Chuck Morgan",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "cindy-james",
+    "title": "Cindy James",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "cindy-song",
+    "title": "Cindy Song",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "civil-war-ghosts",
+    "title": "Civil War Ghosts",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "claudia-kirschhoch",
+    "title": "Claudia Kirschhoch",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "colleen-wood",
+    "title": "Colleen Wood",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "cowboy-bandit",
+    "title": "Cowboy Bandit",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "crystal-spencer",
+    "title": "Crystal Spencer",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "curtis-pishon",
+    "title": "Curtis Pishon",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "cynthia-anderson",
+    "title": "Cynthia Anderson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "db-cooper",
+    "title": "D.B. Cooper",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dale-kerstetter",
+    "title": "Dale Kerstetter",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dale-williams",
+    "title": "Dale Williams",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "damien-corrente",
+    "title": "Damien Corrente",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "damon-devon-routier",
+    "title": "Damon & Devon Routier",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dan-casolaro",
+    "title": "Dan Casolaro",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "daniel-tondevold",
+    "title": "Daniel Tondevold",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dannion-brinkley",
+    "title": "Dannion Brinkley",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "danny-williams",
+    "title": "Danny Williams",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dave-bocks",
+    "title": "Dave Bocks",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "david-chase",
+    "title": "David Chase",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "david-cox",
+    "title": "David Cox",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "david-hurley",
+    "title": "David Hurley",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "david-merrifield",
+    "title": "David Merrifield",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "death-in-a-vegas-motel",
+    "title": "Death in a Vegas Motel",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "death-in-oslo",
+    "title": "Death in Oslo",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "death-row-fugitive",
+    "title": "Death Row Fugitive",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "debbie-wolfe",
+    "title": "Debbie Wolfe",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "devin-williams",
+    "title": "Devin Williams",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dexter-stefonek",
+    "title": "Dexter Stefonek",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "diana-robertson",
+    "title": "Diana Robertson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dick-hansen",
+    "title": "Dick Hansen",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dogs-who-sense-diseases",
+    "title": "Dogs Who Sense Diseases",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "don-decker",
+    "title": "Don Decker",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "don-henry-kevin-ives",
+    "title": "Don Henry & Kevin Ives",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "don-kemp",
+    "title": "Don Kemp",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "don-smith",
+    "title": "Don Smith",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "donald-eugene-webb",
+    "title": "Donald Eugene Webb",
+    "state": "metadata-verified-match",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "doris-smith",
+    "title": "Doris Smith",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dottie-caylor",
+    "title": "Dottie Caylor",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dutch-schultz-treasure",
+    "title": "Dutch Schultz Treasure",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "dwayne-mccorkendale",
+    "title": "Dwayne McCorkendale",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ed-baker",
+    "title": "Ed Baker",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "edgar-cayce",
+    "title": "Edgar Cayce",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "edward-harold-bell",
+    "title": "Edward Harold Bell",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "eliot-ness",
+    "title": "Eliot Ness",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "elizabeth-campbell",
+    "title": "Elizabeth Campbell",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "elizabeth-carmichael",
+    "title": "Elizabeth Carmichael",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "elvis-presley",
+    "title": "Elvis Presley",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "eric-rudolph",
+    "title": "Eric Rudolph",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "eric-tamiyasu",
+    "title": "Eric Tamiyasu",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "falcon-lake-ufo",
+    "title": "Falcon Lake UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ferdinand-marcos-gold-buddha-2",
+    "title": "Ferdinand Marcos\u2019 Gold Buddha",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "fertility-statues",
+    "title": "Fertility Statues",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "florida-haunted-house",
+    "title": "Florida Haunted House",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "fr-reynaldo-rivera",
+    "title": "Fr. Reynaldo Rivera",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "frank-montenegro",
+    "title": "Frank Montenegro",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "frank-olson",
+    "title": "Frank Olson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "gary-grant-jr",
+    "title": "Gary Grant Jr.",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "geoffrey-sullivan",
+    "title": "Geoffrey Sullivan",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "george-anderson",
+    "title": "George Anderson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "george-reeves",
+    "title": "George Reeves",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "georgia-rudolph",
+    "title": "Georgia Rudolph",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ghost-blimp",
+    "title": "Ghost Blimp",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ghost-of-grace-brown",
+    "title": "Ghost of Grace Brown",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ghosts-of-gettysburg",
+    "title": "Ghosts of Gettysburg",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "gloria-schulze",
+    "title": "Gloria Schulze",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "gordon-jackie-mcallister",
+    "title": "Gordon & Jackie McAllister",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "gordon-collins",
+    "title": "Gordon Collins",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "gordon-page-jr",
+    "title": "Gordon Page, Jr.",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "green-river-killings",
+    "title": "Green River Killings",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "greensboro-hit-and-run",
+    "title": "Greensboro Hit and Run",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "hazel-head",
+    "title": "Hazel Head",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "holly-krewson",
+    "title": "Holly Krewson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "house-of-terror",
+    "title": "House of Terror",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "hudson-valley-ufo",
+    "title": "Hudson Valley UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "huey-long",
+    "title": "Huey Long",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "hugh-harlin",
+    "title": "Hugh Harlin",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "human-time-bomb",
+    "title": "Human Time Bomb",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "i-70-serial-killer",
+    "title": "I-70 Serial Killer",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ice-woman",
+    "title": "Ice Woman",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "incredible-journeys",
+    "title": "Incredible Journeys",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ira-einhorn",
+    "title": "Ira Einhorn",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "irene-love",
+    "title": "Irene Love",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jack-brown",
+    "title": "Jack Brown",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jack-davis-jr",
+    "title": "Jack Davis",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jacqueline-castaneda",
+    "title": "Jacqueline Castaneda",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "james-kimball",
+    "title": "James Kimball",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "james-van-praagh",
+    "title": "James Van Praagh",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jamie-santos",
+    "title": "Jamie Santos",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jane-doe",
+    "title": "Jane Doe",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jay-cook-and-tanya-van-cuylenborg",
+    "title": "Jay Cook and Tanya Van Cuylenborg",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jay-given",
+    "title": "Jay Given",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jayson-artis",
+    "title": "Jayson Artis",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jean-ellroy",
+    "title": "Jean Ellroy",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jean-moore",
+    "title": "Jean Moore",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jeanne-tovrea",
+    "title": "Jeanne Tovrea",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jeffrey-digman",
+    "title": "Jeffrey Digman",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jennifer-lueth-diane-shawcroft",
+    "title": "Jennifer Lueth & Diane Shawcroft",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jennifer-odom",
+    "title": "Jennifer Odom",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jeremy-bright",
+    "title": "Jeremy Bright",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jesse-james-hollywood",
+    "title": "Jesse James Hollywood",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jessica-keen",
+    "title": "Jessica Keen",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jesslyn-rich",
+    "title": "Jesslyn Rich",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jesus-florentino-penalver",
+    "title": "Jesus Florentino Penalver",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jian-fang",
+    "title": "Jian Fang",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jill-and-julie-hansen",
+    "title": "Jill and Julie Hansen",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "joan-jefferies",
+    "title": "Joan Jefferies",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jodi-huisentruit",
+    "title": "Jodi Huisentruit",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jodie-bordeaux",
+    "title": "Jodie Bordeaux",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "joe-cole",
+    "title": "Joe Cole",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "joe-maloney",
+    "title": "Joe Maloney",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "john-and-linda-sohus",
+    "title": "John and Linda Sohus",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "john-anthony-quinn",
+    "title": "John Anthony Quinn",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "john-cheek",
+    "title": "John Cheek",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "john-lutter",
+    "title": "John Lutter",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "john-wilkes-booth",
+    "title": "John Wilkes Booth",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jonathan-francia",
+    "title": "Jonathan Francia",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "jonathan-kern",
+    "title": "Jonathan Kern",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "joseph-prushinowski",
+    "title": "Joseph Prushinowski",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "joyce-chiang",
+    "title": "Joyce Chiang",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "joyce-mclain",
+    "title": "Joyce McLain",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "judith-hyams",
+    "title": "Judith Hyams",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "judy-smith",
+    "title": "Judy Smith",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "justin-burgwinkel",
+    "title": "Justin Burgwinkel",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kaitlyn-arquette",
+    "title": "Kaitlyn Arquette",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "katherine-hobbs",
+    "title": "Katherine Hobbs",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "katherine-korzilius",
+    "title": "Katherine Korzilius",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kathy-danny-freeman",
+    "title": "Kathy & Danny Freeman",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kathy-page",
+    "title": "Kathy Page",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kecksburg-ufo",
+    "title": "Kecksburg UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "keith-reinhard",
+    "title": "Keith Reinhard",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "keith-warren",
+    "title": "Keith Warren",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ken-palmer",
+    "title": "Ken Palmer",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kennel-arson",
+    "title": "Kennel Arson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kenneth-engie",
+    "title": "Kenneth Engie",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kevin-poulsen",
+    "title": "Kevin Poulsen",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kevin-wheel",
+    "title": "Kevin Wheel",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kimberly-pandelios",
+    "title": "Kimberly Pandelios",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kristen-modafferi",
+    "title": "Kristen Modafferi",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kristi-krebs",
+    "title": "Kristi Krebs",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kristin-smart",
+    "title": "Kristin Smart",
+    "state": "metadata-verified-match",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "kurt-cobain",
+    "title": "Kurt Cobain",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kurt-mcfall",
+    "title": "Kurt McFall",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "kurt-sova",
+    "title": "Kurt Sova",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lady-in-the-lake",
+    "title": "Lady in the Lake",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lance-bedgood",
+    "title": "Lance Bedgood",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "larry-costine",
+    "title": "Larry Costine",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "laurence-harding-jr",
+    "title": "Laurence Harding Jr.",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lauria-bible-ashley-freeman",
+    "title": "Lauria Bible & Ashley Freeman",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "leah-roberts",
+    "title": "Leah Roberts",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lee-young",
+    "title": "Lee Young",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lee-dub-wackerhagen-jr-2",
+    "title": "Lee \u2018Dub\u2019 Wackerhagen Jr",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lenny-dirickson",
+    "title": "Lenny Dirickson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "leon-trabucos-gold",
+    "title": "Leon Trabuco\u2019s Gold",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "leroy-drieth",
+    "title": "Leroy Drieth",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lester-garnier",
+    "title": "Lester Garnier",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "life-on-mars",
+    "title": "Life on Mars",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "linda-sherman",
+    "title": "Linda Sherman",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lionel-luviano",
+    "title": "Lionel Luviano",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lisa-bishop",
+    "title": "Lisa Bishop",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lisa-kimmel",
+    "title": "Lisa Kimmel",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lisa-ziegert",
+    "title": "Lisa Ziegert",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "little-miss-aeoepae%c2%9d",
+    "title": "Little Miss \u201cP\u201d",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lizzie-borden",
+    "title": "Lizzie Borden",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lost-hawaiian-fishermen",
+    "title": "Lost Hawaiian Fishermen",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "lynn-amos",
+    "title": "Lynn Amos",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mahfuz-huq",
+    "title": "Mahfuz Huq",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "margo-freshwater",
+    "title": "Margo Freshwater",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "maria-rosa-hernandez",
+    "title": "Maria Rosa Hernandez",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "marilu-geri",
+    "title": "Marilu Geri",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "marilyn-aeoeniquiae%c2%9d-mccown",
+    "title": "Marilyn \u201cNiqui\u201d McCown",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mario-amado",
+    "title": "Mario Amado",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mark-groezinger",
+    "title": "Mark Groezinger",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "marlene-santana",
+    "title": "Marlene Santana",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "martha-moxley",
+    "title": "Martha Moxley",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "martin-luther-king",
+    "title": "Martin Luther King",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mary-ann-perez",
+    "title": "Mary Ann Perez",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mary-lou-mary-mcginnis-morris",
+    "title": "Mary Lou & Mary Mcginnis Morris",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "matt-flores",
+    "title": "Matt Flores",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "matthew-chase",
+    "title": "Matthew Chase",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "megan-curl",
+    "title": "Megan Curl",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mexico-ufo",
+    "title": "Mexico UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mia-zapata",
+    "title": "Mia Zapata",
+    "state": "metadata-verified-match",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "michael-carmichael-billy-ray-hargrove-2",
+    "title": "Michael Carmichael & Billy Ray Hargrove",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "michael-francke",
+    "title": "Michael Francke",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "michael-hughes",
+    "title": "Michael Hughes",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "michael-hunter",
+    "title": "Michael Hunter",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "michael-johnston-rochelle-robinson",
+    "title": "Michael Johnston & Rochelle Robinson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "michael-rosenblum",
+    "title": "Michael Rosenblum",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mickey-trudy-thompson",
+    "title": "Mickey & Trudy Thompson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mike-emert",
+    "title": "Mike Emert",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "million-dollar-brinks-heist",
+    "title": "Million Dollar Brinks Heist",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "missing-fishermen",
+    "title": "Missing Fishermen",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "missing-in-laws",
+    "title": "Missing In-Laws",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "missing-witness",
+    "title": "Missing Witness",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "molly-bish",
+    "title": "Molly Bish",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "monica-libao",
+    "title": "Monica Libao",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "monika-rizzo",
+    "title": "Monika Rizzo",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "morgan-nick",
+    "title": "Morgan Nick",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mothers-psychic-instinct",
+    "title": "Mother\u2019s Psychic Instinct",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "murder-center-stage",
+    "title": "Murder, Center Stage",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "my-paranormal-partner",
+    "title": "My Paranormal Partner",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mysterious-cancer-cluster",
+    "title": "Mysterious Cancer Cluster",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mysterious-mutilations",
+    "title": "Mysterious Mutilations",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mystery-at-mile-marker-45",
+    "title": "Mystery at Mile Marker 45",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "mystery-on-the-rooftop",
+    "title": "Mystery on the Rooftop",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "nancy-daddysman",
+    "title": "Nancy Daddysman",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "nancy-myer",
+    "title": "Nancy Myer",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "natasha-jennings",
+    "title": "Natasha Jennings",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "nazca-lines",
+    "title": "Nazca Lines",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "neighborly-ghost",
+    "title": "Neighborly Ghost",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "new-york-serial-rapist",
+    "title": "New York Serial Rapist",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "no-ride-home",
+    "title": "No Ride Home",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "noahs-ark-2",
+    "title": "Noah\u2019s Ark",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "norman-ladner",
+    "title": "Norman Ladner",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "nova-guthrie-craig-pritchert",
+    "title": "Nova Guthrie & Craig Pritchert",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ogo-pogo",
+    "title": "Ogo Pogo",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "oliver-munson",
+    "title": "Oliver Munson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "oneal-moore",
+    "title": "O\u2019Neal Moore",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "palo-alto-drive-by-shooting",
+    "title": "Palo Alto Drive by Shooting",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "pamela-page",
+    "title": "Pamela Page",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "paranormal-rangers",
+    "title": "Paranormal Rangers",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "park-bench-murders",
+    "title": "Park Bench Murders",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "pat-robertson-bomb-attempt",
+    "title": "Pat Robertson Bomb Attempt",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "patricia-meehan",
+    "title": "Patricia Meehan",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "patrick-sean-kelly",
+    "title": "Patrick Sean Kelly",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "patsy-wright",
+    "title": "Patsy Wright",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "patty-stallings",
+    "title": "Patty Stallings",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "paul-whipkey",
+    "title": "Paul Whipkey",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "pedro-uribe",
+    "title": "Pedro Uribe",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "permon-gilbert",
+    "title": "Permon Gilbert",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "philip-breen",
+    "title": "Philip Breen",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "philip-innes-fraser",
+    "title": "Philip Innes Fraser",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "philip-taylor-kramer",
+    "title": "Philip Taylor Kramer",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "phoenix-mystery-lights",
+    "title": "Phoenix Mystery Lights",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "pierre",
+    "title": "Pierre",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "plummers-treasure",
+    "title": "Plummer\u2019s Treasure",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "point-blank-shooting",
+    "title": "Point Blank Shooting",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "poison-pen-murder",
+    "title": "Poison Pen Murder",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "poverty-island-treasure",
+    "title": "Poverty Island Treasure",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "premonition-of-murder",
+    "title": "Premonition of Murder",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "prostitute-serial-killer",
+    "title": "Prostitute Serial Killer",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "rae-ann-mossor",
+    "title": "Rae Ann Mossor",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ralph-probst",
+    "title": "Ralph Probst",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "randall-utterback",
+    "title": "Randall Utterback",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "randy-mark-yager",
+    "title": "Randy Mark Yager",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ray-hickenbotham",
+    "title": "Ray Hickenbotham",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "rebecca-young",
+    "title": "Rebecca Young",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "resurrection-mary",
+    "title": "Resurrection Mary",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "rhonda-hinson",
+    "title": "Rhonda Hinson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "richard-bare",
+    "title": "Richard Bare",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "richard-bocklage",
+    "title": "Richard Bocklage",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "robert-borton",
+    "title": "Robert Borton",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "robert-dirscherl",
+    "title": "Robert Dirscherl",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "robert-fisher",
+    "title": "Robert Fisher",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "robert-hamrick",
+    "title": "Robert Hamrick",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "roberto-ramirez",
+    "title": "Roberto Ramirez",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "roberto-solis",
+    "title": "Roberto Solis",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "roger-dean",
+    "title": "Roger Dean",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "rogest-cain",
+    "title": "Rogest Cain",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "roswell",
+    "title": "Roswell",
+    "state": "metadata-verified-match",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "russell-evans",
+    "title": "Russell Evans",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "sabrina-aisenberg",
+    "title": "Sabrina Aisenberg",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "sacramento-serial-rapist",
+    "title": "Sacramento Serial Rapist",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "sagebrush-rebellion",
+    "title": "Sagebrush Rebellion",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "sal-guardado",
+    "title": "Sal Guardado",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "sally-mcnelly-shane-stewart",
+    "title": "Sally McNelly & Shane Stewart",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "salvatore-caruana",
+    "title": "Salvatore Caruana",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "scott-johnson",
+    "title": "Scott Johnson",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "scott-merz",
+    "title": "Scott Merz",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "selena-edon",
+    "title": "Selena Edon",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "sharon-kinne",
+    "title": "Sharon Kinne",
+    "state": "metadata-verified-match",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "shelly-malone",
+    "title": "Shelly Malone",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "shopping-mall-abduction",
+    "title": "Shopping Mall Abduction",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "shotgun-survivor",
+    "title": "Shotgun Survivor",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "shroud-of-turin",
+    "title": "Shroud of Turin",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "skeleton-canyon-treasure",
+    "title": "Skeleton Canyon Treasure",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "skeleton-in-a-box",
+    "title": "Skeleton in a Box",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "sleepwalking",
+    "title": "Sleepwalking",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "socorro-ufo",
+    "title": "Socorro UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "something-in-the-sky",
+    "title": "Something in the Sky",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "son-of-sam",
+    "title": "Son of Sam",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "sonny-liston",
+    "title": "Sonny Liston",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "speedboat-out-of-control",
+    "title": "Speedboat Out of Control",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "spontaneous-combustion",
+    "title": "Spontaneous Combustion",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "st-croix-voodoo-murders",
+    "title": "St. Croix Voodoo Murders",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "stanley-gryziec",
+    "title": "Stanley Gryziec",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "star-palumbo",
+    "title": "Star Palumbo",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "steve-sandlin",
+    "title": "Steve Sandlin",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "stockton-arsonist",
+    "title": "Stockton Arsonist",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "stolen-kids",
+    "title": "Stolen Kids",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "stryder-starfyre",
+    "title": "Stryder Starfyre",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "su-taraskiewicz",
+    "title": "Su Taraskiewicz",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "su-ya-kim",
+    "title": "Su-Ya Kim",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "submarine-reincarnation",
+    "title": "Submarine Reincarnation",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "susan-harrison",
+    "title": "Susan Harrison",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "susan-walsh",
+    "title": "Susan Walsh",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tami-lynn-leppert",
+    "title": "Tami Lynn Leppert",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tara-breckenridge",
+    "title": "Tara Breckenridge",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tatum-family-ghost",
+    "title": "Tatum Family Ghost",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ted-loseff",
+    "title": "Ted Loseff",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "terri-mcclure",
+    "title": "Terri McClure",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "texas-ufo",
+    "title": "Texas UFO",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "the-blob",
+    "title": "The Blob",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "the-ghost-in-apartment-14",
+    "title": "The Ghost in Apartment 14",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "the-mothman-revisited",
+    "title": "The Mothman Revisited",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "the-queen-mary",
+    "title": "The Queen Mary",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "the-roswell-ufo-incident",
+    "title": "The Roswell UFO Incident",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "the-severed-head",
+    "title": "The Severed Head",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "timothy-coombs",
+    "title": "Timothy Coombs",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tom-dixon",
+    "title": "Tom Dixon",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tom-kueter",
+    "title": "Tom Kueter",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tom-roche",
+    "title": "Tom Roche",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tommy-burkett",
+    "title": "Tommy Burkett",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tony-lombardi",
+    "title": "Tony Lombardi",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tracey-kirkpatrick",
+    "title": "Tracey Kirkpatrick",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tsunami-spirits",
+    "title": "Tsunami Spirits",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "tupac-shakur",
+    "title": "Tupac Shakur",
+    "state": "metadata-verified-match",
+    "checked": "2026-12-20"
+  },
+  {
+    "id": "ufo-abduction-missing-time",
+    "title": "UFO Abduction: Missing Time",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "ufo-disappearance",
+    "title": "UFO Disappearance",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "victor-gerena",
+    "title": "Victor Gerena",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "victorios-peak-treasure",
+    "title": "Victorio\u2019s Peak Treasure",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "vince-foster",
+    "title": "Vince Foster",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "wallace-thrasher",
+    "title": "Wallace Thrasher",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "walter-aeoecurlyae%c2%9d-green",
+    "title": "Walter \u201cCurly\u201d Green",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "washington-insider-murder",
+    "title": "Washington Insider Murder",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "what-happened-to-josh",
+    "title": "What Happened to Josh?",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "who-was-jack-the-ripper",
+    "title": "Who Was Jack the Ripper?",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "william-bishop",
+    "title": "William Bishop",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "william-fischer",
+    "title": "William Fischer",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "william-hendrick",
+    "title": "William Hendrick",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "william-junior-jordan",
+    "title": "William Junior Jordan",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "woody-kelly",
+    "title": "Woody Kelly",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "wytheville-ufo-sightings",
+    "title": "Wytheville UFO Sightings",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "yeti",
+    "title": "Yeti",
+    "state": "awaiting-match",
+    "checked": null
+  },
+  {
+    "id": "yves-emmanuel-laurent-hernas",
+    "title": "Yves Emmanuel & Laurent Hernas",
+    "state": "awaiting-match",
+    "checked": null
+  }
+]

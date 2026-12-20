@@ -1,0 +1,11 @@
+# Tree sway prototype — not integrated
+
+Built-in image generation edit used original hero-v2 as reference. Prompt: Remove ONLY the tall evergreen at the extreme upper-right, replace its silhouette with surrounding blue mist, preserve all other image content. Only generated crop1510,0..1672,330 was retained as hero-tree-cleanplate.webp; approved hero was not overwritten.
+
+New hero-trees.js/css prototype uses source-coordinate crop and original pixel luminance matte, maximum2.7px upper-row displacement, fixed base. Actual desktop1440/mobile390 runs created canvas and pause event hides it. Visual QA failed: generated sky patch has a visible seam and luminance matte removes too much branch texture. Prototype is gated OFF unless documentElement.dataset.treeSwayPrototype='true'. Do not ship enabled or claim convincing foliage motion. Existing approved fog/light remain unchanged. Proper cleanplate color matching and a high-quality foliage alpha matte are still needed.
+
+Captures tree-sway-1440-a/b.png and390-a/b.png record the failed prototype, not final approved visuals. No source portrait pixels were replaced outside this isolated background crop.
+
+Second feasibility iteration: generated hero-tree-cleanplate-matched.webp using smoothed per-row RGB correction from unobstructed source sky x1420..1450 (rows0..260), held below260. Replaced global luminance matte with positive original/cleanplate luminance difference, keeping dark branches opaque. Actual tree-matched-a.png and tree-matched-b.png inspection still shows a vertical patch boundary. This improves branch retention but fails seamless compositing; gate remains OFF. No claim of production-ready tree animation.
+
+User-requested visible experiment: widened source bounds to1410,0..1672,460, feathered left50px/bottom30px, retained fixed base and original-pixel branch matte. Twelve-second desktop/phone labelled recordings exported under artifacts/tree-experiment/*-experimental.mp4. The prototype was enabled only through browser injection for recording, not index or production defaults. Wider bounds reduce the obvious narrow seam, but visual quality remains unapproved; this is a preview experiment, not completed production animation.

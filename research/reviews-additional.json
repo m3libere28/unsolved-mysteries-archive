@@ -33,7 +33,8 @@
         "title": "FBI missing-person appeal checked",
         "text": "The FBIâ€™s live missing-person listing continues to seek information about Kristen Modafferi. The listing says she has not been heard from since June 23, 1997. This checks an undated public appeal rather than announcing a new lead.",
         "url": "https://www.fbi.gov/wanted/kidnap/kristen-modafferi/view/",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -143,7 +144,8 @@
         "title": "Sheriffâ€™s missing-person appeal checked",
         "text": "Whatcom County Sheriffâ€™s Office still publishes a missing-person appeal for Leah Roberts and asks for information. The undated page recounts discovery of her abandoned vehicle in March 2000; it does not announce a new confirmed lead.",
         "url": "https://www.whatcomcounty.us/292/Missing-Leah-Roberts",
-        "source": "Whatcom County Sheriffâ€™s Office"
+        "source": "Whatcom County Sheriffâ€™s Office",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [

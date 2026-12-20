@@ -15,6 +15,8 @@ let cases = [],
   caseImages = [],
   caseLocations = [],
   richDossiers = [],
+  watchLinks = [],
+  discoveryView = "folders",
   category = "All cases",
   page = 1,
   filtered = [];
@@ -54,6 +56,7 @@ async function init() {
         "rich-additional.json",
         "rich-editor.json",
         "rich-editor-next.json",
+        "rich-editor-depth.json",
       ].map((url) =>
         fetch(url, { cache: "no-cache" }).then((r) => {
           if (!r.ok) throw Error("Catalog unavailable");
@@ -63,6 +66,9 @@ async function init() {
     );
     [cases, featured, coverage, reviews, caseImages, caseLocations] = responses;
     richDossiers = responses.slice(6).flat();
+    watchLinks = await fetch("watch-links.json", { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : []))
+      .catch(() => []);
     cases = cases.map((c) => {
       const detail = featured.find((f) =>
         f.sources.some((s) => s.url === c.url),
@@ -71,6 +77,8 @@ async function init() {
         ...c,
         detail,
         dossier: richDossiers.find((dossier) => dossier.id === c.id),
+        watch: watchLinks.find((link) => link.id === c.id),
+        mapReference: caseLocations.find((l) => l.id === c.id),
         review: reviews.find((r) => r.id === c.id),
         location:
           caseLocations.find((l) => l.id === c.id)?.place ||
@@ -120,12 +128,23 @@ async function init() {
         $("#status-filter").append(option);
       });
     $("#coverage-note").textContent =
-      `${cases.length} case pages indexed from the official public gallery. This is coverage of that online catalog, not a verified list of every segment ever broadcast. ${richDossiers.length} files include in-depth on-site reading; ${featured.length} include expanded historical synopses. Other files provide source metadata and a direct link to the original case. Historical labels may not reflect current investigations.`;
+      `${cases.length} case pages indexed from the official public gallery. This is coverage of that online catalog, not a verified list of every segment ever broadcast. ${richDossiers.length} files include expanded on-site reading; ${featured.length} include expanded historical synopses. Other files provide source metadata and a direct link to the original case. Historical labels may not reflect current investigations.`;
     $("#catalog-total").textContent = cases.length;
     $("#review-total").textContent = reviews.length;
     $("#mapped-total").textContent = caseLocations.length;
     $("#review-progress").textContent =
-      `${reviews.length} of ${cases.length} files independently source-reviewed · ${cases.length - reviews.length} awaiting review. ${richDossiers.length} in-depth reading files. Status findings are dated; absence of an update never means a case is unresolved.`;
+      `${reviews.length} of ${cases.length} files independently source-reviewed · ${cases.length - reviews.length} awaiting review. ${richDossiers.length} expanded reading files. Status findings are dated; absence of an update never means a case is unresolved.`;
+    cases
+      .map((c) => c.category)
+      .filter((v, i, a) => a.indexOf(v) === i)
+      .sort()
+      .forEach((value) => {
+        const o = document.createElement("option");
+        o.value = value;
+        o.textContent = value;
+        $("#category-quick").append(o);
+      });
+    renderDevelopments();
     readDiscoveryState();
     render();
     window.archiveCases = cases;
@@ -144,6 +163,9 @@ async function init() {
   }
 }
 function render() {
+  $("#category-quick").value = category;
+  $("#hero-search").value = $("#search").value;
+  applyDiscoveryView();
   const q = $("#search")
       .value.trim()
       .toLowerCase()
@@ -241,7 +263,10 @@ function openCase(id, recordHistory = true, originRect = null) {
     url.searchParams.set("case", c.id);
     history.pushState(null, "", url);
   }
-  if (!dialog.open) { dossierTrigger = document.activeElement; dossierTriggerCaseId = c.id; }
+  if (!dialog.open) {
+    dossierTrigger = document.activeElement;
+    dossierTriggerCaseId = c.id;
+  }
   window.archiveDossierCleanup?.();
   $("#detail-body").innerHTML = window.archiveDossierMarkup(c, {
     esc,
@@ -249,6 +274,42 @@ function openCase(id, recordHistory = true, originRect = null) {
     caseImage,
     reviewTone,
   });
+  document.querySelector(".physical-reader").dataset.caseId = c.id;
+  if (c.watch) {
+    const watch = c.watch,
+      url = new URL(watch.videoUrl);
+    if (Number.isFinite(watch.timestampSeconds))
+      url.searchParams.set("t", String(watch.timestampSeconds));
+    const card = document.createElement("aside");
+    card.className = "watch-episode";
+    const heading = document.createElement("h4");
+    heading.textContent = "Watch the broadcast";
+    const episode = document.createElement("p");
+    episode.textContent = watch.episode + " · " + watch.channel;
+    const anchor = document.createElement("a");
+    anchor.href = url.href;
+    anchor.target = "_blank";
+    anchor.rel = "noopener noreferrer";
+    anchor.textContent = "Watch episode containing this case on YouTube ↗";
+    const note = document.createElement("p");
+    note.className = "watch-note";
+    note.textContent =
+      "Case match checked " +
+      watch.checked +
+      ". Full episode; no segment timestamp verified. Regional availability may vary. Historical broadcast findings may differ from the dated developments here.";
+    card.append(heading, episode, anchor, note);
+    const watchTab=anchor.cloneNode(false);watchTab.className='watch-here-tab';watchTab.setAttribute('aria-label','Watch the episode containing '+c.title+' on YouTube. '+watch.episode+'. Opens in a new tab.');watchTab.title=watch.episode+' · '+watch.channel;watchTab.innerHTML='<svg viewBox="0 0 24 18" aria-hidden="true"><rect x="0" y="1" width="24" height="16" rx="4" fill="#b44036"/><path d="M10 5.2 16 9 10 12.8Z" fill="#fff"/></svg><span>Watch here</span>';
+    document.querySelector('.opening-story .file-photo')?.append(watchTab);
+    document
+      .querySelector("#page-sources .page-inner")
+      ?.append(card.cloneNode(true));
+  } else {
+    const note = document.createElement("p");
+    note.className = "review-note";
+    note.textContent =
+      "A matching authorized YouTube upload has not yet been indexed for this file.";
+    document.querySelector("#page-sources .page-inner")?.append(note);
+  }
   window.bindArchiveDossier(c);
   $("#copy-case").onclick = async () => {
     const url = new URL(location.href);
@@ -271,6 +332,9 @@ function openCase(id, recordHistory = true, originRect = null) {
     openCase(related[Math.floor(Math.random() * related.length)].id);
   const wasOpen = dialog.open;
   if (!wasOpen) dialog.showModal();
+  window.dispatchEvent(
+    new CustomEvent("archive-caseopen", { detail: { case: c } }),
+  );
   dialog.scrollTop = 0;
   if (
     !wasOpen &&
@@ -303,8 +367,13 @@ function openCase(id, recordHistory = true, originRect = null) {
 $("#close").onclick = () => dialog.close();
 dialog.addEventListener("close", () => {
   window.archiveDossierCleanup?.();
-  const returnTarget = dossierTrigger?.isConnected ? dossierTrigger : [...document.querySelectorAll('.folder')].find(folder => folder.dataset.id === dossierTriggerCaseId);
-  if (returnTarget && typeof returnTarget.focus === 'function') requestAnimationFrame(() => returnTarget.focus({preventScroll:true}));
+  const returnTarget = dossierTrigger?.isConnected
+    ? dossierTrigger
+    : [...document.querySelectorAll(".folder")].find(
+        (folder) => folder.dataset.id === dossierTriggerCaseId,
+      );
+  if (returnTarget && typeof returnTarget.focus === "function")
+    requestAnimationFrame(() => returnTarget.focus({ preventScroll: true }));
   const url = new URL(location.href);
   if (url.searchParams.has("case")) {
     url.searchParams.delete("case");
@@ -326,6 +395,7 @@ dialog.addEventListener("click", (e) => {
 function readDiscoveryState() {
   const p = new URLSearchParams(location.search);
   $("#search").value = p.get("q") || "";
+  discoveryView = p.get("view") === "map" ? "map" : "folders";
   category = cases.some((c) => c.category === p.get("category"))
     ? p.get("category")
     : "All cases";
@@ -347,6 +417,7 @@ function writeDiscoveryState() {
   stateTimer = setTimeout(() => {
     const url = new URL(location.href);
     const values = {
+      view: discoveryView === "map" ? "map" : "",
       q: $("#search").value.trim(),
       category: category === "All cases" ? "" : category,
       status:
@@ -364,13 +435,23 @@ function writeDiscoveryState() {
     if (url.href !== location.href) history.replaceState(null, "", url);
   }, 180);
 }
-function discoverySignature(){return JSON.stringify([category,page,$('#search').value,$('#status-filter').value,$('#sort-filter').value,$('#review-filter').value]);}
+function discoverySignature() {
+  return JSON.stringify([
+    discoveryView,
+    category,
+    page,
+    $("#search").value,
+    $("#status-filter").value,
+    $("#sort-filter").value,
+    $("#review-filter").value,
+  ]);
+}
 window.addEventListener("popstate", () => {
   clearTimeout(stateTimer);
   if (!cases.length) return;
-  const previousDiscovery=discoverySignature();
+  const previousDiscovery = discoverySignature();
   readDiscoveryState();
-  if(discoverySignature()!==previousDiscovery)render();
+  if (discoverySignature() !== previousDiscovery) render();
   const id = new URLSearchParams(location.search).get("case");
   if (id) openCase(id, false);
   else if (dialog.open) dialog.close();
@@ -467,9 +548,20 @@ function reviewTone(r) {
     return "explained";
   if (r?.status === "Victim identified") return "identified";
   if (r?.status === "Exonerated") return "solved";
-  if (["Conviction upheld", "Convicted; life sentence"].includes(r?.status)) return "solved";
-  if (/sentencing pending|charge dismissed|conviction vacated/i.test(r?.status || "")) return "pending";
-  if (["Partial forensic resolution", "Police administrative closure"].includes(r?.status)) return "explained";
+  if (["Conviction upheld", "Convicted; life sentence"].includes(r?.status))
+    return "solved";
+  if (
+    /sentencing pending|charge dismissed|conviction vacated/i.test(
+      r?.status || "",
+    )
+  )
+    return "pending";
+  if (
+    ["Partial forensic resolution", "Police administrative closure"].includes(
+      r?.status,
+    )
+  )
+    return "explained";
   return !r || r.status === "Not independently verified"
     ? "unreviewed"
     : /solved|located/i.test(r.status)
@@ -482,12 +574,16 @@ function matchesReview(c, f) {
   if (f === "all") return true;
   if (f === "reviewed") return !!c.review;
   if (f === "unreviewed") return !c.review;
-  if (f === "developments") return !!c.review?.developments?.length;
+  if (f === "unconfirmed")
+    return c.review?.status === "Not independently verified";
+  if (f === "developments")
+    return !!c.review?.developments?.some((d) => !d.isReviewSnapshot);
   return reviewTone(c.review) === f;
 }
 function latestUpdate(c) {
   return (
     (c.review?.developments || [])
+      .filter((d) => !d.isReviewSnapshot)
       .map((d) => d.date)
       .sort()
       .at(-1) || ""
@@ -515,7 +611,8 @@ function caseImage(c) {
       " · " +
       image.credit +
       " · " +
-      image.rights + (image.captionNote ? " · " + image.captionNote : ""),
+      image.rights +
+      (image.captionNote ? " · " + image.captionNote : ""),
     sourceUrl: image.sourceUrl,
     licenseUrl: image.licenseUrl,
     kind: image.kind || "Authentic archival image",
@@ -555,3 +652,75 @@ document.addEventListener(
 
 window.archiveReviewTone = reviewTone;
 init();
+
+function applyDiscoveryView() {
+  document.body.dataset.discoveryView = discoveryView;
+  $("#atlas").hidden = discoveryView !== "map";
+  $("#cards").hidden = discoveryView === "map";
+  $("#pagination").hidden = discoveryView === "map";
+  document
+    .querySelectorAll("[data-view]")
+    .forEach((b) =>
+      b.setAttribute("aria-pressed", String(b.dataset.view === discoveryView)),
+    );
+  window.dispatchEvent(
+    new CustomEvent("archive-viewchange", { detail: { view: discoveryView } }),
+  );
+}
+window.archiveSetView = (view) => {
+  discoveryView = view === "map" ? "map" : "folders";
+  applyDiscoveryView();
+  writeDiscoveryState();
+};
+document
+  .querySelectorAll("[data-view]")
+  .forEach((b) => (b.onclick = () => window.archiveSetView(b.dataset.view)));
+document
+  .querySelectorAll('a[href="#atlas"]')
+  .forEach((a) =>
+    a.addEventListener("click", () => window.archiveSetView("map")),
+  );
+$("#category-quick").onchange = () => {
+  category = $("#category-quick").value;
+  page = 1;
+  render();
+};
+$("#hero-search-form").onsubmit = (event) => {
+  event.preventDefault();
+  $("#search").value = $("#hero-search").value;
+  page = 1;
+  discoveryView = "folders";
+  render();
+  $("#archive").scrollIntoView({
+    behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "instant"
+      : "smooth",
+  });
+  $("#search").focus({ preventScroll: true });
+};
+function renderDevelopments() {
+  const curated = [
+    ["tupac-shakur", "2026-10-13"],
+    ["kristin-smart", "2026-01-14"],
+    ["sharon-kinne", "2025-01-30"],
+  ];
+  $("#development-cards").innerHTML = curated
+    .map(([id, date]) => {
+      const c = cases.find((c) => c.id === id),
+        d = c?.review?.developments?.find((d) => d.date === date);
+      if (!d) return "";
+      return `<button type="button" data-development="${esc(id)}"><time>${esc(date)}</time><strong>${esc(c.title)}</strong><span>${esc(d.title)}</span><small>${esc(d.source)} · Read finding ↗</small></button>`;
+    })
+    .join("");
+  $("#new-developments").hidden = !$("#development-cards").children.length;
+  document
+    .querySelectorAll("[data-development]")
+    .forEach((b) => (b.onclick = () => openCase(b.dataset.development)));
+}
+
+document
+  .querySelector(".discovery-bar")
+  .insertBefore(
+    document.querySelector("#review-filter").closest("label"),
+    document.querySelector(".discovery-view"),
+  );

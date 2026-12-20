@@ -69,10 +69,13 @@
       "aria-label",
       playing ? "Mute site soundtrack" : "Enable site soundtrack",
     );
-    const readerSound = document.querySelector('#reader-sound');
+    const readerSound = document.querySelector("#reader-sound");
     if (readerSound) {
-      readerSound.textContent = playing ? 'Mute sound' : 'Enable sound';
-      readerSound.setAttribute('aria-label', playing ? 'Mute site soundtrack' : 'Enable site soundtrack');
+      readerSound.textContent = playing ? "Mute sound" : "Enable sound";
+      readerSound.setAttribute(
+        "aria-label",
+        playing ? "Mute site soundtrack" : "Enable site soundtrack",
+      );
     }
   };
   const setMute = (value) => {
@@ -117,22 +120,47 @@
   volume.oninput = () => {
     audio.volume = Number(volume.value);
     save("archive-sound-volume", audio.volume);
-    const readerVolume = document.querySelector('#reader-volume');
-    if(readerVolume)readerVolume.value=volume.value;
+    const readerVolume = document.querySelector("#reader-volume");
+    if (readerVolume) readerVolume.value = volume.value;
   };
   // Keep the soundtrack controllable while a native modal makes the header inert.
   const mountReaderControls = () => {
-    const footer = document.querySelector('.reader-footer');
-    if(!footer || footer.querySelector('.reader-audio-controls'))return;
-    const group=document.createElement('div');group.className='reader-audio-controls';
-    group.setAttribute('aria-label','Soundtrack controls');
-    const toggle=document.createElement('button');toggle.type='button';toggle.id='reader-sound';toggle.onclick=()=>button.click();
-    const halt=document.createElement('button');halt.type='button';halt.textContent='Stop sound';halt.onclick=()=>stop.click();
-    const readerLabel=document.createElement('label');readerLabel.textContent='Volume ';
-    const slider=document.createElement('input');slider.id='reader-volume';slider.type='range';slider.min='0';slider.max='1';slider.step='.01';slider.value=String(audio.volume);slider.setAttribute('aria-label','Soundtrack volume');
-    slider.oninput=()=>{volume.value=slider.value;volume.oninput()};readerLabel.append(slider);group.append(toggle,halt,readerLabel);footer.append(group);reflect();
+    const footer = document.querySelector(".reader-footer");
+    if (!footer || footer.querySelector(".reader-audio-controls")) return;
+    const group = document.createElement("div");
+    group.className = "reader-audio-controls";
+    group.setAttribute("aria-label", "Soundtrack controls");
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.id = "reader-sound";
+    toggle.onclick = () => button.click();
+    const halt = document.createElement("button");
+    halt.type = "button";
+    halt.textContent = "Stop sound";
+    halt.onclick = () => stop.click();
+    const readerLabel = document.createElement("label");
+    readerLabel.textContent = "Volume ";
+    const slider = document.createElement("input");
+    slider.id = "reader-volume";
+    slider.type = "range";
+    slider.min = "0";
+    slider.max = "1";
+    slider.step = ".01";
+    slider.value = String(audio.volume);
+    slider.setAttribute("aria-label", "Soundtrack volume");
+    slider.oninput = () => {
+      volume.value = slider.value;
+      volume.oninput();
+    };
+    readerLabel.append(slider);
+    group.append(toggle, halt, readerLabel);
+    footer.append(group);
+    reflect();
   };
-  new MutationObserver(mountReaderControls).observe(document.querySelector('#detail-body'),{childList:true});
+  new MutationObserver(mountReaderControls).observe(
+    document.querySelector("#detail-body"),
+    { childList: true },
+  );
   mountReaderControls();
   document.addEventListener(
     "click",
@@ -140,8 +168,18 @@
       if (
         !muted &&
         awaitingGesture &&
-        event.target.closest('.primary[href="#archive"], .folder, .dossier-tabs button, #chapter-next, #chapter-previous')
+        event.target.closest(
+          '.primary[href="#archive"], .folder, .dossier-tabs button, #chapter-next, #chapter-previous',
+        )
       )
+        play();
+    },
+    { capture: true },
+  );
+  document.addEventListener(
+    "submit",
+    (event) => {
+      if (!muted && awaitingGesture && event.target.id === "hero-search-form")
         play();
     },
     { capture: true },

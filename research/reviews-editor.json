@@ -186,7 +186,8 @@
         "title": "What this review can confirm",
         "text": "A Wyoming DCI listing was located, but no newly dated agency resolution or current investigative disposition was independently established.",
         "url": "https://wyomingdci.wyo.gov/operations/cold-cases/amy-bechtel",
-        "source": "Wyoming DCI — Amy Bechtel case listing"
+        "source": "Wyoming DCI — Amy Bechtel case listing",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [

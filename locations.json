@@ -578,5 +578,15 @@
     "sourceUrl": "https://unsolved.com/gallery/jesse-james-hollywood/",
     "coordinateSource": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
     "locationNote": "Public municipality reference associated with case narrative; not an incident, home or search-site coordinate."
+  },
+  {
+    "id": "roswell",
+    "lat": 33.3942,
+    "lng": -104.5228,
+    "place": "Roswell, New Mexico",
+    "accuracy": "Approximate city reference; not the debris recovery site",
+    "sourceUrl": "https://unsolved.com/gallery/roswell/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Roswell,_New_Mexico",
+    "locationNote": "The series places the recovery near Roswell. This marker references the public municipality, not the ranch or an asserted crash location."
   }
 ]

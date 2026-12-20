@@ -331,7 +331,102 @@
 .map-status-key .unreviewed::before {
   color: #b0bec6;
 }
-.geo-pin.identified span {background:#487d83;border-color:#c3e2e2}
-.map-status-key .identified::before {color:#81bdc4}
-.geo-pin.explained span {background:#526d90;border-color:#d0def2}
-.map-status-key .explained::before {color:#9cb7dc}
+.geo-pin.identified span {
+  background: #487d83;
+  border-color: #c3e2e2;
+}
+.map-status-key .identified::before {
+  color: #81bdc4;
+}
+.geo-pin.explained span {
+  background: #526d90;
+  border-color: #d0def2;
+}
+.map-status-key .explained::before {
+  color: #9cb7dc;
+}
+.geo-map-stage {
+  position: relative;
+  width: 100%;
+  isolation: isolate;
+}
+.geo-selection {
+  position: absolute;
+  z-index: 500;
+  top: 14px;
+  right: 14px;
+  bottom: 40px;
+  width: 320px;
+  max-width: calc(100% - 28px);
+  overflow: auto;
+  background: #101b24f7;
+  border: 1px solid #728390;
+  box-shadow: 0 12px 40px #0009;
+  padding: 14px;
+  color: #d9e3e8;
+  overscroll-behavior: contain;
+}
+.geo-selection[hidden] {
+  display: none;
+}
+.geo-selection-close {
+  display: block;
+  margin-left: auto;
+  min-height: 44px;
+  background: transparent;
+  color: #e3edf3;
+  border: 0;
+  cursor: pointer;
+  font: 11px monospace;
+}
+.geo-selection .geo-preview {
+  width: auto;
+}
+.geo-selection .geo-preview img {
+  max-height: 160px;
+  width: 100%;
+  object-fit: contain;
+  background: #08121b;
+}
+.geo-selection .geo-preview h3 {
+  color: #f3eee1;
+}
+.geo-selection .geo-preview p {
+  color: #c6d2da;
+}
+.geo-selection .geo-preview a {
+  color: #b8d2e3;
+}
+.geo-selection button:focus-visible {
+  outline: 2px solid #d6bd89;
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .geo-selection {
+    top: auto;
+    bottom: 39px;
+    left: 10px;
+    right: 10px;
+    width: auto;
+    max-width: none;
+    max-height: 55%;
+    padding: 10px 14px;
+    border-radius: 12px 12px 2px 2px;
+  }
+  .geo-selection .geo-preview img {
+    height: 110px;
+  }
+  .geo-selection .geo-preview h3 {
+    font-size: 23px;
+    margin-top: 8px;
+  }
+  .geo-selection-close {
+    position: sticky;
+    top: 0;
+    background: #101b24f5;
+    z-index: 2;
+  }
+}
+body[data-discovery-view="map"] .mobile-search-shortcut {
+  display: none;
+}

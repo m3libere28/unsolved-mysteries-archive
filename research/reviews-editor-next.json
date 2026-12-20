@@ -9,7 +9,7 @@
     "developments": [
       {
         "date": "2021-05-05",
-        "title": "Later documented finding",
+        "title": "Dated missing-person notice published",
         "text": "A state-hosted NCMEC notice continues to identify Angela Hammond as missing. This is a dated public notice, not confirmation of a new development in 2026.",
         "url": "https://www.mshp.dps.missouri.gov/MSHPWeb/mpphotos/A1001001A21E05C05828H841121.pdf",
         "source": "Missouri State Highway Patrol / NCMEC notice"
@@ -32,7 +32,7 @@
     "developments": [
       {
         "date": "2019-02-21",
-        "title": "Later documented finding",
+        "title": "Maine supreme court affirms conviction",
         "text": "The Maine Supreme Judicial Court affirmed Philip Scott Fournier’s murder conviction and forty-five-year sentence.",
         "url": "https://www.courts.maine.gov/courts/sjc/lawcourt/2019/19me028.pdf",
         "source": "Maine Supreme Judicial Court — State v. Fournier, 2019 ME 28"
@@ -51,7 +51,7 @@
     "status": "Convicted; life sentence",
     "statusAsOf": "2010-02-05",
     "sourceAsOf": "2010-02-05",
-    "statusSummary": "A California appellate court affirmed the murder conviction. The previously imposed sentence was life without parole; this source establishes an appellate outcome, not a new prosecution.",
+    "statusSummary": "Jesse James Hollywood was sentenced to life without parole on February 5, 2010. Later appellate reporting records an affirmance of the murder conviction; this finding retains the sentencing date rather than assigning an unverified appeal date.",
     "developments": [
       {
         "date": "2010-02-05",
@@ -82,7 +82,7 @@
     "developments": [
       {
         "date": "2013-07-19",
-        "title": "Later documented finding",
+        "title": "DNA links DeSalvo to Mary Sullivan",
         "text": "DNA connected Albert DeSalvo to Mary Sullivan’s killing. This finding does not establish that he committed every murder grouped under the Boston Strangler label.",
         "url": "https://www.ojp.gov/pdffiles1/nij/244151.pdf",
         "source": "National Institute of Justice — Solving Cold Cases with DNA"
@@ -105,7 +105,7 @@
     "developments": [
       {
         "date": "2025-03-31",
-        "title": "Later documented finding",
+        "title": "Murder charge dismissed without prejudice",
         "text": "The murder charge against James Daniel Bishop was dismissed without prejudice; an arrest must not be presented as a conviction or final resolution. Local reporting documents the March 31 dismissal and the possibility of refiling.",
         "url": "https://zeta.creativecirclecdn.com/smb/files/20250408-160007-519-040925_Forum_12pg_final.pdf",
         "source": "San Miguel Basin Forum — April 9, 2025, page 5"
@@ -132,7 +132,7 @@
     "developments": [
       {
         "date": "2020-10-30",
-        "title": "Later documented finding",
+        "title": "Prosecutors decline retrial after overturned conviction",
         "text": "Michael Skakel’s conviction was overturned in 2018 and prosecutors declined a retrial in 2020. A historical conviction label would misrepresent the legal position.",
         "url": "https://apnews.com/article/5327a9309dc7d8fcfabc6bd7a32fcf89",
         "source": "Associated Press — January 2, 2024 legal-history report"
@@ -155,7 +155,7 @@
     "developments": [
       {
         "date": "2026-08-25",
-        "title": "Later documented finding",
+        "title": "Jury recommendation follows conviction",
         "text": "Jeffrey Crum was convicted in August 2026. The jury recommended death, but that recommendation is not a judicial sentence. Later local reporting says sentencing was moved to January 27, 2027; no imposed sentence is verified in this review.",
         "url": "https://www.wusf.org/courts-law/2026-08-25/jury-recommends-death-jeffrey-crum-jennifer-odom",
         "source": "WUSF — Jury recommends death penalty, August 25, 2026"
@@ -176,13 +176,13 @@
     "id": "joyce-chiang",
     "checked": "2026-12-20",
     "status": "Police administrative closure",
-    "statusAsOf": "2026-12-20",
-    "sourceAsOf": "2026-12-20",
-    "statusSummary": "The reviewed District of Columbia FOIA decision concerns administrative closure of the homicide investigation in 2011. Administrative closure must be distinguished from a criminal conviction. Exact closure day not established; the status date is this review snapshot, not an asserted closure date.",
+    "statusAsOf": "2011",
+    "sourceAsOf": "2011",
+    "statusSummary": "The reviewed District of Columbia FOIA decision concerns administrative closure of the homicide investigation in 2011. Administrative closure must be distinguished from a criminal conviction. Only the year is established here; no exact closure day is asserted.",
     "developments": [
       {
         "date": "2011",
-        "title": "Later documented finding",
+        "title": "Administrative closure documented in 2011",
         "text": "A District of Columbia FOIA decision confirms that the request concerned administrative closure of the homicide investigation. Administrative closure must be distinguished from a criminal conviction.",
         "url": "https://dc.gov/sites/default/files/dc/sites/DC/publication/attachments/201155.pdf",
         "source": "District of Columbia — FOIA appeal 2011-55"

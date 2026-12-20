@@ -51,7 +51,7 @@
     "id": "adam-hecht",
     "title": "Adam Hecht",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
   },
@@ -146,7 +146,7 @@
   {
     "id": "amy-bradley",
     "title": "Amy Bradley",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -162,7 +162,7 @@
   {
     "id": "angela-hammond",
     "title": "Angela Hammond",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -194,7 +194,7 @@
   {
     "id": "anthonette-cayedito",
     "title": "Anthonette Cayedito",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -611,7 +611,7 @@
     "id": "cindy-song",
     "title": "Cindy Song",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -667,14 +667,14 @@
     "id": "cynthia-anderson",
     "title": "Cynthia Anderson",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
   },
   {
     "id": "db-cooper",
     "title": "D.B. Cooper",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false
@@ -683,7 +683,7 @@
     "id": "dale-kerstetter",
     "title": "Dale Kerstetter",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
   },
@@ -963,7 +963,7 @@
     "id": "elizabeth-campbell",
     "title": "Elizabeth Campbell",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -1147,7 +1147,7 @@
     "id": "gordon-page-jr",
     "title": "Gordon Page, Jr.",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -1227,7 +1227,7 @@
     "id": "i-70-serial-killer",
     "title": "I-70 Serial Killer",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -1395,7 +1395,7 @@
     "id": "jeremy-bright",
     "title": "Jeremy Bright",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
   },
@@ -1706,7 +1706,7 @@
   {
     "id": "kristen-modafferi",
     "title": "Kristen Modafferi",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": true
@@ -2298,7 +2298,7 @@
   {
     "id": "no-ride-home",
     "title": "No Ride Home",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -2395,7 +2395,7 @@
     "id": "patricia-meehan",
     "title": "Patricia Meehan",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": true,
     "mapped": true
   },
@@ -2634,7 +2634,7 @@
   {
     "id": "robert-fisher",
     "title": "Robert Fisher",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
@@ -2685,7 +2685,7 @@
     "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
-    "mapped": false
+    "mapped": true
   },
   {
     "id": "russell-evans",
@@ -2987,7 +2987,7 @@
     "id": "tara-breckenridge",
     "title": "Tara Breckenridge",
     "readingState": "awaiting-enrichment",
-    "reviewed": false,
+    "reviewed": true,
     "hasSourcedImage": false,
     "mapped": false
   },
@@ -3122,7 +3122,7 @@
   {
     "id": "tracey-kirkpatrick",
     "title": "Tracey Kirkpatrick",
-    "readingState": "awaiting-enrichment",
+    "readingState": "in-depth",
     "reviewed": true,
     "hasSourcedImage": true,
     "mapped": false

@@ -11,7 +11,8 @@
         "title": "FBI missing-person appeal remains published",
         "text": "The FBI continues to publish a missing-person appeal and a reward of up to $100,000. The undated live listing was checked on this date; it does not resolve her whereabouts.",
         "url": "https://www.fbi.gov/wanted/kidnap/amy-lynn-bradley",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -33,7 +34,8 @@
         "title": "Live FBI missing-child appeal",
         "text": "The FBI still publishes a missing-person appeal for Anthonette Cayedito, with a reward of up to $25,000. This is a check of the live undated listing, not a new investigative announcement.",
         "url": "https://www.fbi.gov/wanted/kidnap/anthonette-christine-cayedito",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
@@ -183,7 +185,8 @@
         "title": "FBI history records guilty pleas and life sentences",
         "text": "The FBI’s live historical case page records Rudolph’s capture in 2003, guilty pleas to four bombings, and multiple life sentences without parole. Checked on this date; it is not a new court ruling.",
         "url": "https://www.fbi.gov/history/cases-and-criminals/eric-rudolph",
-        "source": "FBI"
+        "source": "FBI",
+        "isReviewSnapshot": true
       }
     ],
     "sources": [
