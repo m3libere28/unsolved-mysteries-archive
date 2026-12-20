@@ -16,7 +16,7 @@
   mask.setAttribute("aria-hidden", "true");
   mask.style.position = "absolute";
   mask.innerHTML =
-    '<defs><clipPath id="crt-actual-glass" clipPathUnits="objectBoundingBox"><path d="M .025 .025 Q .5 -.025 .975 .025 C .992 .027 1 .045 1 .075 L 1 .94 C 1 .963 .99 .975 .975 .975 Q .5 1.025 .025 .975 C .01 .975 0 .963 0 .94 L 0 .075 C 0 .045 .008 .027 .025 .025 Z"/></clipPath></defs>';
+    '<defs><clipPath id="crt-actual-glass" clipPathUnits="objectBoundingBox"><path d="M .025 .06 Q .5 -.06 .975 .06 C .992 .063 1 .08 1 .11 L 1 .90 C 1 .927 .99 .94 .975 .94 Q .5 1.06 .025 .94 C .01 .94 0 .927 0 .90 L 0 .11 C 0 .08 .008 .063 .025 .06 Z"/></clipPath></defs>';
   document.body.append(mask);
   const plane = document.createElement("div");
   plane.className = "tv-episode-plane";

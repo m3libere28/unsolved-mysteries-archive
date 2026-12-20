@@ -1,11 +1,12 @@
 {
   "sourceBranch": "codex/folder-atlas",
-  "sourceCommit": "3f6b70a11d7f688ba358843326eef1a9a6164b31",
+  "sourceCommit": "10d41ac58f858722294586232202f64b6dbf1ad5",
   "galleryRecords": 411,
   "sourceReviewed": 102,
   "expandedDossiers": 105,
   "sourcedImages": 62,
   "originalContextIllustrations": 349,
   "imageCoverage": 411,
-  "scope": "Isolated Codex archive; root design preserved"
+  "scope": "Isolated Codex archive; root design preserved",
+  "tvGlassMask": "Bowed top/bottom contour applied to playing video"
 }
