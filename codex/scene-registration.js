@@ -50,6 +50,8 @@ window.registerArchiveScene = async function registerArchiveScene(
   let version = 0;
   let atmosphere;
   let lighting;
+  let tvBounce;
+  const tvBounceModule = import("./tv-bounce.js?v=1");
   const lightingModule = import("./room-lighting.js?v=1");
   const atmosphereModule = import("./room-atmosphere.js?v=1");
   const images = new Map();
@@ -127,6 +129,10 @@ window.registerArchiveScene = async function registerArchiveScene(
     if (current !== version) return;
     lighting ||= createRoomLighting(plate);
     lighting.update({ width: w, height: h, phone: phone.matches });
+    const { createTVBounce } = await tvBounceModule;
+    if (current !== version) return;
+    tvBounce ||= createTVBounce(plate);
+    tvBounce.update({ width: w, height: h, phone: phone.matches });
     if (air) {
       const { createRoomAtmosphere } = await atmosphereModule;
       if (current !== version) return;
