@@ -331,3 +331,7 @@
 .map-status-key .unreviewed::before {
   color: #b0bec6;
 }
+.geo-pin.identified span {background:#487d83;border-color:#c3e2e2}
+.map-status-key .identified::before {color:#81bdc4}
+.geo-pin.explained span {background:#526d90;border-color:#d0def2}
+.map-status-key .explained::before {color:#9cb7dc}

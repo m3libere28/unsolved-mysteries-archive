@@ -5,8 +5,13 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#101c22" />
     <title>Unsolved Mysteries — The Fan Case Archive</title>
-    <link rel="stylesheet" href="style.css?v=folder-04" />
-    <link rel="stylesheet" href="map.css?v=folder-04" />
+    <link rel="stylesheet" href="style.css?v=archive-08" />
+    <link rel="stylesheet" href="map.css?v=archive-08" />
+    <link rel="stylesheet" href="music.css?v=archive-08" />
+    <link rel="stylesheet" href="folder-3d.css?v=archive-08" />
+    <link rel="stylesheet" href="dossier.css?v=archive-08" />
+    <link rel="stylesheet" href="hero-motion.css?v=atmosphere-09" />
+    <link rel="stylesheet" href="reader.css?v=archive-08" />
   </head>
   <body>
     <header>
@@ -15,7 +20,9 @@
       >
       <nav>
         <a href="#archive">The archive</a><a href="#atlas">Field map</a
-        ><button id="sound" aria-pressed="false">◉ Sound off</button>
+        ><button id="sound" aria-pressed="false" hidden>
+          Sound unavailable
+        </button>
       </nav>
     </header>
     <a class="skip-link" href="#archive">Skip to case files</a>
@@ -24,7 +31,7 @@
         <img
           class="hero-image"
           src="assets/robert-stack-hero-v2.webp"
-          alt="Original AI-created tribute portrait of Robert Stack in a dark trench coat amid nighttime fog"
+          alt="Original AI-created tribute portrait of Robert Stack in a beige trench coat against nighttime fog"
           fetchpriority="high"
         />
         <div class="hero-copy">
@@ -107,6 +114,12 @@
                   <option value="solved">Solved / person located</option>
                   <option value="open">Open / fugitive sought</option>
                   <option value="pending">Court proceedings</option>
+                  <option value="explained">
+                    Published official / scientific finding
+                  </option>
+                  <option value="identified">
+                    Victim identified (not necessarily solved)
+                  </option>
                 </select></label
               >
               <label
@@ -209,17 +222,26 @@
       <span class="brand">UNSOLVED</span>
       <p>
         Independent fan concept. Not affiliated with or endorsed by Unsolved
-        Mysteries.<br />Original AI tribute artwork and synthesized atmosphere.
-        Illustrations are not case evidence. Sources in every file.
+        Mysteries.<br />Original AI tribute artwork and source-linked case
+        files. Illustrations are not case evidence. Sources in every file.
       </p>
-      <span>EDITION 04 · FOLDER ARCHIVE<br />BUILD 2026.12.20</span>
+      <span
+        >EDITION 08 · PHYSICAL DOSSIERS<br />CODEX PREVIEW / 2026.12.20</span
+      >
     </footer>
     <dialog id="detail" aria-labelledby="case-title">
       <button id="close" aria-label="Close case">✕</button>
       <div id="detail-body"></div>
     </dialog>
-    <script src="app.js?v=folder-04"></script>
-    <script src="audio.js?v=folder-04"></script>
-    <script src="map.js?v=folder-04"></script>
+    <script src="folder-3d.js?v=archive-08"></script>
+    <script src="dossier.js?v=archive-08"></script>
+    <script src="app.js?v=archive-08"></script>
+    <script src="audio.js?v=archive-08"></script>
+    <script src="map.js?v=archive-08"></script>
+    <script src="hero-motion.js?v=atmosphere-09"></script>
   </body>
 </html>
+
+
+
+

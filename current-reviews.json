@@ -675,6 +675,496 @@
     ]
   },
   {
+    "id": "angela-hammond",
+    "checked": "2026-12-20",
+    "status": "Missing person listed",
+    "statusAsOf": "2021-05-05",
+    "sourceAsOf": "2021-05-05",
+    "statusSummary": "A state-hosted NCMEC notice continues to identify Angela Hammond as missing. This is a dated public notice, not confirmation of a new development in 2026.",
+    "developments": [
+      {
+        "date": "2021-05-05",
+        "title": "Later documented finding",
+        "text": "A state-hosted NCMEC notice continues to identify Angela Hammond as missing. This is a dated public notice, not confirmation of a new development in 2026.",
+        "url": "https://www.mshp.dps.missouri.gov/MSHPWeb/mpphotos/A1001001A21E05C05828H841121.pdf",
+        "source": "Missouri State Highway Patrol / NCMEC notice"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Missouri State Highway Patrol / NCMEC notice",
+        "url": "https://www.mshp.dps.missouri.gov/MSHPWeb/mpphotos/A1001001A21E05C05828H841121.pdf"
+      }
+    ]
+  },
+  {
+    "id": "joyce-mclain",
+    "checked": "2026-12-20",
+    "status": "Conviction upheld",
+    "statusAsOf": "2019-02-21",
+    "sourceAsOf": "2019-02-21",
+    "statusSummary": "The Maine Supreme Judicial Court affirmed Philip Scott Fournier’s murder conviction and forty-five-year sentence.",
+    "developments": [
+      {
+        "date": "2019-02-21",
+        "title": "Later documented finding",
+        "text": "The Maine Supreme Judicial Court affirmed Philip Scott Fournier’s murder conviction and forty-five-year sentence.",
+        "url": "https://www.courts.maine.gov/courts/sjc/lawcourt/2019/19me028.pdf",
+        "source": "Maine Supreme Judicial Court — State v. Fournier, 2019 ME 28"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Maine Supreme Judicial Court — State v. Fournier, 2019 ME 28",
+        "url": "https://www.courts.maine.gov/courts/sjc/lawcourt/2019/19me028.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jesse-james-hollywood",
+    "checked": "2026-12-20",
+    "status": "Convicted; life sentence",
+    "statusAsOf": "2010-02-05",
+    "sourceAsOf": "2010-02-05",
+    "statusSummary": "A California appellate court affirmed the murder conviction. The previously imposed sentence was life without parole; this source establishes an appellate outcome, not a new prosecution.",
+    "developments": [
+      {
+        "date": "2010-02-05",
+        "title": "Life sentence imposed",
+        "text": "Jesse James Hollywood was sentenced to life without parole on February 5, 2010. Later appellate reporting records an affirmance of the conviction.",
+        "url": "https://kesq.com/news/2010/02/05/jesse-james-hollywood-sentenced-to-life-in-prison/",
+        "source": "KESQ — Sentence imposed February 5, 2010"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Santa Barbara Independent — Hollywood Murder Conviction Upheld",
+        "url": "https://www.independent.com/posts/hollywood-murder-conviction-upheld"
+      },
+      {
+        "title": "KESQ — Sentence imposed February 5, 2010",
+        "url": "https://kesq.com/news/2010/02/05/jesse-james-hollywood-sentenced-to-life-in-prison/"
+      }
+    ]
+  },
+  {
+    "id": "boston-strangler",
+    "checked": "2026-12-20",
+    "status": "Partial forensic resolution",
+    "statusAsOf": "2013-07-19",
+    "sourceAsOf": "2013-07-19",
+    "statusSummary": "DNA connected Albert DeSalvo to Mary Sullivan’s killing. This finding does not establish that he committed every murder grouped under the Boston Strangler label.",
+    "developments": [
+      {
+        "date": "2013-07-19",
+        "title": "Later documented finding",
+        "text": "DNA connected Albert DeSalvo to Mary Sullivan’s killing. This finding does not establish that he committed every murder grouped under the Boston Strangler label.",
+        "url": "https://www.ojp.gov/pdffiles1/nij/244151.pdf",
+        "source": "National Institute of Justice — Solving Cold Cases with DNA"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Institute of Justice — Solving Cold Cases with DNA",
+        "url": "https://www.ojp.gov/pdffiles1/nij/244151.pdf"
+      }
+    ]
+  },
+  {
+    "id": "dale-williams",
+    "checked": "2026-12-20",
+    "status": "Charge dismissed without prejudice",
+    "statusAsOf": "2025-03-31",
+    "sourceAsOf": "2025-03-31",
+    "statusSummary": "The murder charge against James Daniel Bishop was dismissed without prejudice; an arrest must not be presented as a conviction or final resolution. Local reporting documents the March 31 dismissal and the possibility of refiling.",
+    "developments": [
+      {
+        "date": "2025-03-31",
+        "title": "Later documented finding",
+        "text": "The murder charge against James Daniel Bishop was dismissed without prejudice; an arrest must not be presented as a conviction or final resolution. Local reporting documents the March 31 dismissal and the possibility of refiling.",
+        "url": "https://zeta.creativecirclecdn.com/smb/files/20250408-160007-519-040925_Forum_12pg_final.pdf",
+        "source": "San Miguel Basin Forum — April 9, 2025, page 5"
+      }
+    ],
+    "sources": [
+      {
+        "title": "San Miguel Basin Forum — April 9, 2025, page 5",
+        "url": "https://zeta.creativecirclecdn.com/smb/files/20250408-160007-519-040925_Forum_12pg_final.pdf"
+      },
+      {
+        "title": "KKTV — October 17, 2024 arrest report",
+        "url": "https://www.kktv.com/2024/10/17/arrest-made-colorado-cold-case/?outputType=amp"
+      }
+    ]
+  },
+  {
+    "id": "martha-moxley",
+    "checked": "2026-12-20",
+    "status": "Conviction vacated; charge dropped",
+    "statusAsOf": "2020-10-30",
+    "sourceAsOf": "2020-10-30",
+    "statusSummary": "Michael Skakel’s conviction was overturned in 2018 and prosecutors declined a retrial in 2020. A historical conviction label would misrepresent the legal position.",
+    "developments": [
+      {
+        "date": "2020-10-30",
+        "title": "Later documented finding",
+        "text": "Michael Skakel’s conviction was overturned in 2018 and prosecutors declined a retrial in 2020. A historical conviction label would misrepresent the legal position.",
+        "url": "https://apnews.com/article/5327a9309dc7d8fcfabc6bd7a32fcf89",
+        "source": "Associated Press — January 2, 2024 legal-history report"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Associated Press — January 2, 2024 legal-history report",
+        "url": "https://apnews.com/article/5327a9309dc7d8fcfabc6bd7a32fcf89"
+      }
+    ]
+  },
+  {
+    "id": "jennifer-odom",
+    "checked": "2026-12-20",
+    "status": "Convicted; sentencing pending",
+    "statusAsOf": "2026-08-25",
+    "sourceAsOf": "2026-08-25",
+    "statusSummary": "Jeffrey Crum was convicted in August 2026. The jury recommended death, but that recommendation is not a judicial sentence. Later local reporting says sentencing was moved to January 27, 2027; no imposed sentence is verified in this review.",
+    "developments": [
+      {
+        "date": "2026-08-25",
+        "title": "Later documented finding",
+        "text": "Jeffrey Crum was convicted in August 2026. The jury recommended death, but that recommendation is not a judicial sentence. Later local reporting says sentencing was moved to January 27, 2027; no imposed sentence is verified in this review.",
+        "url": "https://www.wusf.org/courts-law/2026-08-25/jury-recommends-death-jeffrey-crum-jennifer-odom",
+        "source": "WUSF — Jury recommends death penalty, August 25, 2026"
+      }
+    ],
+    "sources": [
+      {
+        "title": "WUSF — Jury recommends death penalty, August 25, 2026",
+        "url": "https://www.wusf.org/courts-law/2026-08-25/jury-recommends-death-jeffrey-crum-jennifer-odom"
+      },
+      {
+        "title": "Pasco Signal — Sentencing rescheduled",
+        "url": "https://pascosignal.com/jeffrey-crum-jennifer-odom-sentencing-delayed-january-27/"
+      }
+    ]
+  },
+  {
+    "id": "joyce-chiang",
+    "checked": "2026-12-20",
+    "status": "Police administrative closure",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "The reviewed District of Columbia FOIA decision concerns administrative closure of the homicide investigation in 2011. Administrative closure must be distinguished from a criminal conviction. Exact closure day not established; the status date is this review snapshot, not an asserted closure date.",
+    "developments": [
+      {
+        "date": "2011",
+        "title": "Later documented finding",
+        "text": "A District of Columbia FOIA decision confirms that the request concerned administrative closure of the homicide investigation. Administrative closure must be distinguished from a criminal conviction.",
+        "url": "https://dc.gov/sites/default/files/dc/sites/DC/publication/attachments/201155.pdf",
+        "source": "District of Columbia — FOIA appeal 2011-55"
+      }
+    ],
+    "sources": [
+      {
+        "title": "District of Columbia — FOIA appeal 2011-55",
+        "url": "https://dc.gov/sites/default/files/dc/sites/DC/publication/attachments/201155.pdf"
+      }
+    ]
+  },
+  {
+    "id": "gloria-schulze",
+    "checked": "2026-12-20",
+    "status": "Person located",
+    "statusAsOf": "2024-05-29",
+    "sourceAsOf": "2024-05-29",
+    "statusSummary": "Police reported identifying the deceased fugitive in Canada; she should not remain presented solely as a fugitive at large.",
+    "developments": [
+      {
+        "date": "2024-05-29",
+        "title": "What the update resolves",
+        "text": "Police reported identifying the deceased fugitive in Canada; she should not remain presented solely as a fugitive at large.",
+        "url": "https://ktar.com/arizona-news/heres-why-a-30-year-old-fatal-scottsdale-dui-case-has-come-to-a-conclusion",
+        "source": "KTAR — Fatal Scottsdale DUI case concludes, May 29, 2024"
+      }
+    ],
+    "sources": [
+      {
+        "title": "KTAR — Fatal Scottsdale DUI case concludes, May 29, 2024",
+        "url": "https://ktar.com/arizona-news/heres-why-a-30-year-old-fatal-scottsdale-dui-case-has-come-to-a-conclusion"
+      },
+      {
+        "title": "Arizona’s Family — Fugitive identified, June 4, 2024",
+        "url": "https://www.azfamily.com/2024/06/04/scottsdale-fire-captain-reveals-what-1994-cold-case-fugitive-said-him-before-she-disappeared/"
+      },
+      {
+        "title": "Unsolved Mysteries — Gloria Schulze",
+        "url": "https://unsolved.com/gallery/gloria-schulze/"
+      }
+    ]
+  },
+  {
+    "id": "little-miss-aeoepae%c2%9d",
+    "checked": "2026-12-20",
+    "status": "Victim identified",
+    "statusAsOf": "2025-10-29",
+    "sourceAsOf": "2025-10-29",
+    "statusSummary": "Authorities identified Maureen L. Minor Rowan through fingerprints. This resolves her identity, not necessarily every homicide question.",
+    "developments": [
+      {
+        "date": "2025-10-29",
+        "title": "A name is not a murder conviction",
+        "text": "Authorities identified Maureen L. Minor Rowan through fingerprints. This resolves her identity, not necessarily every homicide question.",
+        "url": "https://www.news4jax.com/news/florida/2025/10/29/little-miss-lake-panasoffkee-jane-doe-in-sumter-county-identified-after-nearly-55-years-as-21-year-old-mother-of-2/",
+        "source": "News4JAX / WKMG — Identification announced, October 29, 2025"
+      }
+    ],
+    "sources": [
+      {
+        "title": "News4JAX / WKMG — Identification announced, October 29, 2025",
+        "url": "https://www.news4jax.com/news/florida/2025/10/29/little-miss-lake-panasoffkee-jane-doe-in-sumter-county-identified-after-nearly-55-years-as-21-year-old-mother-of-2/"
+      },
+      {
+        "title": "Sumter County Sheriff — Identification press conference",
+        "url": "https://www.youtube.com/watch?v=p4q-PWAT6Dw"
+      },
+      {
+        "title": "Unsolved Mysteries — Little Miss P",
+        "url": "https://unsolved.com/gallery/little-miss-aeoepae%c2%9d/"
+      }
+    ]
+  },
+  {
+    "id": "lisa-kimmel",
+    "checked": "2026-12-20",
+    "status": "Solved",
+    "statusAsOf": "2022-03-25",
+    "sourceAsOf": "2022-03-25",
+    "statusSummary": "Eaton’s murder conviction led to resentencing to life without parole in March 2022; later custody details were not checked.",
+    "developments": [
+      {
+        "date": "2022-03-25",
+        "title": "The later outcome",
+        "text": "Eaton’s murder conviction led to resentencing to life without parole in March 2022; later custody details were not checked.",
+        "url": "https://www.moorcroftleader.com/story/2022/03/31/news/kimmell-family-shares-anger-over-change-in-killers-sentence/3286.html",
+        "source": "Moorcroft Leader — Kimmell family responds to resentencing, March 31, 2022"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Moorcroft Leader — Kimmell family responds to resentencing, March 31, 2022",
+        "url": "https://www.moorcroftleader.com/story/2022/03/31/news/kimmell-family-shares-anger-over-change-in-killers-sentence/3286.html"
+      },
+      {
+        "title": "U.S. Tenth Circuit — Eaton v. Pacheco, July 23, 2019",
+        "url": "https://www.ca10.uscourts.gov/sites/ca10/files/opinions/010110202061.pdf"
+      },
+      {
+        "title": "Unsolved Mysteries — Lisa Kimmel",
+        "url": "https://unsolved.com/gallery/lisa-kimmel/"
+      }
+    ]
+  },
+  {
+    "id": "patty-stallings",
+    "checked": "2026-12-20",
+    "status": "Exonerated",
+    "statusAsOf": "1991-09-20",
+    "sourceAsOf": "1991-09-20",
+    "statusSummary": "The prosecutor dismissed the charges and apologized; the registry records a wrongful conviction, not an unresolved poisoning allegation.",
+    "developments": [
+      {
+        "date": "1991-09-20",
+        "title": "An exoneration, not an unsolved accusation",
+        "text": "The prosecutor dismissed the charges and apologized; the registry records a wrongful conviction, not an unresolved poisoning allegation.",
+        "url": "https://www.exonerationregistry.org/cases/10877",
+        "source": "National Registry of Exonerations — Patricia Stallings"
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Registry of Exonerations — Patricia Stallings",
+        "url": "https://www.exonerationregistry.org/cases/10877"
+      },
+      {
+        "title": "Unsolved Mysteries — Patty Stallings",
+        "url": "https://unsolved.com/gallery/patty-stallings/"
+      }
+    ]
+  },
+  {
+    "id": "alcatraz-escape",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "1979-12-31",
+    "sourceAsOf": "1979-12-31",
+    "statusSummary": "The FBI closed its investigation and transferred responsibility; the escapees’ ultimate fate is not established by that administrative action.",
+    "developments": [
+      {
+        "date": "1979-12-31",
+        "title": "What closure means here",
+        "text": "The FBI closed its investigation and transferred responsibility; the escapees’ ultimate fate is not established by that administrative action.",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/alcatraz-escape",
+        "source": "FBI — Alcatraz Escape historical case"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI — Alcatraz Escape historical case",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/alcatraz-escape"
+      },
+      {
+        "title": "Unsolved Mysteries — Alcatraz Escape",
+        "url": "https://unsolved.com/gallery/alcatraz-escape/"
+      }
+    ]
+  },
+  {
+    "id": "aj-breaux",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2024-08-27",
+    "sourceAsOf": "2024-08-27",
+    "statusSummary": "Houma police publicly described continuing investigation and active leads in August 2024; a later resolution was not verified.",
+    "developments": [
+      {
+        "date": "2024-08-27",
+        "title": "A later statement from police",
+        "text": "Houma police publicly described continuing investigation and active leads in August 2024; a later resolution was not verified.",
+        "url": "https://houmatimes.com/news/hpd-continues-to-investigate-disappearance-of-a-j-breaux-33-years-later/",
+        "source": "The Times of Houma/Thibodaux — Houma Police appeal, August 27, 2024"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Times of Houma/Thibodaux — Houma Police appeal, August 27, 2024",
+        "url": "https://houmatimes.com/news/hpd-continues-to-investigate-disappearance-of-a-j-breaux-33-years-later/"
+      },
+      {
+        "title": "Unsolved Mysteries — A.J. Breaux",
+        "url": "https://unsolved.com/gallery/aj-breaux/"
+      }
+    ]
+  },
+  {
+    "id": "amy-bechtel",
+    "checked": "2026-12-20",
+    "status": "Not independently verified",
+    "statusAsOf": "2026-12-20",
+    "sourceAsOf": "2026-12-20",
+    "statusSummary": "A Wyoming DCI listing was located, but no newly dated agency resolution or current investigative disposition was independently established.",
+    "developments": [
+      {
+        "date": "2026-12-20",
+        "title": "What this review can confirm",
+        "text": "A Wyoming DCI listing was located, but no newly dated agency resolution or current investigative disposition was independently established.",
+        "url": "https://wyomingdci.wyo.gov/operations/cold-cases/amy-bechtel",
+        "source": "Wyoming DCI — Amy Bechtel case listing"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — Amy Bechtel",
+        "url": "https://unsolved.com/gallery/amy-bechtel/"
+      },
+      {
+        "title": "Wyoming DCI — Amy Bechtel case listing",
+        "url": "https://wyomingdci.wyo.gov/operations/cold-cases/amy-bechtel"
+      }
+    ]
+  },
+  {
+    "id": "curtis-pishon",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2023-07-05",
+    "sourceAsOf": "2023-07-05",
+    "statusSummary": "Reported unresolved in 2023; later state listing also noted.",
+    "developments": [
+      {
+        "date": "2023-07-05",
+        "title": "A dated unresolved account",
+        "text": "Reported unresolved in 2023; later state listing also noted.",
+        "url": "https://www.wmur.com/article/new-hampshire-unsolved-case-file-curtis-pishon/22039680",
+        "source": "WMUR — Curtis Pishon case update, July 5, 2023"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Unsolved Mysteries — Curtis Pishon",
+        "url": "https://unsolved.com/gallery/curtis-pishon/"
+      },
+      {
+        "title": "WMUR — Curtis Pishon case update, July 5, 2023",
+        "url": "https://www.wmur.com/article/new-hampshire-unsolved-case-file-curtis-pishon/22039680"
+      },
+      {
+        "title": "New Hampshire missing-persons report, January 2026, hosted by Chester NH",
+        "url": "https://www.chesternh.org/DocumentCenter/View/484/NHIAC-Missing-Persons-Report-January-2026?bidId="
+      }
+    ]
+  },
+  {
+    "id": "amtrak-crash",
+    "checked": "2026-12-20",
+    "status": "Open investigation",
+    "statusAsOf": "2020-10-09",
+    "sourceAsOf": "2020-10-09",
+    "statusSummary": "The FBI described continuing investigation in its 2020 anniversary statement. No later outcome or present reward total was independently verified.",
+    "developments": [
+      {
+        "date": "2020-10-09",
+        "title": "What remains to establish",
+        "text": "The FBI described continuing investigation in its 2020 anniversary statement. No later outcome or present reward total was independently verified.",
+        "url": "https://www.fbi.gov/contact-us/field-offices/phoenix/news/press-releases/25-years-since-sunset-limited-train-derailment",
+        "source": "FBI — Twenty-five-year investigation update, October 9, 2020"
+      }
+    ],
+    "sources": [
+      {
+        "title": "FBI — Twenty-five-year investigation update, October 9, 2020",
+        "url": "https://www.fbi.gov/contact-us/field-offices/phoenix/news/press-releases/25-years-since-sunset-limited-train-derailment"
+      },
+      {
+        "title": "FBI — Terrorism in the United States 1996, historical account",
+        "url": "https://www.fbi.gov/stats-services/publications/terror_96.pdf"
+      },
+      {
+        "title": "Unsolved Mysteries — Amtrak Crash",
+        "url": "https://unsolved.com/gallery/amtrak-crash/"
+      }
+    ]
+  },
+  {
+    "id": "shroud-of-turin",
+    "checked": "2026-12-20",
+    "status": "Scientific finding published",
+    "statusAsOf": "2026-04-18",
+    "sourceAsOf": "2026-04-18",
+    "statusSummary": "A 2026 textile study found no repair or significant contamination in two examined Arizona fragments, while acknowledging limited sample coverage.",
+    "developments": [
+      {
+        "date": "2026-04-18",
+        "title": "Later analysis and its scope",
+        "text": "A 2026 textile study found no repair or significant contamination in two examined Arizona fragments, while acknowledging limited sample coverage.",
+        "url": "https://www.nature.com/articles/s40494-026-02530-7",
+        "source": "npj Heritage Science — Analysis of textile fragments, April 18, 2026"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nature — Radiocarbon dating of the Shroud of Turin, 1989",
+        "url": "https://www.nature.com/articles/337611a0"
+      },
+      {
+        "title": "npj Heritage Science — Analysis of textile fragments, April 18, 2026",
+        "url": "https://www.nature.com/articles/s40494-026-02530-7"
+      },
+      {
+        "title": "Unsolved Mysteries — Shroud of Turin",
+        "url": "https://unsolved.com/gallery/shroud-of-turin/"
+      }
+    ]
+  },
+  {
     "id": "robert-fisher",
     "checked": "2026-12-20",
     "status": "Fugitive sought",
@@ -996,9 +1486,9 @@
   {
     "id": "roswell",
     "checked": "2026-12-20",
-    "status": "Not independently verified",
-    "statusAsOf": "2026-12-20",
-    "statusSummary": "The Air Force published an official explanation in 1994 and 1997. This is a historical documentary finding, not a criminal-case status or proof of extraterrestrial visitation.",
+    "status": "Official explanation published",
+    "statusAsOf": "2024-03-08",
+    "statusSummary": "The Air Force attributed the 1947 debris to Project Mogul balloon equipment. AARO’s March 2024 historical review reiterated that explanation and reported no reviewed record establishing extraterrestrial technology. This is an official documentary explanation, not a criminal-case disposition or a claim that every later witness recollection is resolved.",
     "developments": [
       {
         "date": "1997",
@@ -1006,12 +1496,23 @@
         "text": "The Air Force concluded that recovered debris was consistent with Project Mogul balloon equipment. Its later report addressed claims of bodies through documented terrestrial activities.",
         "url": "https://www.af.mil/The-Roswell-Report/",
         "source": "U.S. Air Force"
+      },
+      {
+        "date": "2024-03-08",
+        "title": "AARO historical review reiterates the official account",
+        "text": "The Defense Department’s historical review discusses Roswell within the history of government UAP inquiries. Its official assessment does not establish an extraterrestrial crash.",
+        "url": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0263-AARO-HISTORICAL-RECORD-REPORT-VOLUME-1-2024.PDF",
+        "source": "U.S. Department of Defense / AARO"
       }
     ],
     "sources": [
       {
         "title": "U.S. Air Force — Official Air Force findings",
         "url": "https://www.af.mil/The-Roswell-Report/"
+      },
+      {
+        "title": "AARO — Historical Record Report, Volume I (2024)",
+        "url": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0263-AARO-HISTORICAL-RECORD-REPORT-VOLUME-1-2024.PDF"
       }
     ]
   },

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "dale-williams",
+    "lat": 38.26666667,
+    "lng": -108.54861111,
+    "place": "Nucla, Colorado",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/dale-williams/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Nucla,_Colorado",
+    "locationNote": "Public municipality reference associated with case narrative; not an incident, home or search-site coordinate."
+  },
+  {
+    "id": "martha-moxley",
+    "lat": 41.04722222,
+    "lng": -73.62222222,
+    "place": "Greenwich, Connecticut",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/martha-moxley/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Greenwich,_Connecticut",
+    "locationNote": "Public municipality reference associated with case narrative; not an incident, home or search-site coordinate."
+  },
+  {
+    "id": "boston-strangler",
+    "lat": 42.36027778,
+    "lng": -71.05777778,
+    "place": "Boston",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/boston-strangler/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Boston",
+    "locationNote": "Public municipality reference associated with case narrative; not an incident, home or search-site coordinate."
+  },
+  {
+    "id": "jesse-james-hollywood",
+    "lat": 34.41666667,
+    "lng": -119.7,
+    "place": "Santa Barbara, California",
+    "accuracy": "Approximate city center",
+    "sourceUrl": "https://unsolved.com/gallery/jesse-james-hollywood/",
+    "coordinateSource": "https://en.wikipedia.org/wiki/Santa_Barbara,_California",
+    "locationNote": "Public municipality reference associated with case narrative; not an incident, home or search-site coordinate."
+  }
+]

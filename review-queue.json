@@ -34,10 +34,10 @@
     "title": "A.J. Breaux",
     "source": "https://unsolved.com/gallery/aj-breaux/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2024-08-27"
   },
   {
     "id": "abducted-by-a-parent",
@@ -124,10 +124,10 @@
     "title": "Alcatraz Escape",
     "source": "https://unsolved.com/gallery/alcatraz-escape/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "1979-12-31"
   },
   {
     "id": "alicia-showalter",
@@ -164,20 +164,20 @@
     "title": "Amtrak Crash",
     "source": "https://unsolved.com/gallery/amtrak-crash/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2020-10-09"
   },
   {
     "id": "amy-bechtel",
     "title": "Amy Bechtel",
     "source": "https://unsolved.com/gallery/amy-bechtel/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Not independently verified",
+    "findingAsOf": "2026-12-20"
   },
   {
     "id": "amy-bradley",
@@ -204,10 +204,10 @@
     "title": "Angela Hammond",
     "source": "https://unsolved.com/gallery/angela-hammond/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Missing person listed",
+    "findingAsOf": "2021-05-05"
   },
   {
     "id": "anita-green",
@@ -504,10 +504,10 @@
     "title": "Boston Strangler",
     "source": "https://unsolved.com/gallery/boston-strangler/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Partial forensic resolution",
+    "findingAsOf": "2013-07-19"
   },
   {
     "id": "bowling-alley-murder",
@@ -824,10 +824,10 @@
     "title": "Curtis Pishon",
     "source": "https://unsolved.com/gallery/curtis-pishon/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Open investigation",
+    "findingAsOf": "2023-07-05"
   },
   {
     "id": "cynthia-anderson",
@@ -864,10 +864,10 @@
     "title": "Dale Williams",
     "source": "https://unsolved.com/gallery/dale-williams/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Charge dismissed without prejudice",
+    "findingAsOf": "2025-03-31"
   },
   {
     "id": "damien-corrente",
@@ -1404,10 +1404,10 @@
     "title": "Gloria Schulze",
     "source": "https://unsolved.com/gallery/gloria-schulze/",
     "officialArchiveStatus": "Solved",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Person located",
+    "findingAsOf": "2024-05-29"
   },
   {
     "id": "gordon-jackie-mcallister",
@@ -1734,10 +1734,10 @@
     "title": "Jennifer Odom",
     "source": "https://unsolved.com/gallery/jennifer-odom/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Convicted; sentencing pending",
+    "findingAsOf": "2026-08-25"
   },
   {
     "id": "jeremy-bright",
@@ -1754,10 +1754,10 @@
     "title": "Jesse James Hollywood",
     "source": "https://unsolved.com/gallery/jesse-james-hollywood/",
     "officialArchiveStatus": "Solved",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Convicted; life sentence",
+    "findingAsOf": "2010-02-05"
   },
   {
     "id": "jessica-keen",
@@ -1944,20 +1944,20 @@
     "title": "Joyce Chiang",
     "source": "https://unsolved.com/gallery/joyce-chiang/",
     "officialArchiveStatus": "Solved",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Police administrative closure",
+    "findingAsOf": "2026-12-20"
   },
   {
     "id": "joyce-mclain",
     "title": "Joyce McLain",
     "source": "https://unsolved.com/gallery/joyce-mclain/",
     "officialArchiveStatus": "Solved",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Conviction upheld",
+    "findingAsOf": "2019-02-21"
   },
   {
     "id": "judith-hyams",
@@ -2354,10 +2354,10 @@
     "title": "Lisa Kimmel",
     "source": "https://unsolved.com/gallery/lisa-kimmel/",
     "officialArchiveStatus": "Solved",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Solved",
+    "findingAsOf": "2022-03-25"
   },
   {
     "id": "lisa-ziegert",
@@ -2374,10 +2374,10 @@
     "title": "Little Miss “P”",
     "source": "https://unsolved.com/gallery/little-miss-aeoepae%c2%9d/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Victim identified",
+    "findingAsOf": "2025-10-29"
   },
   {
     "id": "lizzie-borden",
@@ -2494,10 +2494,10 @@
     "title": "Martha Moxley",
     "source": "https://unsolved.com/gallery/martha-moxley/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Conviction vacated; charge dropped",
+    "findingAsOf": "2020-10-30"
   },
   {
     "id": "martin-luther-king",
@@ -3024,10 +3024,10 @@
     "title": "Patty Stallings",
     "source": "https://unsolved.com/gallery/patty-stallings/",
     "officialArchiveStatus": "Solved",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Exonerated",
+    "findingAsOf": "1991-09-20"
   },
   {
     "id": "paul-whipkey",
@@ -3356,8 +3356,8 @@
     "officialArchiveStatus": "Open",
     "reviewState": "source-reviewed",
     "checked": "2026-12-20",
-    "finding": "Not independently verified",
-    "findingAsOf": "2026-12-20"
+    "finding": "Official explanation published",
+    "findingAsOf": "2024-03-08"
   },
   {
     "id": "russell-evans",
@@ -3504,10 +3504,10 @@
     "title": "Shroud of Turin",
     "source": "https://unsolved.com/gallery/shroud-of-turin/",
     "officialArchiveStatus": "Open",
-    "reviewState": "awaiting-review",
-    "checked": null,
-    "finding": null,
-    "findingAsOf": null
+    "reviewState": "source-reviewed",
+    "checked": "2026-12-20",
+    "finding": "Scientific finding published",
+    "findingAsOf": "2026-04-18"
   },
   {
     "id": "skeleton-canyon-treasure",

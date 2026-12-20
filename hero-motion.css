@@ -1,0 +1,20 @@
+/* Original photographic-style fog plate; source-space mask keeps host foreground clear. */
+.hero-atmosphere{position:absolute;z-index:0;pointer-events:none;overflow:hidden;contain:paint;opacity:1}
+.hero-background-effects{position:absolute;left:0;top:0;width:1672px;height:941px;transform-origin:0 0;overflow:hidden;mask-image:url('assets/hero-background-mask.svg');-webkit-mask-image:url('assets/hero-background-mask.svg');mask-size:100% 100%;-webkit-mask-size:100% 100%;mask-mode:luminance;-webkit-mask-source-type:luminance}
+.hero-fog{position:absolute;left:-18%;top:3%;width:140%;height:105%;background:url('assets/fog-wisps-v1.webp') center/100% 100% no-repeat;opacity:.24;filter:blur(1px);animation:hero-wisp-drift 23s ease-in-out infinite alternate;will-change:transform;transform:translate3d(-4%,1%,0)}
+.hero-fog:after{content:'';position:absolute;inset:-23% -9% 12%;background:url('assets/fog-wisps-v1.webp') center/100% 100% no-repeat;opacity:.45;transform:scaleX(-1);animation:hero-wisp-depth 37s ease-in-out infinite alternate;will-change:transform}
+.hero-glow{position:absolute;inset:0;background:radial-gradient(ellipse at 87% 9%,#9dcbe9 0,transparent 34%);opacity:.11;animation:hero-background-breath 13s ease-in-out infinite alternate;will-change:opacity}
+.hero-reflection{position:absolute;inset:0;background:radial-gradient(ellipse 20% 28% at 91% 11%,#a6d7f0 0,transparent 100%),radial-gradient(ellipse 14% 4% at 57% 77%,#b4d9e8 0,transparent 100%);opacity:.08;animation:hero-distant-light 11s linear infinite;will-change:opacity}
+.hero-floor-light{position:absolute;inset:0;background:url('assets/robert-stack-hero-v2.webp') center/100% 100% no-repeat;filter:brightness(1.8);mix-blend-mode:screen;mask-image:url('assets/hero-floor-mask.svg');-webkit-mask-image:url('assets/hero-floor-mask.svg');mask-size:100% 100%;-webkit-mask-size:100% 100%;opacity:.4;animation:hero-floor-flicker 11s ease-in-out infinite;will-change:opacity}
+.hero-atmosphere.is-paused *, .hero-atmosphere.is-paused .hero-fog:after{animation-play-state:paused}
+.hero-motion-toggle{position:absolute;top:21px;left:7%;z-index:3;display:flex;align-items:center;gap:8px;min-height:44px;padding:10px 14px;border:1px solid #b0c1cc55;background:#08121bd9;color:#cad8e0;font:500 11px/1.35 'DM Sans',sans-serif;letter-spacing:.3px;cursor:pointer;border-radius:3px;box-shadow:0 4px 18px #0002}
+.hero-motion-toggle:before{content:'';width:5px;height:5px;flex-shrink:0;border-radius:50%;background:#a6c4b0;box-shadow:0 0 5px #a6c4b030}
+.hero-motion-toggle[aria-pressed=true]:before{background:#9da6ad;box-shadow:none}.hero-motion-toggle:disabled{opacity:.85;cursor:default}.hero-motion-toggle:focus-visible{outline:2px solid #d5e0e6;outline-offset:4px}
+@keyframes hero-wisp-drift{from{transform:translate3d(-4%,1%,0)}to{transform:translate3d(9%,-4%,0)}}
+@keyframes hero-wisp-depth{from{transform:translate3d(6%,-2%,0) scaleX(-1) scale(1.07)}to{transform:translate3d(-8%,4%,0) scaleX(-1) scale(.96)}}
+@keyframes hero-background-breath{from{opacity:.08}to{opacity:.16}}
+/* A distant light falters slowly, without hard cuts or rapid flash sequences. */
+@keyframes hero-distant-light{0%,100%{opacity:.06}14%{opacity:.17}23%{opacity:.10}39%{opacity:.20}51%{opacity:.07}68%{opacity:.15}79%{opacity:.10}91%{opacity:.18}}
+@keyframes hero-floor-flicker{0%,100%{opacity:.30}14%{opacity:.60}23%{opacity:.38}39%{opacity:.68}51%{opacity:.32}68%{opacity:.56}79%{opacity:.36}91%{opacity:.62}}
+@media(max-width:760px){.hero-fog{opacity:.27;animation-duration:19s}.hero-motion-toggle{top:auto;bottom:64px;left:auto;right:6%;font-size:10px;min-height:44px;padding:10px 12px}}
+@media(prefers-reduced-motion:reduce){.hero-fog,.hero-fog:after,.hero-glow,.hero-reflection,.hero-floor-light{animation:none!important;will-change:auto}.hero-fog{opacity:.10}.hero-glow,.hero-reflection{opacity:.06}.hero-floor-light{opacity:.35}}

@@ -1,8 +1,8 @@
 {
   "catalog": 411,
-  "sourceReviewed": 46,
-  "awaitingReview": 365,
-  "independentlyUnconfirmedAfterReview": 7,
+  "sourceReviewed": 64,
+  "awaitingReview": 347,
+  "independentlyUnconfirmedAfterReview": 8,
   "methodology": [
     "Official gallery labels are kept separate from independent findings.",
     "Each independent finding records source date and date checked. Historical findings do not certify present-day status.",

@@ -1,0 +1,3290 @@
+[
+  {
+    "id": "13-minutes",
+    "title": "13 Minutes",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "2-x-4-attack",
+    "title": "2 x 4 Attack",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "a-soldier-named-alexander",
+    "title": "A Soldier Named Alexander",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "aj-breaux",
+    "title": "A.J. Breaux",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "abducted-by-a-parent",
+    "title": "Abducted by a Parent",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "adam-emery",
+    "title": "Adam Emery",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "adam-hecht",
+    "title": "Adam Hecht",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "agatha-christie",
+    "title": "Agatha Christie",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "aileen-conway",
+    "title": "Aileen Conway",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "airliner-crash-at-gander",
+    "title": "Airliner Crash at Gander",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "alabama-postal-robbery",
+    "title": "Alabama Postal Robbery",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "alamo-treasure",
+    "title": "Alamo Treasure",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "alcatraz-escape",
+    "title": "Alcatraz Escape",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "alicia-showalter",
+    "title": "Alicia Showalter",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "alie-berrelez",
+    "title": "Alie Berrelez",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "allagash-abductees",
+    "title": "Allagash Abductees",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "amtrak-crash",
+    "title": "Amtrak Crash",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "amy-bechtel",
+    "title": "Amy Bechtel",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "amy-bradley",
+    "title": "Amy Bradley",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "andre-jones",
+    "title": "Andre Jones",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "angela-hammond",
+    "title": "Angela Hammond",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "anita-green",
+    "title": "Anita Green",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ann-sigmin",
+    "title": "Ann Sigmin",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "annie-laurie-hearin",
+    "title": "Annie Laurie Hearin",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "anthonette-cayedito",
+    "title": "Anthonette Cayedito",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "anthrax-murder",
+    "title": "Anthrax Murder",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "antonio-castro",
+    "title": "Antonio Castro",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "arizonas-lost-dutchman-mine",
+    "title": "Arizona\u2019s Lost Dutchman Mine",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "armored-car-heist",
+    "title": "Armored Car Heist",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "arnold-archambeau-ruby-bruguier",
+    "title": "Arnold Archambeau & Ruby Bruguier",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "arthur-lloyd",
+    "title": "Arthur Lloyd",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "arthur-lopez",
+    "title": "Arthur Lopez",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "bee-sting-healing",
+    "title": "Bee Sting Healing",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "belgian-ufo",
+    "title": "Belgian UFO",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ben-stahl-painting-thief",
+    "title": "Ben Stahl Painting Thief",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "bentwaters-ufo",
+    "title": "Bentwaters UFO",
+    "readingState": "in-depth",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "berkshires-ufo",
+    "title": "Berkshires UFO",
+    "readingState": "in-depth",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "bermuda-triangle",
+    "title": "Bermuda Triangle",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "bigfoot",
+    "title": "Bigfoot",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "bill-beatyaes-haunted-mansion",
+    "title": "Bill Beaty\u2019s Haunted Mansion",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "billy-the-kid",
+    "title": "Billy The Kid",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "black-dahlia-torso-slayer",
+    "title": "Black Dahlia & Torso Slayer",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "black-hope-curse",
+    "title": "Black Hope Curse",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "blair-adams",
+    "title": "Blair Adams",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "bobbie-jo-oberholzer-annette-kay-schnee",
+    "title": "Bobbie Jo Oberholzer & Annette Kay Schnee",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "bobby-fuller",
+    "title": "Bobby Fuller",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "body-in-bags",
+    "title": "Body in Bags",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "body-in-the-basement",
+    "title": "Body in the Basement",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "body-in-the-bay",
+    "title": "Body in the Bay",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "bonnie-haim",
+    "title": "Bonnie Haim",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "boston-strangler",
+    "title": "Boston Strangler",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "bowling-alley-murder",
+    "title": "Bowling Alley Murder",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "brandon-lee",
+    "title": "Brandon Lee",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "brian-foguth",
+    "title": "Brian Foguth",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "bugsy-siegel",
+    "title": "Bugsy Siegel",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "butch-cassidy",
+    "title": "Butch Cassidy",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "canadian-crop-circles",
+    "title": "Canadian Crop Circles",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "canadian-ufo",
+    "title": "Canadian UFO",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "candy-belt-gloria-ross",
+    "title": "Candy Belt & Gloria Ross",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "capt-michael-omara-2",
+    "title": "Capt. Michael O\u2019Mara",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "carjacker-assault",
+    "title": "Carjacker Assault",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "carlos-berdeja",
+    "title": "Carlos Berdeja",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "cecilia-newball-rene-perez",
+    "title": "Cecilia Newball & Rene Perez",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "chad-langford",
+    "title": "Chad Langford",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "chad-maurer",
+    "title": "Chad Maurer",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "chaim-weiss",
+    "title": "Chaim Weiss",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "champ",
+    "title": "Champ",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "chance-wackerhagen",
+    "title": "Chance Wackerhagen",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "charles-horvath",
+    "title": "Charles Horvath",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "charles-southern",
+    "title": "Charles Southern",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "charlie-anderson",
+    "title": "Charlie Anderson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "charlotte-pollis",
+    "title": "Charlotte Pollis",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "chris-prudhomme",
+    "title": "Chris Prudhomme",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "christi-jo-nichols",
+    "title": "Christi Jo Nichols",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "chuck-morgan",
+    "title": "Chuck Morgan",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "cindy-james",
+    "title": "Cindy James",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "cindy-song",
+    "title": "Cindy Song",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "civil-war-ghosts",
+    "title": "Civil War Ghosts",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "claudia-kirschhoch",
+    "title": "Claudia Kirschhoch",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "colleen-wood",
+    "title": "Colleen Wood",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "cowboy-bandit",
+    "title": "Cowboy Bandit",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "crystal-spencer",
+    "title": "Crystal Spencer",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "curtis-pishon",
+    "title": "Curtis Pishon",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "cynthia-anderson",
+    "title": "Cynthia Anderson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "db-cooper",
+    "title": "D.B. Cooper",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "dale-kerstetter",
+    "title": "Dale Kerstetter",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "dale-williams",
+    "title": "Dale Williams",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "damien-corrente",
+    "title": "Damien Corrente",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "damon-devon-routier",
+    "title": "Damon & Devon Routier",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "dan-casolaro",
+    "title": "Dan Casolaro",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "daniel-tondevold",
+    "title": "Daniel Tondevold",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "dannion-brinkley",
+    "title": "Dannion Brinkley",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "danny-williams",
+    "title": "Danny Williams",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "dave-bocks",
+    "title": "Dave Bocks",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "david-chase",
+    "title": "David Chase",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "david-cox",
+    "title": "David Cox",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "david-hurley",
+    "title": "David Hurley",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "david-merrifield",
+    "title": "David Merrifield",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "death-in-a-vegas-motel",
+    "title": "Death in a Vegas Motel",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "death-in-oslo",
+    "title": "Death in Oslo",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "death-row-fugitive",
+    "title": "Death Row Fugitive",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "debbie-wolfe",
+    "title": "Debbie Wolfe",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "devin-williams",
+    "title": "Devin Williams",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "dexter-stefonek",
+    "title": "Dexter Stefonek",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "diana-robertson",
+    "title": "Diana Robertson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "dick-hansen",
+    "title": "Dick Hansen",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "dogs-who-sense-diseases",
+    "title": "Dogs Who Sense Diseases",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "don-decker",
+    "title": "Don Decker",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "don-henry-kevin-ives",
+    "title": "Don Henry & Kevin Ives",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "don-kemp",
+    "title": "Don Kemp",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "don-smith",
+    "title": "Don Smith",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "donald-eugene-webb",
+    "title": "Donald Eugene Webb",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "doris-smith",
+    "title": "Doris Smith",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "dottie-caylor",
+    "title": "Dottie Caylor",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "dutch-schultz-treasure",
+    "title": "Dutch Schultz Treasure",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "dwayne-mccorkendale",
+    "title": "Dwayne McCorkendale",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ed-baker",
+    "title": "Ed Baker",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "edgar-cayce",
+    "title": "Edgar Cayce",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "edward-harold-bell",
+    "title": "Edward Harold Bell",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "eliot-ness",
+    "title": "Eliot Ness",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "elizabeth-campbell",
+    "title": "Elizabeth Campbell",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "elizabeth-carmichael",
+    "title": "Elizabeth Carmichael",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "elvis-presley",
+    "title": "Elvis Presley",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "eric-rudolph",
+    "title": "Eric Rudolph",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "eric-tamiyasu",
+    "title": "Eric Tamiyasu",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "falcon-lake-ufo",
+    "title": "Falcon Lake UFO",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "ferdinand-marcos-gold-buddha-2",
+    "title": "Ferdinand Marcos\u2019 Gold Buddha",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "fertility-statues",
+    "title": "Fertility Statues",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "florida-haunted-house",
+    "title": "Florida Haunted House",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "fr-reynaldo-rivera",
+    "title": "Fr. Reynaldo Rivera",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "frank-montenegro",
+    "title": "Frank Montenegro",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "frank-olson",
+    "title": "Frank Olson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "gary-grant-jr",
+    "title": "Gary Grant Jr.",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "geoffrey-sullivan",
+    "title": "Geoffrey Sullivan",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "george-anderson",
+    "title": "George Anderson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "george-reeves",
+    "title": "George Reeves",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "georgia-rudolph",
+    "title": "Georgia Rudolph",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ghost-blimp",
+    "title": "Ghost Blimp",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ghost-of-grace-brown",
+    "title": "Ghost of Grace Brown",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ghosts-of-gettysburg",
+    "title": "Ghosts of Gettysburg",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "gloria-schulze",
+    "title": "Gloria Schulze",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "gordon-jackie-mcallister",
+    "title": "Gordon & Jackie McAllister",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "gordon-collins",
+    "title": "Gordon Collins",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "gordon-page-jr",
+    "title": "Gordon Page, Jr.",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "green-river-killings",
+    "title": "Green River Killings",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "greensboro-hit-and-run",
+    "title": "Greensboro Hit and Run",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "hazel-head",
+    "title": "Hazel Head",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "holly-krewson",
+    "title": "Holly Krewson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "house-of-terror",
+    "title": "House of Terror",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "hudson-valley-ufo",
+    "title": "Hudson Valley UFO",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "huey-long",
+    "title": "Huey Long",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "hugh-harlin",
+    "title": "Hugh Harlin",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "human-time-bomb",
+    "title": "Human Time Bomb",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "i-70-serial-killer",
+    "title": "I-70 Serial Killer",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ice-woman",
+    "title": "Ice Woman",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "incredible-journeys",
+    "title": "Incredible Journeys",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ira-einhorn",
+    "title": "Ira Einhorn",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "irene-love",
+    "title": "Irene Love",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jack-brown",
+    "title": "Jack Brown",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jack-davis-jr",
+    "title": "Jack Davis",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jacqueline-castaneda",
+    "title": "Jacqueline Castaneda",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "james-kimball",
+    "title": "James Kimball",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "james-van-praagh",
+    "title": "James Van Praagh",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jamie-santos",
+    "title": "Jamie Santos",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "jane-doe",
+    "title": "Jane Doe",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jay-cook-and-tanya-van-cuylenborg",
+    "title": "Jay Cook and Tanya Van Cuylenborg",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jay-given",
+    "title": "Jay Given",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jayson-artis",
+    "title": "Jayson Artis",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jean-ellroy",
+    "title": "Jean Ellroy",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jean-moore",
+    "title": "Jean Moore",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jeanne-tovrea",
+    "title": "Jeanne Tovrea",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jeffrey-digman",
+    "title": "Jeffrey Digman",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jennifer-lueth-diane-shawcroft",
+    "title": "Jennifer Lueth & Diane Shawcroft",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jennifer-odom",
+    "title": "Jennifer Odom",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "jeremy-bright",
+    "title": "Jeremy Bright",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "jesse-james-hollywood",
+    "title": "Jesse James Hollywood",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "jessica-keen",
+    "title": "Jessica Keen",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "jesslyn-rich",
+    "title": "Jesslyn Rich",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jesus-florentino-penalver",
+    "title": "Jesus Florentino Penalver",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jian-fang",
+    "title": "Jian Fang",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jill-and-julie-hansen",
+    "title": "Jill and Julie Hansen",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "joan-jefferies",
+    "title": "Joan Jefferies",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jodi-huisentruit",
+    "title": "Jodi Huisentruit",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "jodie-bordeaux",
+    "title": "Jodie Bordeaux",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "joe-cole",
+    "title": "Joe Cole",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "joe-maloney",
+    "title": "Joe Maloney",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "john-and-linda-sohus",
+    "title": "John and Linda Sohus",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "john-anthony-quinn",
+    "title": "John Anthony Quinn",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "john-cheek",
+    "title": "John Cheek",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "john-lutter",
+    "title": "John Lutter",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "john-wilkes-booth",
+    "title": "John Wilkes Booth",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "jonathan-francia",
+    "title": "Jonathan Francia",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "jonathan-kern",
+    "title": "Jonathan Kern",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "joseph-prushinowski",
+    "title": "Joseph Prushinowski",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "joyce-chiang",
+    "title": "Joyce Chiang",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "joyce-mclain",
+    "title": "Joyce McLain",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "judith-hyams",
+    "title": "Judith Hyams",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "judy-smith",
+    "title": "Judy Smith",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "justin-burgwinkel",
+    "title": "Justin Burgwinkel",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "kaitlyn-arquette",
+    "title": "Kaitlyn Arquette",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "katherine-hobbs",
+    "title": "Katherine Hobbs",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "katherine-korzilius",
+    "title": "Katherine Korzilius",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "kathy-danny-freeman",
+    "title": "Kathy & Danny Freeman",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "kathy-page",
+    "title": "Kathy Page",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "kecksburg-ufo",
+    "title": "Kecksburg UFO",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "keith-reinhard",
+    "title": "Keith Reinhard",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "keith-warren",
+    "title": "Keith Warren",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ken-palmer",
+    "title": "Ken Palmer",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "kennel-arson",
+    "title": "Kennel Arson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "kenneth-engie",
+    "title": "Kenneth Engie",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "kevin-poulsen",
+    "title": "Kevin Poulsen",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "kevin-wheel",
+    "title": "Kevin Wheel",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "kimberly-pandelios",
+    "title": "Kimberly Pandelios",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "kristen-modafferi",
+    "title": "Kristen Modafferi",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "kristi-krebs",
+    "title": "Kristi Krebs",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "kristin-smart",
+    "title": "Kristin Smart",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "kurt-cobain",
+    "title": "Kurt Cobain",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "kurt-mcfall",
+    "title": "Kurt McFall",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "kurt-sova",
+    "title": "Kurt Sova",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "lady-in-the-lake",
+    "title": "Lady in the Lake",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lance-bedgood",
+    "title": "Lance Bedgood",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "larry-costine",
+    "title": "Larry Costine",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "laurence-harding-jr",
+    "title": "Laurence Harding Jr.",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lauria-bible-ashley-freeman",
+    "title": "Lauria Bible & Ashley Freeman",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "leah-roberts",
+    "title": "Leah Roberts",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lee-young",
+    "title": "Lee Young",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lee-dub-wackerhagen-jr-2",
+    "title": "Lee \u2018Dub\u2019 Wackerhagen Jr",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lenny-dirickson",
+    "title": "Lenny Dirickson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "leon-trabucos-gold",
+    "title": "Leon Trabuco\u2019s Gold",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "leroy-drieth",
+    "title": "Leroy Drieth",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lester-garnier",
+    "title": "Lester Garnier",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "life-on-mars",
+    "title": "Life on Mars",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "linda-sherman",
+    "title": "Linda Sherman",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lionel-luviano",
+    "title": "Lionel Luviano",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lisa-bishop",
+    "title": "Lisa Bishop",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lisa-kimmel",
+    "title": "Lisa Kimmel",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "lisa-ziegert",
+    "title": "Lisa Ziegert",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "little-miss-aeoepae%c2%9d",
+    "title": "Little Miss \u201cP\u201d",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lizzie-borden",
+    "title": "Lizzie Borden",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "lost-hawaiian-fishermen",
+    "title": "Lost Hawaiian Fishermen",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "lynn-amos",
+    "title": "Lynn Amos",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mahfuz-huq",
+    "title": "Mahfuz Huq",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "margo-freshwater",
+    "title": "Margo Freshwater",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "maria-rosa-hernandez",
+    "title": "Maria Rosa Hernandez",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "marilu-geri",
+    "title": "Marilu Geri",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "marilyn-aeoeniquiae%c2%9d-mccown",
+    "title": "Marilyn \u201cNiqui\u201d McCown",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mario-amado",
+    "title": "Mario Amado",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "mark-groezinger",
+    "title": "Mark Groezinger",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "marlene-santana",
+    "title": "Marlene Santana",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "martha-moxley",
+    "title": "Martha Moxley",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "martin-luther-king",
+    "title": "Martin Luther King",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "mary-ann-perez",
+    "title": "Mary Ann Perez",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mary-lou-mary-mcginnis-morris",
+    "title": "Mary Lou & Mary Mcginnis Morris",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "matt-flores",
+    "title": "Matt Flores",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "matthew-chase",
+    "title": "Matthew Chase",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "megan-curl",
+    "title": "Megan Curl",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mexico-ufo",
+    "title": "Mexico UFO",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mia-zapata",
+    "title": "Mia Zapata",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "michael-carmichael-billy-ray-hargrove-2",
+    "title": "Michael Carmichael & Billy Ray Hargrove",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "michael-francke",
+    "title": "Michael Francke",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "michael-hughes",
+    "title": "Michael Hughes",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "michael-hunter",
+    "title": "Michael Hunter",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "michael-johnston-rochelle-robinson",
+    "title": "Michael Johnston & Rochelle Robinson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "michael-rosenblum",
+    "title": "Michael Rosenblum",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mickey-trudy-thompson",
+    "title": "Mickey & Trudy Thompson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mike-emert",
+    "title": "Mike Emert",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "million-dollar-brinks-heist",
+    "title": "Million Dollar Brinks Heist",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "missing-fishermen",
+    "title": "Missing Fishermen",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "missing-in-laws",
+    "title": "Missing In-Laws",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "missing-witness",
+    "title": "Missing Witness",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "molly-bish",
+    "title": "Molly Bish",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "monica-libao",
+    "title": "Monica Libao",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "monika-rizzo",
+    "title": "Monika Rizzo",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "morgan-nick",
+    "title": "Morgan Nick",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "mothers-psychic-instinct",
+    "title": "Mother\u2019s Psychic Instinct",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "murder-center-stage",
+    "title": "Murder, Center Stage",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "my-paranormal-partner",
+    "title": "My Paranormal Partner",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mysterious-cancer-cluster",
+    "title": "Mysterious Cancer Cluster",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mysterious-mutilations",
+    "title": "Mysterious Mutilations",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mystery-at-mile-marker-45",
+    "title": "Mystery at Mile Marker 45",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "mystery-on-the-rooftop",
+    "title": "Mystery on the Rooftop",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "nancy-daddysman",
+    "title": "Nancy Daddysman",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "nancy-myer",
+    "title": "Nancy Myer",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "natasha-jennings",
+    "title": "Natasha Jennings",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "nazca-lines",
+    "title": "Nazca Lines",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "neighborly-ghost",
+    "title": "Neighborly Ghost",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "new-york-serial-rapist",
+    "title": "New York Serial Rapist",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "no-ride-home",
+    "title": "No Ride Home",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "noahs-ark-2",
+    "title": "Noah\u2019s Ark",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "norman-ladner",
+    "title": "Norman Ladner",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "nova-guthrie-craig-pritchert",
+    "title": "Nova Guthrie & Craig Pritchert",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ogo-pogo",
+    "title": "Ogo Pogo",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "oliver-munson",
+    "title": "Oliver Munson",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "oneal-moore",
+    "title": "O\u2019Neal Moore",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "palo-alto-drive-by-shooting",
+    "title": "Palo Alto Drive by Shooting",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "pamela-page",
+    "title": "Pamela Page",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "paranormal-rangers",
+    "title": "Paranormal Rangers",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "park-bench-murders",
+    "title": "Park Bench Murders",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "pat-robertson-bomb-attempt",
+    "title": "Pat Robertson Bomb Attempt",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "patricia-meehan",
+    "title": "Patricia Meehan",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "patrick-sean-kelly",
+    "title": "Patrick Sean Kelly",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "patsy-wright",
+    "title": "Patsy Wright",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "patty-stallings",
+    "title": "Patty Stallings",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "paul-whipkey",
+    "title": "Paul Whipkey",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "pedro-uribe",
+    "title": "Pedro Uribe",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "permon-gilbert",
+    "title": "Permon Gilbert",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "philip-breen",
+    "title": "Philip Breen",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "philip-innes-fraser",
+    "title": "Philip Innes Fraser",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "philip-taylor-kramer",
+    "title": "Philip Taylor Kramer",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "phoenix-mystery-lights",
+    "title": "Phoenix Mystery Lights",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "pierre",
+    "title": "Pierre",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "plummers-treasure",
+    "title": "Plummer\u2019s Treasure",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "point-blank-shooting",
+    "title": "Point Blank Shooting",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "poison-pen-murder",
+    "title": "Poison Pen Murder",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "poverty-island-treasure",
+    "title": "Poverty Island Treasure",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "premonition-of-murder",
+    "title": "Premonition of Murder",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "prostitute-serial-killer",
+    "title": "Prostitute Serial Killer",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "rae-ann-mossor",
+    "title": "Rae Ann Mossor",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ralph-probst",
+    "title": "Ralph Probst",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "randall-utterback",
+    "title": "Randall Utterback",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "randy-mark-yager",
+    "title": "Randy Mark Yager",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ray-hickenbotham",
+    "title": "Ray Hickenbotham",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "rebecca-young",
+    "title": "Rebecca Young",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "resurrection-mary",
+    "title": "Resurrection Mary",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "rhonda-hinson",
+    "title": "Rhonda Hinson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "richard-bare",
+    "title": "Richard Bare",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "richard-bocklage",
+    "title": "Richard Bocklage",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "robert-borton",
+    "title": "Robert Borton",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "robert-dirscherl",
+    "title": "Robert Dirscherl",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "robert-fisher",
+    "title": "Robert Fisher",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "robert-hamrick",
+    "title": "Robert Hamrick",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "roberto-ramirez",
+    "title": "Roberto Ramirez",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "roberto-solis",
+    "title": "Roberto Solis",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "roger-dean",
+    "title": "Roger Dean",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "rogest-cain",
+    "title": "Rogest Cain",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "roswell",
+    "title": "Roswell",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "russell-evans",
+    "title": "Russell Evans",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "sabrina-aisenberg",
+    "title": "Sabrina Aisenberg",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "sacramento-serial-rapist",
+    "title": "Sacramento Serial Rapist",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "sagebrush-rebellion",
+    "title": "Sagebrush Rebellion",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "sal-guardado",
+    "title": "Sal Guardado",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "sally-mcnelly-shane-stewart",
+    "title": "Sally McNelly & Shane Stewart",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "salvatore-caruana",
+    "title": "Salvatore Caruana",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "scott-johnson",
+    "title": "Scott Johnson",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "scott-merz",
+    "title": "Scott Merz",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "selena-edon",
+    "title": "Selena Edon",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "sharon-kinne",
+    "title": "Sharon Kinne",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "shelly-malone",
+    "title": "Shelly Malone",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "shopping-mall-abduction",
+    "title": "Shopping Mall Abduction",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "shotgun-survivor",
+    "title": "Shotgun Survivor",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "shroud-of-turin",
+    "title": "Shroud of Turin",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "skeleton-canyon-treasure",
+    "title": "Skeleton Canyon Treasure",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "skeleton-in-a-box",
+    "title": "Skeleton in a Box",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "sleepwalking",
+    "title": "Sleepwalking",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "socorro-ufo",
+    "title": "Socorro UFO",
+    "readingState": "in-depth",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "something-in-the-sky",
+    "title": "Something in the Sky",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "son-of-sam",
+    "title": "Son of Sam",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "sonny-liston",
+    "title": "Sonny Liston",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "speedboat-out-of-control",
+    "title": "Speedboat Out of Control",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "spontaneous-combustion",
+    "title": "Spontaneous Combustion",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "st-croix-voodoo-murders",
+    "title": "St. Croix Voodoo Murders",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "stanley-gryziec",
+    "title": "Stanley Gryziec",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "star-palumbo",
+    "title": "Star Palumbo",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "steve-sandlin",
+    "title": "Steve Sandlin",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "stockton-arsonist",
+    "title": "Stockton Arsonist",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "stolen-kids",
+    "title": "Stolen Kids",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "stryder-starfyre",
+    "title": "Stryder Starfyre",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "su-taraskiewicz",
+    "title": "Su Taraskiewicz",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "su-ya-kim",
+    "title": "Su-Ya Kim",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "submarine-reincarnation",
+    "title": "Submarine Reincarnation",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "susan-harrison",
+    "title": "Susan Harrison",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "susan-walsh",
+    "title": "Susan Walsh",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "tami-lynn-leppert",
+    "title": "Tami Lynn Leppert",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "tara-breckenridge",
+    "title": "Tara Breckenridge",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "tatum-family-ghost",
+    "title": "Tatum Family Ghost",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ted-loseff",
+    "title": "Ted Loseff",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": true
+  },
+  {
+    "id": "terri-mcclure",
+    "title": "Terri McClure",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "texas-ufo",
+    "title": "Texas UFO",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "the-blob",
+    "title": "The Blob",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "the-ghost-in-apartment-14",
+    "title": "The Ghost in Apartment 14",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "the-mothman-revisited",
+    "title": "The Mothman Revisited",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "the-queen-mary",
+    "title": "The Queen Mary",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "the-roswell-ufo-incident",
+    "title": "The Roswell UFO Incident",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "the-severed-head",
+    "title": "The Severed Head",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "timothy-coombs",
+    "title": "Timothy Coombs",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "tom-dixon",
+    "title": "Tom Dixon",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "tom-kueter",
+    "title": "Tom Kueter",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "tom-roche",
+    "title": "Tom Roche",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "tommy-burkett",
+    "title": "Tommy Burkett",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "tony-lombardi",
+    "title": "Tony Lombardi",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "tracey-kirkpatrick",
+    "title": "Tracey Kirkpatrick",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "tsunami-spirits",
+    "title": "Tsunami Spirits",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "tupac-shakur",
+    "title": "Tupac Shakur",
+    "readingState": "in-depth",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "ufo-abduction-missing-time",
+    "title": "UFO Abduction: Missing Time",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "ufo-disappearance",
+    "title": "UFO Disappearance",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "victor-gerena",
+    "title": "Victor Gerena",
+    "readingState": "awaiting-enrichment",
+    "reviewed": true,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "victorios-peak-treasure",
+    "title": "Victorio\u2019s Peak Treasure",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "vince-foster",
+    "title": "Vince Foster",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": false
+  },
+  {
+    "id": "wallace-thrasher",
+    "title": "Wallace Thrasher",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "walter-aeoecurlyae%c2%9d-green",
+    "title": "Walter \u201cCurly\u201d Green",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "washington-insider-murder",
+    "title": "Washington Insider Murder",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "what-happened-to-josh",
+    "title": "What Happened to Josh?",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "who-was-jack-the-ripper",
+    "title": "Who Was Jack the Ripper?",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "william-bishop",
+    "title": "William Bishop",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "william-fischer",
+    "title": "William Fischer",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "william-hendrick",
+    "title": "William Hendrick",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "william-junior-jordan",
+    "title": "William Junior Jordan",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "woody-kelly",
+    "title": "Woody Kelly",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "wytheville-ufo-sightings",
+    "title": "Wytheville UFO Sightings",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": true,
+    "mapped": true
+  },
+  {
+    "id": "yeti",
+    "title": "Yeti",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  },
+  {
+    "id": "yves-emmanuel-laurent-hernas",
+    "title": "Yves Emmanuel & Laurent Hernas",
+    "readingState": "awaiting-enrichment",
+    "reviewed": false,
+    "hasSourcedImage": false,
+    "mapped": false
+  }
+]

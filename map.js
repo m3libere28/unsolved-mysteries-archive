@@ -165,10 +165,14 @@
     group.clearLayers();
     items.forEach(({ c, loc }) => {
       const finding = c.review?.status || "";
-      const tone =
+      const tone = window.archiveReviewTone ? window.archiveReviewTone(c.review) :
         !finding || finding === "Not independently verified"
           ? "unreviewed"
-          : /solved|located/i.test(finding)
+          : ["Official explanation published", "Scientific finding published"].includes(finding)
+            ? "explained"
+          : finding === "Victim identified"
+              ? "identified"
+            : /solved|located|exonerated/i.test(finding)
             ? "solved"
             : /court|pending/i.test(finding)
               ? "pending"
@@ -196,6 +200,8 @@
   });
   async function init() {
     if (!el("case-map")) return;
+    const key = document.querySelector(".map-status-key");
+    if (key && !key.querySelector(".identified")) key.append(text("span", "Identity established (case may remain open)", "identified"));
     el("case-map").setAttribute("role", "region");
     el("case-map").setAttribute(
       "aria-label",
@@ -211,6 +217,15 @@
       locations = Array.isArray(data) ? data : data.locations || [];
       if (!received) results = window.archiveCases || results;
       render();
+      const target = el("case-map");
+      target.append(text("p", "Interactive map loads when you reach this section. The sourced case list is available below.", "geo-fallback"));
+      let started = false, observer;
+      const load = async () => {
+        if (started) return;
+        started = true;
+        observer?.disconnect();
+        target.replaceChildren();
+        try {
       await Promise.all([
         css("https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"),
         css(
@@ -258,7 +273,30 @@
       ready = true;
       render();
       // Start with detailed North American geography; Fit results includes overseas cases.
-      new ResizeObserver(() => map.invalidateSize()).observe(el("case-map"));
+      const resize = new ResizeObserver(() => map?.invalidateSize());
+      resize.observe(el("case-map"));
+      window.addEventListener("pagehide", e => { if (!e.persisted) { resize.disconnect(); map?.remove(); } }, {once: true});
+        } catch (error) {
+          failed = true;
+          target.replaceChildren(text("p", "Map resources could not load. Use the sourced case list below.", "geo-fallback"));
+          el("map-fit").disabled = true;
+          el("map-reset").disabled = true;
+          render();
+          el("map-list").closest("details").open = true;
+        }
+      };
+      el("map-fit").onclick = async () => { await load(); fit(); };
+      el("map-reset").onclick = async () => { await load(); if (map) map.setView([39, -98], 4, {animate: !matchMedia("(prefers-reduced-motion: reduce)").matches}); };
+      if ("IntersectionObserver" in window) {
+        observer = new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting)) load();
+        }, {rootMargin: "350px"});
+        observer.observe(target);
+      } else {
+        const activate = text("button", "Load interactive map");
+        activate.onclick = load;
+        target.append(activate);
+      }
     } catch (error) {
       failed = true;
       el("case-map").replaceChildren(
@@ -277,3 +315,6 @@
   }
   init();
 })();
+
+
+

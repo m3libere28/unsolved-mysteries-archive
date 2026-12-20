@@ -12,3 +12,8 @@ assets/references/
 map-*.png
 folder-*.png
 source-image-audit.json
+/*.png
+/*.mp4
+/*.webm
+/preview-recordings/
+/review-*.cjs

@@ -321,9 +321,9 @@
   {
     "id": "roswell",
     "checked": "2026-12-20",
-    "status": "Not independently verified",
-    "statusAsOf": "2026-12-20",
-    "statusSummary": "The Air Force published an official explanation in 1994 and 1997. This is a historical documentary finding, not a criminal-case status or proof of extraterrestrial visitation.",
+    "status": "Official explanation published",
+    "statusAsOf": "2024-03-08",
+    "statusSummary": "The Air Force attributed the 1947 debris to Project Mogul balloon equipment. AARO’s March 2024 historical review reiterated that explanation and reported no reviewed record establishing extraterrestrial technology. This is an official documentary explanation, not a criminal-case disposition or a claim that every later witness recollection is resolved.",
     "developments": [
       {
         "date": "1997",
@@ -331,12 +331,23 @@
         "text": "The Air Force concluded that recovered debris was consistent with Project Mogul balloon equipment. Its later report addressed claims of bodies through documented terrestrial activities.",
         "url": "https://www.af.mil/The-Roswell-Report/",
         "source": "U.S. Air Force"
+      },
+      {
+        "date": "2024-03-08",
+        "title": "AARO historical review reiterates the official account",
+        "text": "The Defense Department’s historical review discusses Roswell within the history of government UAP inquiries. Its official assessment does not establish an extraterrestrial crash.",
+        "url": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0263-AARO-HISTORICAL-RECORD-REPORT-VOLUME-1-2024.PDF",
+        "source": "U.S. Department of Defense / AARO"
       }
     ],
     "sources": [
       {
         "title": "U.S. Air Force — Official Air Force findings",
         "url": "https://www.af.mil/The-Roswell-Report/"
+      },
+      {
+        "title": "AARO — Historical Record Report, Volume I (2024)",
+        "url": "https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-2024-0263-AARO-HISTORICAL-RECORD-REPORT-VOLUME-1-2024.PDF"
       }
     ]
   },

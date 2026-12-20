@@ -1,17 +1,18 @@
 [
   {
     "id": "roswell",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Roswell%2C_New_Mexico.jpg/1280px-Roswell%2C_New_Mexico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "alt": "Roswell, New Mexico — location context photograph, not case evidence",
-    "credit": "Quintin Soloviev",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roswell,_New_Mexico.jpg",
-    "rights": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "kind": "Location context photograph",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Marcel-roswell-debris_0.jpg/500px-Marcel-roswell-debris_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "alt": "Jesse Marcel holding foil-like material in a July 1947 press photograph at Fort Worth Army Air Field",
+    "credit": "Courtesy, Fort Worth Star-Telegram Photograph Collection, Special Collections, The University of Texas at Arlington Library, Arlington, Texas.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcel-roswell-debris_0.jpg",
+    "rights": "CC BY-NC 4.0 scan permission; source also tags the underlying U.S. photograph public domain",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "kind": "Authentic case image",
     "location": "Roswell, New Mexico",
     "caseSourceUrl": "https://unsolved.com/gallery/roswell/",
-    "fileTitle": "File:Roswell, New Mexico.jpg",
-    "locationSourceUrl": "https://unsolved.com/gallery/roswell/"
+    "fileTitle": "File:Marcel-roswell-debris 0.jpg",
+    "locationSourceUrl": "https://unsolved.com/gallery/roswell/",
+    "captionNote": "Archival press photograph, not proof of extraterrestrial origin."
   },
   {
     "id": "socorro-ufo",
@@ -742,5 +743,20 @@
     "subject": "Jesse James Hollywood",
     "fileTitle": "File:Jesse James Hollywood.jpg",
     "description": "Mugshot taken of w:Jesse James Hollywood, taken following his arrest."
+  },
+  {
+    "id": "boston-strangler",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Albert_deSalvo.jpg",
+    "alt": "Archival photograph of Albert DeSalvo",
+    "credit": "Federal Bureau of Investigation — Strangler Bureau, per Commons metadata",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_deSalvo.jpg",
+    "rights": "Public domain — U.S. federal government work, per Commons metadata",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "kind": "Authentic case image",
+    "location": "Boston, Massachusetts",
+    "caseSourceUrl": "https://unsolved.com/gallery/boston-strangler/",
+    "fileTitle": "File:Albert deSalvo.jpg",
+    "locationSourceUrl": "https://unsolved.com/gallery/boston-strangler/",
+    "captionNote": "DNA links DeSalvo to Mary Sullivan’s killing; this photograph does not establish responsibility for all attributed murders."
   }
 ]

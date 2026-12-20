@@ -1,0 +1,441 @@
+/* One physical object: archive cover -> portrait folder -> readable paper sheets. */
+html {
+  scrollbar-gutter: stable;
+}
+body:has(#detail[open]) {
+  overflow: hidden;
+}
+#detail {
+  padding: 0;
+  width: min(760px, 94vw);
+  height: min(960px, 94dvh);
+  max-height: 94dvh;
+  max-width: 94vw;
+  background: transparent;
+  border: 0;
+  overflow: visible;
+  box-shadow: none;
+  margin: auto;
+  border-radius: 6px;
+}
+#detail::backdrop {
+  background: #010609df;
+  backdrop-filter: blur(7px);
+}
+#detail-body {
+  height: 100%;
+  min-height: 0;
+}
+#detail #close {
+  position: absolute;
+  right: 30px;
+  top: 29px;
+  z-index: 12;
+  float: none;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  background: #d9c8a9;
+  border: 1px solid #9a805d;
+  color: #493b28;
+  box-shadow: 0 2px 6px #402f181c;
+}
+.physical-reader {
+  height: 100%;
+  position: relative;
+  padding: 14px;
+  background: #b79159 url("assets/manila-paper-texture.webp") 30% 50%/700px;
+  background-blend-mode: luminosity;
+  border: 1px solid #775b35;
+  border-radius: 7px 10px 5px 8px;
+  box-shadow:
+    0 25px 80px #000b,
+    3px 4px 0 #7b5d35,
+    5px 8px 14px #0006;
+  isolation: isolate;
+  perspective: 1800px;
+}
+.physical-reader:before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid #6c4a262b;
+  border-radius: 4px;
+  box-shadow:
+    inset 2px 2px 3px #f4dfb24d,
+    inset -2px -3px 5px #5d442340;
+  pointer-events: none;
+  z-index: 0;
+}
+.physical-reader:after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  right: 18px;
+  bottom: 7px;
+  height: 8px;
+  background: repeating-linear-gradient(#eee5d3 0 1px, #c1b399 1px 2px);
+  transform: rotate(-0.2deg);
+  box-shadow: 0 2px 4px #3c2b2640;
+  pointer-events: none;
+  z-index: 1;
+}
+.reader-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 23px 26px 12px;
+  background: #eee6d4 url("assets/manila-paper-texture.webp") 70% 20%/1050px;
+  background-blend-mode: screen;
+  border: 1px solid #c1b498;
+  border-radius: 2px;
+  box-shadow: 0 2px 8px #3f2c193d;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+.physical-reader.is-revealed .reader-content {
+  opacity: 1;
+  pointer-events: auto;
+}
+.reader-closed-cover {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  padding: 68px 48px 45px;
+  background:
+    linear-gradient(125deg, #fff1ce2b, transparent 35%, #4d37161a),
+    url("assets/manila-paper-texture.webp") 20% 65%/700px #c6a575;
+  background-blend-mode: normal, luminosity;
+  box-shadow:
+    inset 2px 2px 5px #ffe4ab70,
+    inset -3px -4px 7px #684a2e47;
+  border: 1px solid #82623a;
+  border-radius: 7px 10px 5px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  backface-visibility: hidden;
+}
+.physical-reader.model-ready .reader-closed-cover,
+.physical-reader.is-revealed .reader-closed-cover {
+  visibility: hidden;
+}
+.reader-folder-tab {
+  position: absolute;
+  top: -16px;
+  left: 25px;
+  padding: 8px 22px 4px;
+  min-width: 140px;
+  background: #c6a575 url("assets/manila-paper-texture.webp") center/600px;
+  background-blend-mode: luminosity;
+  border: 1px solid #947044;
+  border-bottom: 0;
+  border-radius: 9px 13px 0 0;
+  color: #45351e;
+  font-size: 10px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+.reader-cover-label {
+  font: 10px monospace !important;
+  letter-spacing: 2px;
+  color: #60482a !important;
+}
+.reader-closed-cover h2 {
+  font:
+    48px/1.1 "Libre Caslon Display",
+    Georgia,
+    serif !important;
+  color: #3a2b17 !important;
+  margin: 8px 0 !important;
+}
+.reader-cover-status {
+  align-self: flex-start;
+  border: 2px solid #6f5442;
+  padding: 8px 12px;
+  transform: rotate(-2deg);
+  font: 600 11px/1.5 monospace !important;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #624a37 !important;
+}
+.reader-cover-photo {
+  height: 30%;
+  min-height: 170px;
+  max-height: 290px;
+  padding: 8px;
+  background: #eee3cb;
+  transform: rotate(-1deg);
+  box-shadow: 0 3px 7px #46301d55;
+  position: relative;
+}
+.reader-cover-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #d6cab2;
+}
+.reader-cover-photo span {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  padding: 5px;
+  background: #17212be0;
+  color: #eee6d6;
+  font-size: 9px;
+}
+.reader-cover-note {
+  font:
+    29px/1.2 "Caveat",
+    cursive !important;
+  transform: rotate(2deg);
+  color: #4b5460 !important;
+  margin-top: 15px !important;
+}
+.physical-reader .file-heading {
+  flex: 0 0 auto;
+  padding: 0 48px 10px 0;
+  margin: 0 0 7px;
+  border-bottom: 1px solid #a48d6755;
+}
+.physical-reader .file-heading .eyebrow {
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  margin: 0 0 7px;
+}
+.physical-reader .file-heading h2 {
+  font-size: 39px;
+  line-height: 1.08;
+  margin: 0;
+  padding: 0;
+}
+.physical-reader .dossier-tabs {
+  flex: 0 0 auto;
+  position: static;
+  backdrop-filter: none;
+  padding: 4px 0 9px;
+  margin: 0 0 12px;
+  border-top: 0;
+  background: transparent;
+}
+.physical-reader .dossier-tabs button {
+  font-size: 11px;
+}
+.sheet-window {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  perspective: 1400px;
+}
+.physical-reader .dossier-page {
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  transform-origin: center top;
+  transition: opacity 180ms ease;
+}
+.physical-reader .dossier-page.page-waiting {
+  opacity: 0;
+}
+.page-inner {
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #ad9670 transparent;
+  padding-right: 12px;
+  user-select: text;
+}
+.physical-reader .page-inner > h3:first-child {
+  margin-top: 5px;
+}
+.physical-reader .page-inner p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+.physical-reader .page-inner .status-panel {
+  margin: 2px 0 15px;
+  padding: 17px 20px;
+}
+.physical-reader .page-inner .status-panel p {
+  font-size: 12px;
+}
+.physical-reader .page-inner .status-title {
+  font-size: 25px;
+}
+.physical-reader .official-status {
+  font-size: 9px;
+  line-height: 1.7;
+}
+.physical-reader .case-facts {
+  margin: 20px 0;
+}
+.physical-reader .dossier-lede {
+  font-size: 20px !important;
+}
+.physical-reader .file-photo img {
+  max-height: 330px;
+}
+.physical-reader .reader-footer {
+  flex: 0 0 auto;
+  display: block;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  font: inherit;
+  color: inherit;
+}
+.physical-reader .chapter-controls {
+  padding: 12px 0 5px;
+  margin: 0;
+  gap: 10px;
+}
+.physical-reader .detail-actions {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0;
+  gap: 15px;
+}
+.physical-reader .detail-actions button {
+  min-height: 44px;
+  padding: 5px 0;
+  background: none;
+  border: 0;
+  font-size: 10px;
+  color: #6b5234;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.reader-art-note {
+  font-size: 8px !important;
+  line-height: 1.6 !important;
+  color: #8b785c !important;
+  margin: 0 !important;
+}
+.physical-reader .sources {
+  font-size: 12px;
+  line-height: 1.9;
+}
+.physical-reader .development h4 {
+  font-size: 26px;
+}
+@media (max-width: 520px) {
+  #detail {
+    height: 95dvh;
+    max-height: 95dvh;
+    width: 96vw;
+    max-width: 96vw;
+  }
+  #detail #close {
+    right: 20px;
+    top: 20px;
+  }
+  .physical-reader {
+    padding: 8px;
+  }
+  .reader-content {
+    padding: 18px 14px 9px;
+  }
+  .physical-reader .file-heading {
+    padding-right: 44px;
+  }
+  .physical-reader .file-heading h2 {
+    font-size: 31px;
+  }
+  .physical-reader .dossier-tabs {
+    margin-bottom: 9px;
+    padding-bottom: 7px;
+  }
+  .physical-reader .dossier-tabs button {
+    font-size: 10px;
+    padding: 8px 5px;
+  }
+  .page-inner {
+    padding-right: 8px;
+  }
+  .physical-reader .page-inner p {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .physical-reader .page-inner .status-panel {
+    padding: 14px;
+  }
+  .physical-reader .page-inner .status-panel p {
+    font-size: 12px;
+  }
+  .physical-reader .chapter-controls {
+    gap: 7px;
+  }
+  .physical-reader .chapter-controls button {
+    font-size: 10px;
+    padding: 9px 8px;
+    min-height: 44px;
+  }
+  .physical-reader .detail-actions button {
+    font-size: 10px;
+  }
+  .reader-art-note {
+    display: none;
+  }
+  .reader-closed-cover {
+    padding: 55px 25px 35px;
+  }
+  .reader-closed-cover h2 {
+    font-size: 39px !important;
+  }
+  .reader-cover-photo {
+    height: 27%;
+    min-height: 150px;
+  }
+  .reader-cover-note {
+    font-size: 26px !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reader-content,
+  .physical-reader .dossier-page {
+    transition: none;
+  }
+}
+.reader-content > .file-heading {
+  display: block;
+  height: auto;
+  background: transparent;
+  align-items: initial;
+  justify-content: initial;
+}
+.physical-reader .page-inner .compact-status{padding:10px 15px;margin:1px 0 8px}.compact-status .status-kicker{font-size:8px!important;letter-spacing:1.1px;margin-bottom:4px!important}.physical-reader .page-inner .compact-status .status-title{font-size:23px;margin-bottom:5px}.compact-status .status-dates{display:flex;flex-wrap:wrap;gap:4px 17px;font-size:10px!important;line-height:1.6;margin:0;padding:7px 0 0}.compact-status .status-dates span,.compact-status time{display:inline-block;white-space:nowrap}.status-rationale summary{font-size:11px;cursor:pointer;min-height:44px;padding:13px 0 8px;color:#625541}.status-rationale p{margin:0 0 10px}.physical-reader .official-status{display:block;border:0;padding:0 0 8px;margin:0;color:#7a694f;font-size:10px}.opening-story{display:grid;grid-template-columns:1fr 190px;gap:23px;align-items:start;margin:5px 0 20px}.opening-copy h3{margin:2px 0 12px}.physical-reader .opening-copy .dossier-lede{font-size:19px!important;line-height:1.55!important;margin:0}.opening-story .file-photo{margin:0;padding:6px;transform:rotate(.7deg);box-shadow:0 3px 8px #4f391d30}.physical-reader .opening-story .file-photo img{width:100%;height:166px;max-height:none;object-fit:contain}.photo-credit summary{font-size:9px;min-height:44px;line-height:1.5;padding:7px 0;cursor:pointer}.photo-credit{font-size:10px;line-height:1.7}.reader-visible-tab{position:absolute;z-index:2;top:-13px;left:28px;padding:6px 19px 4px;min-width:120px;background:#b79159 url('assets/manila-paper-texture.webp') 30% 50%/700px;background-blend-mode:luminosity;border:1px solid #856239;border-bottom:0;border-radius:8px 11px 0 0;color:#5a4328;font:9px/1.3 monospace;text-transform:uppercase;letter-spacing:1px;opacity:0;transition:opacity 150ms}.is-revealed>.reader-visible-tab{opacity:1}.reader-content:after{content:'';position:absolute;right:14px;bottom:40px;width:62px;height:53px;border:3px solid #735b3610;border-radius:50%;box-shadow:1px 1px 2px #735b360a;transform:rotate(-18deg);pointer-events:none;z-index:-1}@media(max-width:520px){.opening-story{grid-template-columns:1fr 112px;gap:12px;margin-bottom:18px}.physical-reader .opening-copy .dossier-lede{font-size:17px!important;line-height:1.5!important}.opening-copy h3{font-size:24px;margin-bottom:10px}.physical-reader .opening-story .file-photo img{height:135px}.photo-credit summary{font-size:8px}.physical-reader .page-inner .compact-status{padding:9px 12px}.physical-reader .page-inner .compact-status .status-title{font-size:22px}.reader-visible-tab{top:-11px;left:20px;font-size:8px;min-width:100px;padding:5px 15px 3px}}
+.physical-reader.static-view .reader-art-note{display:block}.reader-view-mode{font-weight:600}
+/* Archival stock: contact shadows and folds, rather than a framed app panel. */
+.physical-reader{padding:15px 16px 15px 24px;border-radius:3px 8px 7px 3px;background-color:#c3ab80;box-shadow:-1px 0 0 #e7d4ac,0 30px 90px #000b,3px 5px 0 #8e744c,5px 8px 0 #3f3324,7px 13px 20px #0008}
+.physical-reader:before{inset:0 auto 0 7px;width:10px;border:0;border-left:1px solid #6c502d55;border-right:1px solid #ebd7aa70;border-radius:0;background:linear-gradient(90deg,#65492328,#ead3a840 45%,#6347231c);box-shadow:none}
+.physical-reader:after{left:28px;right:17px;bottom:8px;height:7px;transform:rotate(.12deg);background:repeating-linear-gradient(0deg,#a293773d 0 1px,#eee6d4 1px 2px);box-shadow:0 2px 3px #31221466}
+.reader-content{padding:25px 27px 12px 29px;border:1px solid #d5c9b0;border-radius:1px 2px 3px 1px;background-color:#f1ebdc;background-image:linear-gradient(90deg,#8c77531a,transparent 5%,transparent 94%,#8c775309),url('assets/manila-paper-texture.webp');background-blend-mode:multiply,screen;box-shadow:-3px 0 7px #51442d26,1px 2px 0 #c9bca1,2px 4px 0 #eee6d3,3px 5px 0 #c1b399}
+.physical-reader .file-heading{padding-bottom:15px;margin-bottom:0;border-bottom:1px solid #9a896b70}
+.physical-reader .file-heading h2{color:#302d27;letter-spacing:-.6px}
+.physical-reader .file-heading .eyebrow{font-family:Consolas,monospace;font-size:9px;color:#756c5b;letter-spacing:1.2px}
+.physical-reader .dossier-tabs{gap:0;overflow-x:auto;scrollbar-width:thin;padding:12px 0 0;margin:0 0 18px;border-bottom:1px solid #b2a183;flex-wrap:nowrap}
+.physical-reader .dossier-tabs button{border-radius:4px 5px 0 0;border:1px solid transparent;border-bottom:0;background:transparent;color:#70644e;padding:10px 12px;min-height:44px;font:11px/1.3 Consolas,monospace;white-space:nowrap;position:relative}
+.physical-reader .dossier-tabs button[aria-selected=true]{background:#e2d5b9;border-color:#b4a07b;color:#342b1e;box-shadow:inset 0 1px #fff8}
+.physical-reader .page-inner{padding-left:2px;padding-right:15px;scrollbar-gutter:stable;scrollbar-color:#b4a182 transparent}
+.physical-reader .page-inner p{font-family:Georgia,'Times New Roman',serif;color:#3e3a32;font-size:16px;line-height:1.85}
+.physical-reader .page-inner .status-panel p,.physical-reader .official-status,.physical-reader .status-dates{font-family:'DM Sans',sans-serif}
+.physical-reader .opening-story .file-photo{background:#f8f3e7;padding:7px 7px 3px;border:1px solid #d0c4ad;box-shadow:0 1px 2px #4f391d20,2px 4px 6px #4f391d32;transform:rotate(.8deg)}
+.physical-reader .reader-footer{border-top:1px solid #a48d6755;margin-top:8px;padding-top:2px}
+.physical-reader .chapter-controls button{border-radius:2px;box-shadow:inset 0 1px #fff7;min-height:44px}
+.reader-art-note{color:#74654e!important;letter-spacing:.25px}
+#detail #close{border-radius:50%;background:#e5d8bb;border-color:#ad9974;box-shadow:0 1px 2px #30241430;color:#50422e}
+@media(max-width:520px){.physical-reader{padding:9px 9px 11px 15px}.physical-reader:before{left:4px;width:6px}.reader-content{padding:19px 14px 9px 16px}.physical-reader .file-heading{padding-bottom:12px}.physical-reader .dossier-tabs{margin-bottom:13px;padding-top:8px}.physical-reader .dossier-tabs button{padding:10px 9px;font-size:10px;flex-shrink:0}.physical-reader .page-inner{padding-right:7px}.physical-reader .page-inner p{font-size:16px;line-height:1.8}.physical-reader .chapter-controls{gap:5px}.physical-reader .chapter-controls button{font-size:10px}#detail #close{right:18px;top:17px}}
+.physical-reader .page-inner .official-status{font:10px/1.65 'DM Sans',sans-serif;color:#756750;margin:0 0 12px}
+.physical-reader .page-inner .compact-status .status-title{font-family:'Libre Caslon Display',Georgia,serif;font-size:26px;line-height:1.13;color:#3e3a32}
+@media(max-width:520px){.physical-reader .page-inner .compact-status .status-title{font-size:23px}.physical-reader .page-inner .compact-status{padding:9px 12px}.physical-reader .opening-copy .dossier-lede{font-size:16px!important;line-height:1.65!important}}

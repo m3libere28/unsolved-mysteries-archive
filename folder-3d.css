@@ -1,0 +1,5 @@
+/* Transparent material/motion layer for the ONE portrait dossier. */
+#folder-stage,.folder3d-stage{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:inherit!important;overflow:hidden!important;background:transparent!important;box-shadow:none!important;pointer-events:none!important;z-index:3;transition:opacity 140ms ease}
+#folder-stage canvas,.folder3d-stage canvas{display:block;width:100%!important;height:100%!important;max-width:none!important;background:transparent!important;pointer-events:none!important}
+.folder3d-caption,.folder3d-loading,.folder3d-fallback{display:none!important}
+@media(prefers-reduced-motion:reduce){#folder-stage,.folder3d-stage{transition:none!important}}

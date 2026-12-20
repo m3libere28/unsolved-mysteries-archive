@@ -1,15 +1,9 @@
-# Original Suno soundtrack
+# Site soundtrack
 
-Title: Signals After Midnight
-Created December 20, 2026 in the user's existing Suno account. No purchase or audio download.
-Official song: https://suno.com/song/fde25843-2f29-417c-8093-b700cae62a8c
-Alternate: https://suno.com/song/c2651951-9fce-493e-8f4f-a4198f3e9777
-Official embed verified in Share > Embed: https://suno.com/embed/fde25843-2f29-417c-8093-b700cae62a8c
+The owner supplied `2026-12-20 14-18-35.mkv` and explicitly instructed us to use its audio as the site soundtrack. Its sampled video frames were black; the audio was extracted locally into `assets/audio/site-atmosphere.mp3` (MP3, 160 kb/s, approximately 67.43 seconds). The original Desktop recording remains untouched. This project does not independently establish ownership or a third-party music license; publication use relies on the owner's authorization and should retain an appropriate rights record.
 
-Original brief: Instrumental only. Eerie late-1980 s/early-1990 s documentary mystery mood. Dark cinematic synth motifs, a restrained suspense pulse, atmospheric pads, sparse percussion and space between notes. A distinct original composition; do not reproduce the Unsolved Mysteries theme, recognizable melody, recording, host voice or arrangement.
+The site uses one native HTML audio element, looping at a default volume of 18%. It attempts audible playback on arrival. Browsers can reject that attempt: one natural Enter the archive/folder click or Enable sound starts it without a separate player. Mute and Stop are immediate; Stop resets to the beginning. An explicit mute and volume are saved locally. Background tabs pause. No system volume changes, provider embeds, synthetic hum, or Suno card remain.
 
-The site uses the official player, loaded only when the user requests it. It does not autoplay or extract a restricted audio file. Closing or using Mute/stop removes the player. Volume controls depend on the provider's player. Free-plan music is restricted to personal noncommercial use; do not monetize without rechecking rights. Suno free-plan guidance: https://help.suno.com/en/articles/9601601
-Download restrictions: https://help.suno.com/en/articles/13614785
-Track duration was later verified through the connected Suno tool; musical content was assessed by Suno’s listening agent, not a human listening session.
+Verified in Chromium desktop and phone layouts: audio decodes (duration 67.434667), playback time advances after entering, mute pauses, resume plays, volume changes, Stop resets to zero, and mute persists on reload. These are functional playback checks; they do not represent a human listening or music-rights assessment.
 
-Connected Suno verification: Free plan;190 generation credits remaining;0 download credits. Primary track complete, 205.96 seconds. Suno audio-listen confirmed instrumental with no vocals, no sudden loud jumps or aggressive percussion; restrained mix with piano/pulse/airy textures and a prominent sustained synth drone. Alternate also has prominent drone. These are musical drones, not the removed site's oscillator hum, but the owner may wish to compare the musical texture. No additional generation was made after connection; the existing browser-created tracks were verified through the connector. Official player has play/pause/seeking but no volume slider. No attempt was made to bypass download restrictions.
+`audio-config.json` supplies the filename, title and starting volume. Replace that asset/config when the owner supplies a different authorized track. Do not fetch a provider's restricted media or restore the rejected Suno player.
