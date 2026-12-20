@@ -60,3 +60,7 @@ Root canonical folder captures predate latest compact-phone tweaks; independent 
 ## Selected entrance acceptance update
 
 Explicit user request: use animated Transmission as splash, keep Robert Stack main hero. intro.html now uses the selected scene with comparison navigation removed; main index unchanged. Fresh-root routing, playing canvas presence, Enter->approved Stack image, returning bypass and Search->archive passed1440/390 without errors. Current screenshots artifacts/selected-transmission-splash-{1440,390}.png and selected-main-stack-{1440,390}.png. Shared main/root Pages still unchanged.
+
+## Entrance transition update
+
+Enter archive now uses same-origin cross-document View Transitions for a650/800ms eased crossfade. Older engines use340ms departure plus650ms dark arrival veil; ordinary modified links remain native. Reduced motion skips authored transition animations; BFCache restore removes departure opacity. Intro prefetches main document/approved hero. Actual Chromium desktop/phone navigation exposed entrance-old/new animations; normal/reduced/forced fallback all reached visible Stack main without errors. Clips artifacts/entrance-handoff-{desktop,phone,reduced,fallback}.mp4. No shared publication.

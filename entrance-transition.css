@@ -1,0 +1,50 @@
+/* Same-origin document crossfade; ordinary links remain functional without JavaScript. */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root) {
+  animation: entrance-old 650ms cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+::view-transition-new(root) {
+  animation: entrance-new 800ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes entrance-old {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes entrance-new {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+html.entrance-leaving body {
+  opacity: 0;
+  transition: opacity 340ms ease;
+}
+html.entrance-arriving::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  pointer-events: none;
+  background: #080b0c;
+  animation: entrance-old 650ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(root),
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+  html.entrance-leaving body {
+    opacity: 1;
+    transition: none;
+  }
+  html.entrance-arriving::after {
+    display: none;
+  }
+}

@@ -102,6 +102,37 @@ document.querySelectorAll(".actions a").forEach((a) =>
     } catch {}
   }),
 );
+
+// Cross-document View Transitions perform the handoff in supporting browsers.
+// Older engines get a brief fade through the same dark stock, with no broken-link dependency.
+document.querySelector(".enter").addEventListener("click", (event) => {
+  if (
+    event.defaultPrevented ||
+    event.button !== 0 ||
+    event.metaKey ||
+    event.ctrlKey ||
+    event.shiftKey ||
+    event.altKey ||
+    reduce.matches
+  )
+    return;
+  const nativeTransition =
+    "onpagereveal" in window && CSS.supports("view-transition-name", "root");
+  document.documentElement.dataset.entryTransition = nativeTransition
+    ? "native"
+    : "fade";
+  if (nativeTransition) return;
+  event.preventDefault();
+  try {
+    sessionStorage.setItem("archive-entry-transition", String(Date.now()));
+  } catch {}
+  document.documentElement.classList.add("entrance-leaving");
+  const destination = event.currentTarget.href;
+  setTimeout(() => location.assign(destination), 350);
+});
+window.addEventListener("pageshow", () =>
+  document.documentElement.classList.remove("entrance-leaving"),
+);
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) {
     music.pause();
