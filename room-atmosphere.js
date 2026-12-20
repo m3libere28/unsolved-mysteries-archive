@@ -6,6 +6,8 @@ export function createRoomAtmosphere(plate) {
   canvas.style.cssText =
     "position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mask-size:100% 100%;mask-repeat:no-repeat";
   const context = canvas.getContext("2d");
+  const shaft = document.createElement("canvas");
+  const shaftContext = shaft.getContext("2d");
   plate.append(canvas);
   let particles = [],
     key = "",
@@ -29,7 +31,21 @@ export function createRoomAtmosphere(plate) {
     key = next;
     canvas.width = Math.min(width, phone ? 540 : 1280);
     canvas.height = Math.round((height * canvas.width) / width);
-    particles = Array.from({ length: phone ? 26 : 64 }, (_, i) => ({
+    shaft.width = canvas.width;
+    shaft.height = canvas.height;
+    shaftContext.clearRect(0,0,shaft.width,shaft.height);
+    if (!phone) {
+      const w=shaft.width, h=shaft.height;
+      shaftContext.filter = "blur(14px)";
+      const beam = shaftContext.createLinearGradient(w*.115,0,w*.29,h*.76);
+      beam.addColorStop(0,"rgba(157,186,211,.13)");
+      beam.addColorStop(.42,"rgba(141,168,190,.055)");
+      beam.addColorStop(1,"rgba(120,147,172,0)");
+      shaftContext.fillStyle=beam;
+      shaftContext.beginPath();shaftContext.moveTo(w*.102,-20);shaftContext.lineTo(w*.139,-20);shaftContext.lineTo(w*.39,h*.85);shaftContext.lineTo(w*.18,h*.85);shaftContext.closePath();shaftContext.fill();
+      shaftContext.filter="none";
+    }
+    particles = Array.from({ length: phone ? 26 : 82 }, (_, i) => ({
       x: random(i + 1) * 0.52,
       y: random(i + 90),
       depth: 0.35 + random(i + 190) * 0.65,
@@ -57,6 +73,7 @@ export function createRoomAtmosphere(plate) {
     const w = canvas.width,
       h = canvas.height;
     context.clearRect(0, 0, w, h);
+    context.drawImage(shaft,0,0);
     for (const p of particles) {
       p.x +=
         dt * (0.0028 * p.depth + Math.sin(elapsed * 0.12 + p.phase) * 0.0011);

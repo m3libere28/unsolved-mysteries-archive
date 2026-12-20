@@ -53,7 +53,7 @@ window.registerArchiveScene = async function registerArchiveScene(
   let tvBounce;
   const tvBounceModule = import("./tv-bounce.js?v=1");
   const lightingModule = import("./room-lighting.js?v=1");
-  const atmosphereModule = import("./room-atmosphere.js?v=1");
+  const atmosphereModule = import("./room-atmosphere.js?v=dramatic-1");
   const images = new Map();
   const imageFor = (src) => {
     if (!images.has(src)) {

@@ -62,8 +62,6 @@ function label() {
   sound.setAttribute("aria-pressed", String(muted));
   audioStatus.textContent = autoplayBlocked && !muted && music.paused
     ? "Sound starts with your first interaction." : "";
-  const stopButton = document.querySelector("#stop-sound");
-  if (stopButton) stopButton.hidden = music.paused;
 }
 function saveSoundPreference() {
   try { localStorage.setItem("archive-sound-muted", String(muted)); } catch {}
@@ -79,7 +77,7 @@ async function startSound() {
   label();
 }
 function naturalSoundStart(event) {
-  if (event.target.closest("#sound, #stop-sound") || event.ctrlKey || event.metaKey || event.altKey) return;
+  if (event.target.closest("#sound") || event.ctrlKey || event.metaKey || event.altKey) return;
   if (event.type === "keydown" && ["Shift", "Control", "Alt", "Meta", "Escape"].includes(event.key)) return;
   if (music.paused && !muted) startSound();
 }
@@ -159,19 +157,3 @@ const detail = document.createElement("div");
 detail.className = "scene-detail";
 detail.setAttribute("aria-hidden", "true");
 document.querySelector("#scene").append(detail);
-const stop = document.createElement("button");
-stop.id = "stop-sound";
-stop.type = "button";
-stop.textContent = "Stop sound";
-stop.hidden = true;
-sound.after(stop);
-stop.onclick = () => {
-  muted = true;
-  resumeSoundOnVisible = false;
-  music.autoplay = false;
-  music.pause();
-  music.currentTime = 0;
-  music.muted = true;
-  saveSoundPreference();
-  label();
-};
