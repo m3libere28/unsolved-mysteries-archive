@@ -1,1 +1,9 @@
-{"providerSafeInsetCornersInsideMask":[true,true,true,true],"playerState":1,"videoTime":30.281619938964845}
+{
+  "path": "M .025 .06 Q .5 -.06 .975 .06 C .992 .063 1 .08 1 .11 L 1 .90 C 1 .927 .99 .94 .975 .94 Q .5 1.06 .025 .94 C .01 .94 0 .927 0 .90 L 0 .11 C 0 .08 .008 .063 .025 .06 Z",
+  "providerControlRegionCorners": [
+    true,
+    true,
+    true,
+    true
+  ]
+}
