@@ -37,18 +37,25 @@ export function createOriginalDemoSource() {
 }
 export function createCRT(
   source,
-  { mount, curvature = 0.11, drawSource, label = "CRT processed media" } = {},
+  { mount, curvature = 0.11, drawSource, poster, label = "CRT processed media" } = {},
 ) {
   const canvas = document.createElement("canvas");
   canvas.width = 640;
   canvas.height = 480;
   canvas.style.cssText = "display:block;width:100%;height:100%";
   canvas.setAttribute("aria-label", label);
+  const fallbackMedia = () => {
+    drawSource?.(0);
+    const node = poster && matchMedia("(prefers-reduced-motion: reduce)").matches && source instanceof HTMLVideoElement && source.currentTime < .05 ? poster : source;
+    node.style.cssText = "display:block;width:100%;height:100%";
+    node.setAttribute("aria-label", label);
+    return node;
+  };
   const gl = canvas.getContext("webgl", { alpha: true, antialias: false });
   if (!gl) {
-    drawSource?.(0);
-    mount?.append(source);
-    return { canvas: source, supported: false, setPaused() {}, stop() {} };
+    const node = fallbackMedia();
+    mount?.append(node);
+    return { canvas: node, supported: false, setPaused() {}, stop() {} };
   }
   const compile = (type, text) => {
     const s = gl.createShader(type);
@@ -111,9 +118,9 @@ export function createCRT(
     elapsed = 0;
   const fallback = () => {
     alive = false;
-    drawSource?.(0);
-    if (canvas.isConnected) canvas.replaceWith(source);
-    else mount?.append(source);
+    const node = fallbackMedia();
+    if (canvas.isConnected) canvas.replaceWith(node);
+    else mount?.append(node);
   };
   canvas.addEventListener(
     "webglcontextlost",
@@ -150,7 +157,7 @@ export function createCRT(
         gl.RGBA,
         gl.RGBA,
         gl.UNSIGNED_BYTE,
-        source,
+        reduced.matches && poster && source instanceof HTMLVideoElement && source.currentTime < .05 ? poster : source,
       );
     } catch {
       fallback();

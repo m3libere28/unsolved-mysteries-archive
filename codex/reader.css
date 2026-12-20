@@ -1127,3 +1127,6 @@ body:has(#detail[open]) {
     object-fit: contain;
   }
 }
+
+.physical-reader .page-inner .reading-tools { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; padding-top:16px; border-top:1px solid #a48d6755; }
+.physical-reader .reading-tools button { min-height:44px; }

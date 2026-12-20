@@ -1,6 +1,6 @@
 /* Official player projected into the screen of the actual rendered room. */
 .transmission .scene-art {
-  background-image: url("assets/intro-scene/room-desktop.webp");
+  background-image: url("assets/intro-scene/room-desktop-aged.webp?v=aged-1");
   animation: none;
 }
 .has-episode-player header,
@@ -85,3 +85,5 @@
     margin-top: 20px;
   }
 }
+
+@media (max-width:700px) { .transmission .scene-art { background-image:url("assets/intro-scene/room-phone-aged.webp?v=aged-1"); } }

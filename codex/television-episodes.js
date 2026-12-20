@@ -56,8 +56,8 @@
     glass.replaceChildren();
     try {
       const { createCRT, createOriginalDemoSource } =
-        await import("./crt-native.js?v=1");
-      let video;
+        await import("./crt-native.js?v=audit-1");
+      let video, poster;
       const source = (nativeGemini || nativeMuse) ? null : createOriginalDemoSource();
       if (nativeGemini || nativeMuse) {
         video = document.createElement("video");
@@ -75,8 +75,15 @@
           );
           video.load();
         });
+
+      }
+      if (nativeMuse && matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        poster = new Image();
+        poster.src = "assets/video/selected-montage-poster.webp";
+        await poster.decode().catch(() => { poster = null; });
       }
       const effect = createCRT(video || source.canvas, {
+        poster,
         mount: glass,
         drawSource: source?.draw,
         label: nativeMuse ? "CRT-curved selected mystery montage" : nativeGemini
@@ -122,12 +129,13 @@
         supported: effect.supported,
         canvas: effect.canvas,
         video,
+        frame: () => poster && matchMedia("(prefers-reduced-motion: reduce)").matches && video?.currentTime < .05 ? poster : video,
       };
       status.textContent = effect.supported
         ? ""
         : "CRT unavailable on this device · Original media shown";
       if (nativeMuse) document.querySelector("footer small")?.remove();
-      else document.querySelector("footer small").textContent = nativeGemini
+      else if (document.querySelector("footer small")) document.querySelector("footer small").textContent = nativeGemini
         ? "Gemini montage candidate"
         : "Original test animation / MIT Serenity Shader";
     } catch (error) {
